@@ -1,0 +1,108 @@
+#include "main.h"
+#include "stage_journal.h"
+
+#include <assert.h>
+#include <stdbool.h>
+#include <stdio.h>
+#include <string.h>
+
+_Alignas(uint64_t) unsigned char host_flash[16U * FLASH_PAGE_SIZE];
+static bool locked = true;
+static bool fail_erase;
+static unsigned writes;
+static unsigned fail_write_at;
+static unsigned fail_prefix=4;
+
+HAL_StatusTypeDef HAL_FLASH_Unlock(void)
+{
+    locked = false;
+    return HAL_OK;
+}
+
+HAL_StatusTypeDef HAL_FLASH_Lock(void)
+{
+    locked = true;
+    return HAL_OK;
+}
+
+HAL_StatusTypeDef HAL_FLASH_Program(uint32_t type, uintptr_t address, uint64_t value)
+{
+    assert(!locked && type == FLASH_TYPEPROGRAM_DOUBLEWORD);
+    const uintptr_t offset = address - FLASH_BASE;
+    assert(offset >= 14U * FLASH_PAGE_SIZE && offset + 8U <= sizeof host_flash);
+    assert((offset % 8U) == 0);
+    unsigned char bytes[8];
+    memcpy(bytes, &value, sizeof bytes);
+    if (++writes == fail_write_at) {
+        /* The second doubleword was partially programmed, so the CRC is absent. */
+        for (unsigned i = 0; i < fail_prefix; ++i) {
+            host_flash[offset + i] &= bytes[i];
+        }
+        return HAL_ERROR;
+    }
+    for (unsigned i = 0; i < 8U; ++i) {
+        assert(host_flash[offset + i] == 0xffU);
+        host_flash[offset + i] &= bytes[i];
+    }
+    return HAL_OK;
+}
+
+HAL_StatusTypeDef HAL_FLASHEx_Erase(FLASH_EraseInitTypeDef *erase, uint32_t *failed)
+{
+    assert(!locked && erase->TypeErase == FLASH_TYPEERASE_PAGES);
+    assert((erase->Page == 14U || erase->Page == 15U) && erase->NbPages == 1U);
+    if (fail_erase) {
+        *failed = erase->Page;
+        return HAL_ERROR;
+    }
+    memset(host_flash + erase->Page * FLASH_PAGE_SIZE, 0xff, FLASH_PAGE_SIZE);
+    *failed = UINT32_MAX;
+    return HAL_OK;
+}
+
+int main(void)
+{
+    StageRecord record;
+    memset(host_flash, 0xff, sizeof host_flash);
+    assert(stage_journal_latest() == 0);
+    assert(stage_journal_append(1000, STAGE_SHOW));
+    fail_write_at = writes + 2U;
+    assert(!stage_journal_append(2000, STAGE_MOVE));
+    assert(locked);
+    assert(stage_journal_latest() == 1U);
+    assert(stage_journal_read(1, &record) && record.uptime_ms == 1000 && record.event == STAGE_SHOW);
+    assert(!stage_journal_read(2, &record));
+    assert(stage_journal_append(2100, STAGE_WAIT));
+    assert(stage_journal_read(2, &record) && record.uptime_ms == 2100 && record.event == STAGE_WAIT);
+    puts("partial doubleword rejected; prior record retained; next append succeeds");
+    for (unsigned i = 3; i <= 255; ++i) {
+        assert(stage_journal_append(i * 100U, STAGE_SHOW));
+    }
+    assert(stage_journal_latest() == 255);
+    fail_erase = true;
+    assert(!stage_journal_append(25600, STAGE_WAIT));
+    assert(locked && stage_journal_latest() == 255);
+    assert(stage_journal_read(1, &record));
+    fail_erase = false;
+    assert(stage_journal_append(25600, STAGE_WAIT));
+    assert(stage_journal_latest() == 256);
+    assert(stage_journal_read(256, &record) && record.uptime_ms == 25600);
+    assert(!stage_journal_read(1, &record));
+    assert(stage_journal_read(130, &record));
+    puts("erase failure leaves current history readable; rollover erases only the older page");
+    for (unsigned cut=0;cut<=16;++cut) {
+        memset(host_flash,0xff,sizeof host_flash);
+        fail_write_at=0;
+        assert(stage_journal_append(1000,STAGE_SHOW));
+        fail_prefix=cut<=8?cut:cut-8;
+        fail_write_at=writes+(cut<=8?1:2);
+        assert(!stage_journal_append(2000,STAGE_MOVE));
+        assert(stage_journal_latest()==(cut==16?2U:1U));
+        assert(stage_journal_read(1,&record) && record.uptime_ms==1000);
+        fail_write_at=0;
+        assert(stage_journal_append(3000,STAGE_WAIT));
+        assert(stage_journal_read(cut==16?3U:2U,&record) && record.uptime_ms==3000);
+    }
+    puts("17 cut boundaries: prior record retained; incomplete CRC rejected; completed record accepted; append recovered");
+    return 0;
+}

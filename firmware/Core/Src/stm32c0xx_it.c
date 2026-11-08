@@ -20,6 +20,9 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "stm32c0xx_it.h"
+#ifdef STAGE_RTOS
+#include "FreeRTOSConfig.h"
+#endif
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -96,6 +99,7 @@ void HardFault_Handler(void)
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef STAGE_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -119,6 +123,9 @@ void PendSV_Handler(void)
   /* USER CODE END PendSV_IRQn 1 */
 }
 
+
+#endif
+
 /**
   * @brief This function handles System tick timer.
   */
@@ -127,7 +134,19 @@ void SysTick_Handler(void)
   /* USER CODE BEGIN SysTick_IRQn 0 */
 
   /* USER CODE END SysTick_IRQn 0 */
+#ifdef STAGE_RTOS
+  extern volatile unsigned stage_scheduler_running;
+  extern void xPortSysTickHandler(void);
+  extern void stage_tick_pin(unsigned high);
+  stage_tick_pin(1);
+  if (stage_scheduler_running) {
+    uwTick += 1000U / STAGE_TICK_HZ;
+    xPortSysTickHandler();
+  } else { HAL_IncTick(); }
+  stage_tick_pin(0);
+#else
   HAL_IncTick();
+#endif
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */

@@ -1,0 +1,5 @@
+FreeRTOS-Kernel V11.1.0
+Source: https://github.com/FreeRTOS/FreeRTOS-Kernel/releases/tag/V11.1.0
+Archive SHA-256: 0e21928b3bcc4f9bcaf7333fb1c8c0299d97e2ec9e13e3faa2c5a7ac8a3bc573
+Port: GCC/ARM_CM0, Cortex-M0+
+Unmodified selected upstream sources. MIT, see LICENSE.md.

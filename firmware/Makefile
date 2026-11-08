@@ -22,14 +22,15 @@ TARGET = firmware
 # debug build?
 DEBUG = 1
 # optimization
-OPT = -Og
+OPT = -Os
 
 
 #######################################
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+RTOS ?= 1
+BUILD_DIR = $(if $(filter 1,$(RTOS)),build-rtos,build-lab3)
 
 ######################################
 # source
@@ -64,6 +65,11 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifeq ($(RTOS),1)
+C_SOURCES := $(filter-out Core/Src/stage_probe.c,$(C_SOURCES))
+C_SOURCES += Core/Src/stage_rtos.c Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -127,6 +133,14 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 
+ifeq ($(RTOS),1)
+C_DEFS += -DSTAGE_RTOS
+C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+endif
+CFLAGS += -flto
+LTO_FLAGS = -flto
+C_DEFS += $(EXTRA_DEFS)
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fstack-usage -fdata-sections -ffunction-sections
 
@@ -150,7 +164,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections
+LDFLAGS = $(MCU) $(LTO_FLAGS) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections -Wl,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -168,6 +182,9 @@ vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
 	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@
+
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler -fno-lto
+$(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
 
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@

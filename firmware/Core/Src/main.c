@@ -108,7 +108,11 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+  #ifdef STAGE_RTOS
+  stage_rtos_run(&hi2c1, &huart2);
+#else
   stage_probe_run(&hi2c1, &huart2);
+#endif
   /* USER CODE END 2 */
   while (1)
   {

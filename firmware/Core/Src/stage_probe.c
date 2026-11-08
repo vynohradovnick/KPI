@@ -4,6 +4,7 @@
 #include "stage_journal.h"
 #include <stdio.h>
 #include <string.h>
+#include <malloc.h>
 
 #define MPU_ADDRESS 0x68U
 #define PIR_PIN GPIO_PIN_8
@@ -93,6 +94,9 @@ typedef struct {
     uint32_t missed;
     uint32_t max_late_ms;
     uint16_t max_us;
+    uint16_t min_us;
+    uint64_t sum_us;
+    uint32_t previous_ms, jitter_max_ms;
 } StageTask;
 
 typedef enum { WAITING, SHOWING, MOVING, SETTLING } StageMode;
@@ -119,12 +123,49 @@ static volatile uint8_t serial_write;
 static volatile uint8_t serial_read;
 static volatile uint32_t serial_drops;
 static volatile bool serial_gap;
+static volatile uint32_t serial_ore;
+static uint64_t busy_us, loop_sum_us;
+static uint32_t loop_n, loop_min_us=UINT32_MAX, loop_max_us, timing_invalid;
+static uint32_t started_ms, previous_loop_ms;
+static uint16_t previous_loop_us;
+static unsigned active_code;
+static uint16_t trace_previous;
+static uint32_t trace_ms;
+extern uint8_t _estack;
+extern uint32_t _Min_Stack_Size;
+
+static void trace_code(unsigned id)
+{
+    uint16_t stamp=(uint16_t)TIM3->CNT;
+    uint32_t now=HAL_GetTick();
+    if (active_code) {
+        if (now-trace_ms<65U) busy_us+=(uint16_t)(stamp-trace_previous);
+        else ++timing_invalid;
+    }
+    trace_previous=stamp; trace_ms=now;
+    uint32_t mask=GPIO_PIN_4|GPIO_PIN_9|GPIO_PIN_10;
+    uint32_t bits=((id&1U)?GPIO_PIN_4:0)|((id&2U)?GPIO_PIN_9:0)|((id&4U)?GPIO_PIN_10:0);
+    GPIOA->BSRR=((mask&~bits)<<16)|bits; active_code=id;
+}
+static void memory_line(void)
+{
+    struct mallinfo m=mallinfo();
+    uint32_t *p=(uint32_t *)((uintptr_t)&_estack-(uintptr_t)&_Min_Stack_Size);
+    while ((uintptr_t)p<(uintptr_t)&_estack && *p==0xdeadbeefU) ++p;
+    printf("HEAP c_arena=%u c_used=%u msp_used=%u elapsed_ms=%lu ore=%lu\r\n",
+        (unsigned)m.arena,(unsigned)m.uordblks,(unsigned)((uintptr_t)&_estack-(uintptr_t)p),
+        (unsigned long)(HAL_GetTick()-started_ms),(unsigned long)serial_ore);
+    printf("LOOP n=%lu min_us=%lu avg_us=%lu max_us=%lu busy_us=%lu invalid=%lu\r\n",
+        (unsigned long)loop_n,(unsigned long)loop_min_us,(unsigned long)(loop_n?loop_sum_us/loop_n:0),
+        (unsigned long)loop_max_us,(unsigned long)busy_us,(unsigned long)timing_invalid);
+}
 
 void USART2_IRQHandler(void)
 {
     if ((USART2->ISR & USART_ISR_ORE) != 0U) {
         USART2->ICR = USART_ICR_ORECF;
         ++serial_drops;
+        ++serial_ore;
         serial_gap = true;
     }
     if ((USART2->ISR & USART_ISR_RXNE_RXFNE) != 0U) {
@@ -165,6 +206,12 @@ static bool release_task(StageTask *task, uint32_t now)
         return false;
     }
     const uint32_t late = now - task->target_ms;
+    if (task->count) {
+        uint32_t dt=now-task->previous_ms;
+        uint32_t jitter=dt>task->period_ms?dt-task->period_ms:task->period_ms-dt;
+        if (jitter>task->jitter_max_ms) task->jitter_max_ms=jitter;
+    }
+    task->previous_ms=now;
     const uint32_t skipped = late / task->period_ms;
     if (late > task->max_late_ms) {
         task->max_late_ms = late;
@@ -178,6 +225,8 @@ static bool release_task(StageTask *task, uint32_t now)
 static void record_duration(StageTask *task, uint16_t start)
 {
     const uint16_t elapsed = micros() - start;
+    if (task->count==1 || elapsed<task->min_us) task->min_us=elapsed;
+    task->sum_us+=elapsed;
     if (elapsed > task->max_us) {
         task->max_us = elapsed;
     }
@@ -185,6 +234,7 @@ static void record_duration(StageTask *task, uint16_t start)
 
 static void record_event(StageDesk *desk, uint32_t now, enum StageEvent event)
 {
+    unsigned previous=active_code; trace_code(5);
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_6, GPIO_PIN_SET);
     const bool stored = stage_journal_append(now, event);
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_6, GPIO_PIN_RESET);
@@ -192,6 +242,7 @@ static void record_event(StageDesk *desk, uint32_t now, enum StageEvent event)
         ++desk->storage_errors;
     }
     printf("event=%u t_ms=%lu stored=%u\r\n", event, (unsigned long)now, stored);
+    trace_code(previous);
 }
 
 static void status_line(const StageDesk *desk, uint32_t now)
@@ -210,6 +261,8 @@ static void task_line(const char *name, const StageTask *task)
     printf("task=%s n=%lu miss=%lu late_max_ms=%lu work_max_us=%u\r\n",
            name, (unsigned long)task->count, (unsigned long)task->missed,
            (unsigned long)task->max_late_ms, task->max_us);
+    printf("detail=%s min_us=%u avg_us=%lu jitter_max_ms=%lu\r\n",name,task->min_us,
+        (unsigned long)(task->count?task->sum_us/task->count:0),(unsigned long)task->jitter_max_ms);
 }
 
 static void handle_command(StageDesk *desk, const char *command, uint32_t now,
@@ -234,6 +287,8 @@ static void handle_command(StageDesk *desk, const char *command, uint32_t now,
         task_line("pir", pir);
         task_line("ldr", ldr);
         task_line("imu", imu);
+    } else if (strcmp(command,"tasks")==0 || strcmp(command,"heap")==0) {
+        memory_line();
     } else if (strcmp(command, "i2c fault") == 0) {
         desk->fault = true;
         puts("OK fixture 0x69\r");
@@ -340,9 +395,12 @@ static void update_mount(StageDesk *desk, uint32_t now)
 
 void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
 {
+    uint32_t *paint=(uint32_t *)((uintptr_t)&_estack-(uintptr_t)&_Min_Stack_Size);
+    uint32_t *sp=(uint32_t *)__get_MSP();
+    while (paint<sp-16) *paint++=0xdeadbeefU;
     GPIO_InitTypeDef gpio = { .Pin = PIR_PIN, .Mode = GPIO_MODE_INPUT, .Pull = GPIO_PULLDOWN };
     HAL_GPIO_Init(GPIOA, &gpio);
-    gpio.Pin = ADC_MARK | GPIO_PIN_6 | GPIO_PIN_7;
+    gpio.Pin = ADC_MARK | GPIO_PIN_6 | GPIO_PIN_7 | GPIO_PIN_4 | GPIO_PIN_9 | GPIO_PIN_10 | GPIO_PIN_12;
     gpio.Mode = GPIO_MODE_OUTPUT_PP;
     gpio.Pull = GPIO_NOPULL;
     HAL_GPIO_Init(GPIOA, &gpio);
@@ -357,6 +415,7 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
 
     StageDesk desk = {0};
     const uint32_t start = HAL_GetTick();
+    started_ms=start; previous_loop_ms=start; previous_loop_us=micros();
     StageTask pir = {.target_ms = start, .period_ms = 10U};
     StageTask ldr = {.target_ms = start, .period_ms = 50U};
     StageTask imu = {.target_ms = start, .period_ms = 20U};
@@ -367,7 +426,16 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
            (unsigned long)stage_journal_latest());
     for (;;) {
         uint32_t now = HAL_GetTick();
+        uint16_t loop_stamp=micros();
+        if (now-previous_loop_ms<65U) {
+            uint32_t elapsed=(uint16_t)(loop_stamp-previous_loop_us);
+            ++loop_n; loop_sum_us+=elapsed;
+            if (elapsed<loop_min_us) loop_min_us=elapsed;
+            if (elapsed>loop_max_us) loop_max_us=elapsed;
+        } else ++timing_invalid;
+        previous_loop_us=loop_stamp; previous_loop_ms=now;
         if (release_task(&pir, now)) {
+            trace_code(1);
             const uint16_t t = micros();
             HAL_GPIO_WritePin(GPIOA, GPIO_PIN_7, GPIO_PIN_SET);
             const bool edge = stage_motion_sample(&desk.motion,
@@ -388,17 +456,21 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
             if (begin || end) {
                 record_event(&desk, now, begin ? STAGE_SHOW : STAGE_WAIT);
             }
+            trace_code(0);
         }
         now = HAL_GetTick();
         if (release_task(&ldr, now)) {
+            trace_code(2);
             const uint16_t t = micros();
             if (adc_ready && adc_read(&desk.light_raw)) {
                 desk.light_median = stage_light_sample(&desk.light, desk.light_raw);
             }
             record_duration(&ldr, t);
+            trace_code(0);
         }
         now = HAL_GetTick();
         if (release_task(&imu, now) && (desk.imu.ready || due(now, retry_at))) {
+            trace_code(3);
             const uint16_t t = micros();
             const bool ok = imu_read(&desk.imu, desk.fault ? MPU_ADDRESS + 1U : MPU_ADDRESS);
             record_duration(&imu, t);
@@ -417,13 +489,19 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
                     record_event(&desk, now, STAGE_IMU_LOST);
                 }
             }
+            trace_code(0);
         }
         now = HAL_GetTick();
-        service_rx(&desk, now, &pir, &ldr, &imu);
-        service_log(&desk);
+        HAL_GPIO_WritePin(GPIOA,GPIO_PIN_12,desk.mount?GPIO_PIN_SET:GPIO_PIN_RESET);
+        if (serial_gap || serial_read!=serial_write) {
+            trace_code(4); service_rx(&desk,now,&pir,&ldr,&imu); trace_code(0);
+        }
+        if (desk.journal_cursor) { trace_code(4); service_log(&desk); trace_code(0); }
         if (due(now, report_at)) {
+            trace_code(4);
             report_at += 5000U;
             status_line(&desk, now);
+            trace_code(0);
         }
     }
 }

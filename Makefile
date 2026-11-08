@@ -1,3 +1,4 @@
+RTOS ?= 1
 IMAGE ?= stagecue-stm32-build:local
 
 .PHONY: image build clean
@@ -8,7 +9,7 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all
+		make -C firmware all RTOS=$(RTOS) EXTRA_DEFS="$(EXTRA_DEFS)" $(if $(BUILD_DIR),BUILD_DIR="$(BUILD_DIR)")
 
 clean:
 	$(MAKE) -C firmware clean
@@ -20,3 +21,7 @@ test:
 		firmware/Core/Src/stage_inputs.c tests/test_stage_inputs.c \
 		-o firmware/build/test_stage_inputs
 	./firmware/build/test_stage_inputs
+	$(CC) -std=c11 -Wall -Wextra -Werror -Itests/fakes -Ifirmware/Core/Inc \
+		firmware/Core/Src/stage_journal.c tests/test_stage_journal.c \
+		-o firmware/build/test_stage_journal
+	./firmware/build/test_stage_journal
