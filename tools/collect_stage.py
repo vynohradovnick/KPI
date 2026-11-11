@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""Collect one uninterrupted MCU-clock run. No simulator restart is performed."""
+import argparse
+import hashlib
+import json
+import re
+import time
+from pathlib import Path
+
+import serial
+
+
+def save(path, value):
+    temp = path.with_suffix(path.suffix + ".tmp")
+    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+    temp.replace(path)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--port", type=int, required=True)
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--elf", type=Path, required=True)
+    parser.add_argument("--mcu-ms", type=int, default=3_605_000)
+    parser.add_argument("--scenario", type=Path)
+    parser.add_argument("--allow-rx-drop", action="store_true")
+    args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
+    scenario = json.loads(args.scenario.read_text()) if args.scenario else []
+    scenario.sort(key=lambda item: item["at_ms"])
+    commands, statuses, events, records = [], [], [], []
+    boots = gaps = errors = rx_drops = 0
+    flood = None
+    first = last = None
+    memory_at = 0
+    position = 0
+    tail = bytearray()
+    started = activity = time.monotonic()
+    state = "running"
+    detail = ""
+    ending = False
+    log_complete = False
+    final_at = None
+    hashes = {"elf": hashlib.sha256(args.elf.read_bytes()).hexdigest()}
+    save(args.out / "identity.json", {"elf": str(args.elf.resolve()), "sha256": hashes,
+         "port": args.port, "target_mcu_ms": args.mcu_ms,
+         "scenario": scenario, "collector": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()})
+    try:
+        with serial.serial_for_url(f"rfc2217://127.0.0.1:{args.port}", 115200,
+                                   timeout=0.005, write_timeout=2) as uart, \
+                (args.out / "uart.raw").open("wb", buffering=0) as raw, \
+                (args.out / "commands.jsonl").open("w", buffering=1) as sent:
+            def send(command, repeats=1):
+                payload = (command + "\n").encode() * repeats
+                uart.write(payload)
+                item = {"mcu_observed_ms": last, "host_elapsed_s": time.monotonic()-started,
+                        "command": command, "repeats": repeats}
+                sent.write(json.dumps(item) + "\n")
+                commands.append(item)
+            send("status")
+            while True:
+                chunk = uart.read(8192)
+                now = time.monotonic()
+                if chunk:
+                    activity = now
+                    raw.write(chunk)
+                    tail.extend(chunk)
+                    while b"\n" in tail:
+                        line, _, rest = tail.partition(b"\n")
+                        tail = bytearray(rest)
+                        text = line.decode(errors="replace").strip()
+                        if "StageCue lab" in text:
+                            boots += 1
+                            if boots > 1:
+                                raise ValueError("a second boot breaks continuity")
+                        match = re.match(r"t_ms=(\d+) mode=", text)
+                        if match:
+                            stamp = int(match[1])
+                            if first is None:
+                                first = stamp
+                            if last is not None and stamp < last:
+                                raise ValueError("MCU time moved backwards")
+                            if last is not None and stamp-last > 10_100:
+                                gaps += 1
+                            last = stamp
+                            statuses.append(stamp)
+                            faults = re.search(r"log_err=(\d+) rx_drop=(\d+)", text)
+                            if faults:
+                                errors = max(errors, int(faults[1]))
+                                rx_drops = max(rx_drops, int(faults[2]))
+                            if last-first >= 180_000 and not (args.out / "first3min.json").exists():
+                                save(args.out / "first3min.json", {"mcu_elapsed_ms": last-first,
+                                     "statuses": len(statuses), "gaps": gaps, "storage_errors": errors,
+                                     "state": "verified" if not gaps and not errors else "failed"})
+                        event = re.match(r"event=(\d+) t_ms=(\d+) stored=(\d+)", text)
+                        if event:
+                            events.append(tuple(map(int, event.groups())))
+                        record = re.match(r"log n=(\d+) t_ms=(\d+) event=(\d+)", text)
+                        if record:
+                            records.append(tuple(map(int, record.groups())))
+                        if text == "log end" and ending:
+                            log_complete = True
+                        if text.startswith("FATAL"):
+                            raise ValueError(text)
+                if last is not None:
+                    elapsed = last-first
+                    while position < len(scenario) and elapsed >= scenario[position]["at_ms"]:
+                        item = scenario[position]
+                        if "rate_hz" in item:
+                            flood = {**item, "next": now, "end": now+item["duration_ms"]/1000}
+                        else:
+                            send(item["command"], item.get("repeats", 1))
+                        position += 1
+                    if elapsed >= memory_at and not ending:
+                        send("heap"); memory_at += 60_000
+                    if elapsed >= args.mcu_ms and not ending:
+                        ending = True; final_at = now
+                        send("metrics"); send("tasks"); send("log")
+                    if ending and log_complete and now-final_at >= 2:
+                        state = "verified" if not gaps and not errors else "failed"
+                        break
+                if flood and now >= flood["next"]:
+                    if now >= flood["end"]:
+                        flood = None
+                    else:
+                        send(flood["command"])
+                        flood["next"] += 1/flood["rate_hz"]
+                if now-activity > 60:
+                    raise TimeoutError("no UART progress for 60 host seconds; MCU duration unproved")
+                if ending and now-final_at > 90:
+                    raise TimeoutError("final journal readback did not finish")
+    except Exception as exc:
+        state, detail = "failed", str(exc)
+    elapsed = last-first if first is not None and last is not None else 0
+    if elapsed < args.mcu_ms:
+        state = "failed"
+    if rx_drops and not args.allow_rx_drop:
+        state = "failed"
+        detail += " unexpected RX drops"
+    # Each returned record must match an emitted event; not all events need fit in circular flash.
+    matching = sum((event, stamp, 1) in events for _, stamp, event in records)
+    if records and matching != len(records):
+        state = "failed"
+        detail += " journal records differ from event stream"
+    if not log_complete:
+        state = "failed"
+    raw_path = args.out / "uart.raw"
+    save(args.out / "S2.result.json", {"state": state, "detail": detail,
+        "mcu_start_ms": first, "mcu_end_ms": last, "mcu_elapsed_ms": elapsed,
+        "target_mcu_ms": args.mcu_ms, "status_count": len(statuses), "boot_lines_observed": boots,
+        "status_gaps": gaps, "storage_errors": errors, "event_count": len(events),
+        "rx_drops": rx_drops,
+        "journal_records": len(records), "journal_records_matched": matching,
+        "log_complete": log_complete, "elf_sha256": hashes["elf"],
+        "raw_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest() if raw_path.exists() else None,
+        "host_elapsed_s": time.monotonic()-started})
+    return 0 if state == "verified" else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
