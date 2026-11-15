@@ -47,7 +47,7 @@ def main():
          "scenario": scenario, "collector": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()})
     try:
         with serial.serial_for_url(f"rfc2217://127.0.0.1:{args.port}", 115200,
-                                   timeout=0.005, write_timeout=2) as uart, \
+                                   timeout=0.005) as uart, \
                 (args.out / "uart.raw").open("wb", buffering=0) as raw, \
                 (args.out / "commands.jsonl").open("w", buffering=1) as sent:
             def send(command, repeats=1):
