@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 import unittest
 from unittest.mock import patch
@@ -45,6 +46,19 @@ class JournalValidation(unittest.TestCase):
         records = [(1, 5, 1), (2, 10, 2), (3, 200, 2)]
         self.assertTrue(collector.validate_journal(events, records, 3, initial_last=2)[0])
 
+    def test_append_after_log_snapshot_is_not_a_lost_record(self):
+        events = [(1, 100, 1), (2, 200, 1)]
+        self.assertTrue(collector.validate_journal(events, [(1, 100, 1)], 1, acknowledged_at_header=1)[0])
+
+    def test_delayed_ack_of_record_already_in_snapshot(self):
+        events = [(1, 100, 1), (2, 200, 1)]
+        records = [(1, 100, 1), (2, 200, 2)]
+        self.assertTrue(collector.validate_journal(events, records, 2, acknowledged_at_header=1)[0])
+
+    def test_snapshot_cannot_omit_already_acknowledged_event(self):
+        events = [(1, 100, 1), (2, 200, 1)]
+        self.assertFalse(collector.validate_journal(events, [(1, 100, 1)], 1, acknowledged_at_header=2)[0])
+
     def test_both_pages_before_rollover(self):
         events = [(1, i * 100, 1) for i in range(1, 189)]
         records = [(i, i * 100, 1) for i in range(1, 189)]
@@ -57,7 +71,7 @@ class JournalValidation(unittest.TestCase):
 
 
 class CollectorProtocol(unittest.TestCase):
-    def exercise(self, missing_record):
+    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False):
         class FakeUART:
             def __init__(self):
                 self.chunks = [
@@ -75,10 +89,15 @@ class CollectorProtocol(unittest.TestCase):
                 if data == b"metrics\n":
                     self.chunks.append(b"task=pir n=1000 miss=0 late_max_ms=1 work_max_us=20\r\n")
                 if data == b"log\n":
-                    self.chunks.append(b"log begin last=1\r\n")
+                    self.chunks.append(b"log begin last=2\r\n" if delayed_ack else b"log begin last=1\r\n")
                     if not missing_record:
                         self.chunks.append(b"log n=1 t_ms=100 event=1\r\n")
+                    if delayed_ack:
+                        self.chunks.append(b"log n=2 t_ms=200 event=2\r\n")
+                        self.chunks.append(b"event=2 t_ms=200 stored=1\r\n")
                     self.chunks.append(b"log end\r\n")
+                    if after_snapshot:
+                        self.chunks.append(b"event=2 t_ms=200 stored=1\r\n")
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             elf = root / "synthetic-host-test.elf"
@@ -86,10 +105,17 @@ class CollectorProtocol(unittest.TestCase):
             clock = iter(i * .1 for i in range(10000))
             argv = ["collect_stage.py", "--port", "48504", "--out", str(root / "out"),
                     "--elf", str(elf), "--mcu-ms", "10000"]
+            if alternating_flood:
+                scenario=root/"scenario.json"
+                scenario.write_text(json.dumps([{"at_ms":0,"commands":["move on","move off"],"rate_hz":2,"duration_ms":2500}]))
+                argv += ["--scenario",str(scenario)]
             with patch.object(sys, "argv", argv), \
                     patch.object(collector.time, "monotonic", side_effect=lambda: next(clock)), \
                     patch.object(collector.serial, "serial_for_url", return_value=FakeUART()):
                 result = collector.main()
+            if alternating_flood:
+                sent=[json.loads(line)["command"] for line in (root/"out/commands.jsonl").read_text().splitlines()]
+                return result,[command for command in sent if command.startswith("move ")]
             return result
 
     def test_final_readback_requested_and_validated(self):
@@ -97,6 +123,18 @@ class CollectorProtocol(unittest.TestCase):
 
     def test_final_empty_readback_fails_after_real_request(self):
         self.assertEqual(self.exercise(True), 1)
+
+    def test_final_snapshot_then_new_event_passes(self):
+        self.assertEqual(self.exercise(False, after_snapshot=True), 0)
+
+    def test_final_snapshot_with_delayed_ack_passes(self):
+        self.assertEqual(self.exercise(False, delayed_ack=True), 0)
+
+    def test_timed_alternating_commands_are_sent_in_order(self):
+        result,commands=self.exercise(False,alternating_flood=True)
+        self.assertEqual(result,0)
+        self.assertGreaterEqual(len(commands),2)
+        self.assertEqual(commands,[["move on","move off"][index%2] for index in range(len(commands))])
 
 
 if __name__ == "__main__":

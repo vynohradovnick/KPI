@@ -16,11 +16,12 @@ def save(path, value):
     temp.replace(path)
 
 
-def validate_journal(events, records, last, initial_last=0):
+def validate_journal(events, records, last, initial_last=0, acknowledged_at_header=None):
     if last is None:
         return False, "final journal header missing"
     successes = [(kind, stamp) for kind, stamp, stored in events if stored == 1]
-    if last != initial_last + len(successes):
+    acknowledged = len(successes) if acknowledged_at_header is None else acknowledged_at_header
+    if not initial_last + acknowledged <= last <= initial_last + len(successes):
         return False, "journal latest number differs from successful event count"
     first = max(1, ((last-1)//128-1)*128+1) if last else 1
     if [number for number, stamp, kind in records] != list(range(first, last+1)):
@@ -59,10 +60,12 @@ def main():
     log_complete = False
     final_log_started = False
     final_last = None
+    final_acknowledged = None
     final_at = None
     hashes = {"elf": hashlib.sha256(args.elf.read_bytes()).hexdigest()}
     save(args.out / "identity.json", {"elf": str(args.elf.resolve()), "sha256": hashes,
          "port": args.port, "target_mcu_ms": args.mcu_ms,
+         "initial_last": args.initial_last,
          "scenario": scenario, "collector": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()})
     try:
         with serial.serial_for_url(f"rfc2217://127.0.0.1:{args.port}", 115200,
@@ -118,6 +121,7 @@ def main():
                         if header and ending:
                             final_log_started = True
                             final_last = int(header[1])
+                            final_acknowledged = sum(stored == 1 for kind, stamp, stored in events)
                             records.clear()
                         record = re.match(r"log n=(\d+) t_ms=(\d+) event=(\d+)", text)
                         if record and final_log_started:
@@ -159,7 +163,10 @@ def main():
                     if now >= flood["end"]:
                         flood = None
                     else:
-                        send(flood["command"])
+                        sequence = flood.get("commands", [flood.get("command", "status")])
+                        index = flood.get("command_index", 0)
+                        send(sequence[index % len(sequence)])
+                        flood["command_index"] = index + 1
                         flood["next"] += 1/flood["rate_hz"]
                 if now-activity > 60:
                     raise TimeoutError("no UART progress for 60 host seconds; MCU duration unproved")
@@ -181,7 +188,7 @@ def main():
         detail += " required memory or task measurements missing"
     # Each returned record must match an emitted event; not all events need fit in circular flash.
     matching = sum((event, stamp, 1) in events for _, stamp, event in records)
-    journal_ok, journal_detail = validate_journal(events, records, final_last, args.initial_last)
+    journal_ok, journal_detail = validate_journal(events, records, final_last, args.initial_last, final_acknowledged)
     if not journal_ok:
         state = "failed"
         detail += " " + journal_detail
@@ -194,7 +201,9 @@ def main():
         "status_gaps": gaps, "storage_errors": errors, "event_count": len(events),
         "rx_drops": rx_drops,
         "journal_records": len(records), "journal_records_matched": matching,
-        "journal_last": final_last, "journal_validation": journal_ok,
+        "journal_last": final_last, "initial_last": args.initial_last, "journal_validation": journal_ok,
+        "events_acknowledged_at_log_header": final_acknowledged,
+        "successful_events_after_log_snapshot": sum(stored == 1 for kind, stamp, stored in events) - (final_last-args.initial_last) if final_last is not None else None,
         "memory_snapshots": memory_snapshots, "task_snapshots": task_snapshots,
         "task_details": task_details, "queue_snapshots": queue_snapshots, "os_snapshots": os_snapshots,
         "log_complete": log_complete, "elf_sha256": hashes["elf"],

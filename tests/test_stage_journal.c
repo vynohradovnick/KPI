@@ -60,10 +60,27 @@ HAL_StatusTypeDef HAL_FLASHEx_Erase(FLASH_EraseInitTypeDef *erase, uint32_t *fai
     return HAL_OK;
 }
 
-int main(void)
+int main(int argc, char **argv)
 {
     StageRecord record;
     memset(host_flash, 0xff, sizeof host_flash);
+    if (argc == 3 && strcmp(argv[1], "--seed-image") == 0) {
+        for (unsigned i=1;i<=200;++i) {
+            assert(stage_journal_append(i*100U,(enum StageEvent)(1U+(i-1U)%6U)));
+        }
+        assert(stage_journal_latest()==200U);
+        for (unsigned i=1;i<=200;++i) {
+            assert(stage_journal_read(i,&record));
+            assert(record.number==i && record.uptime_ms==i*100U && record.event==1U+(i-1U)%6U);
+        }
+        FILE *image=fopen(argv[2],"wb");
+        assert(image);
+        assert(fwrite(host_flash+14U*FLASH_PAGE_SIZE,1,2U*FLASH_PAGE_SIZE,image)==2U*FLASH_PAGE_SIZE);
+        assert(fclose(image)==0);
+        puts("Exported 200-record journal test precondition; actual writer and CRC readback verified on host");
+        return 0;
+    }
+    assert(argc==1);
     assert(stage_journal_latest() == 0);
     assert(stage_journal_append(1000, STAGE_SHOW));
     fail_write_at = writes + 2U;
