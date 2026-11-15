@@ -82,6 +82,17 @@ LoopFillZerobss:
   cmp r2, r3
   bcc FillZerobss
 
+/* Paint the reserved MSP before the first call, including startup in its peak. */
+  ldr r0, =_estack
+  ldr r1, =_Min_Stack_Size
+  subs r1, r0, r1
+  ldr r2, =0xDEADBEEF
+StageStackPaint:
+  str r2, [r1]
+  adds r1, r1, #4
+  cmp r1, r0
+  bcc StageStackPaint
+
 /* Call the clock system initialization function.*/
   bl  SystemInit
 /* Call static constructors */

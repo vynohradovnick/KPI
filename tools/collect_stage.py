@@ -16,6 +16,21 @@ def save(path, value):
     temp.replace(path)
 
 
+def validate_journal(events, records, last, initial_last=0):
+    if last is None:
+        return False, "final journal header missing"
+    successes = [(kind, stamp) for kind, stamp, stored in events if stored == 1]
+    if last != initial_last + len(successes):
+        return False, "journal latest number differs from successful event count"
+    first = max(1, ((last-1)//128-1)*128+1) if last else 1
+    if [number for number, stamp, kind in records] != list(range(first, last+1)):
+        return False, "journal readback has a missing, repeated or unordered record"
+    if any((kind, stamp) != successes[number-initial_last-1]
+           for number, stamp, kind in records if number > initial_last):
+        return False, "journal records differ from event stream"
+    return True, ""
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, required=True)
@@ -24,11 +39,13 @@ def main():
     parser.add_argument("--mcu-ms", type=int, default=3_605_000)
     parser.add_argument("--scenario", type=Path)
     parser.add_argument("--allow-rx-drop", action="store_true")
+    parser.add_argument("--initial-last", type=int, default=0)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     scenario = json.loads(args.scenario.read_text()) if args.scenario else []
     scenario.sort(key=lambda item: item["at_ms"])
     commands, statuses, events, records = [], [], [], []
+    memory_snapshots, task_snapshots, task_details, queue_snapshots, os_snapshots = [], [], [], [], []
     boots = gaps = errors = rx_drops = 0
     flood = None
     first = last = None
@@ -40,6 +57,8 @@ def main():
     detail = ""
     ending = False
     log_complete = False
+    final_log_started = False
+    final_last = None
     final_at = None
     hashes = {"elf": hashlib.sha256(args.elf.read_bytes()).hexdigest()}
     save(args.out / "identity.json", {"elf": str(args.elf.resolve()), "sha256": hashes,
@@ -95,11 +114,28 @@ def main():
                         event = re.match(r"event=(\d+) t_ms=(\d+) stored=(\d+)", text)
                         if event:
                             events.append(tuple(map(int, event.groups())))
+                        header = re.fullmatch(r"log begin last=(\d+)", text)
+                        if header and ending:
+                            final_log_started = True
+                            final_last = int(header[1])
+                            records.clear()
                         record = re.match(r"log n=(\d+) t_ms=(\d+) event=(\d+)", text)
-                        if record:
+                        if record and final_log_started:
                             records.append(tuple(map(int, record.groups())))
-                        if text == "log end" and ending:
+                        if text == "log end" and ending and final_log_started:
                             log_complete = True
+                        if text.startswith("HEAP "):
+                            memory_snapshots.append({key: int(value) for key, value in re.findall(r"(\w+)=(\d+)", text)})
+                        os_task = re.fullmatch(r"OS task=(\S+) runtime_ms=(\d+) total_ms=(\d+) free_min_words=(\d+) prio=(\d+)", text)
+                        if os_task:
+                            os_snapshots.append({"name": os_task[1], **dict(zip(("runtime_ms", "total_ms", "free_min_words", "prio"), map(int, os_task.groups()[1:])))})
+                        task = re.fullmatch(r"task=(\w+) n=(\d+) miss=(\d+) late_max_ms=(\d+) work_max_us=(\d+)", text)
+                        if task:
+                            task_snapshots.append({"name": task[1], **dict(zip(("n", "miss", "late_max_ms", "work_max_us"), map(int, task.groups()[1:])))})
+                        if text.startswith("detail="):
+                            task_details.append(text)
+                        if text.startswith("drops "):
+                            queue_snapshots.append({key: int(value) for key, value in re.findall(r"(\w+)=(\d+)", text)})
                         if text.startswith("FATAL"):
                             raise ValueError(text)
                 if last is not None:
@@ -137,11 +173,18 @@ def main():
     if rx_drops and not args.allow_rx_drop:
         state = "failed"
         detail += " unexpected RX drops"
+    if any(any(row.get(key, 0) for key in ("inbox", "journal", "result")) for row in queue_snapshots):
+        state = "failed"
+        detail += " an application queue lost messages"
+    if not memory_snapshots or not task_snapshots:
+        state = "failed"
+        detail += " required memory or task measurements missing"
     # Each returned record must match an emitted event; not all events need fit in circular flash.
     matching = sum((event, stamp, 1) in events for _, stamp, event in records)
-    if records and matching != len(records):
+    journal_ok, journal_detail = validate_journal(events, records, final_last, args.initial_last)
+    if not journal_ok:
         state = "failed"
-        detail += " journal records differ from event stream"
+        detail += " " + journal_detail
     if not log_complete:
         state = "failed"
     raw_path = args.out / "uart.raw"
@@ -151,6 +194,9 @@ def main():
         "status_gaps": gaps, "storage_errors": errors, "event_count": len(events),
         "rx_drops": rx_drops,
         "journal_records": len(records), "journal_records_matched": matching,
+        "journal_last": final_last, "journal_validation": journal_ok,
+        "memory_snapshots": memory_snapshots, "task_snapshots": task_snapshots,
+        "task_details": task_details, "queue_snapshots": queue_snapshots, "os_snapshots": os_snapshots,
         "log_complete": log_complete, "elf_sha256": hashes["elf"],
         "raw_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest() if raw_path.exists() else None,
         "host_elapsed_s": time.monotonic()-started})

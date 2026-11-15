@@ -395,9 +395,6 @@ static void update_mount(StageDesk *desk, uint32_t now)
 
 void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
 {
-    uint32_t *paint=(uint32_t *)((uintptr_t)&_estack-(uintptr_t)&_Min_Stack_Size);
-    uint32_t *sp=(uint32_t *)__get_MSP();
-    while (paint<sp-16) *paint++=0xdeadbeefU;
     GPIO_InitTypeDef gpio = { .Pin = PIR_PIN, .Mode = GPIO_MODE_INPUT, .Pull = GPIO_PULLDOWN };
     HAL_GPIO_Init(GPIOA, &gpio);
     gpio.Pin = ADC_MARK | GPIO_PIN_6 | GPIO_PIN_7 | GPIO_PIN_4 | GPIO_PIN_9 | GPIO_PIN_10 | GPIO_PIN_12;
