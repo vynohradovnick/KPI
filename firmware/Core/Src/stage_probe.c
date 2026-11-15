@@ -163,6 +163,7 @@ static void memory_line(void)
 
 void USART2_IRQHandler(void)
 {
+    GPIOA->BSRR = GPIO_PIN_11;
     if ((USART2->ISR & USART_ISR_ORE) != 0U) {
         USART2->ICR = USART_ICR_ORECF;
         ++serial_drops;
@@ -180,7 +181,10 @@ void USART2_IRQHandler(void)
             serial_write = next;
         }
     }
+    GPIOA->BSRR = GPIO_PIN_11 << 16;
 }
+
+void stage_tick_pin(unsigned high) { GPIOB->BSRR = high ? GPIO_PIN_0 : (GPIO_PIN_0 << 16); }
 
 static void timebase_init(void)
 {
@@ -398,16 +402,19 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
 {
     GPIO_InitTypeDef gpio = { .Pin = PIR_PIN, .Mode = GPIO_MODE_INPUT, .Pull = GPIO_PULLDOWN };
     HAL_GPIO_Init(GPIOA, &gpio);
-    gpio.Pin = ADC_MARK | GPIO_PIN_6 | GPIO_PIN_7 | GPIO_PIN_4 | GPIO_PIN_9 | GPIO_PIN_10 | GPIO_PIN_12;
+    gpio.Pin = ADC_MARK | GPIO_PIN_6 | GPIO_PIN_7 | GPIO_PIN_4 | GPIO_PIN_9 | GPIO_PIN_10 | GPIO_PIN_11 | GPIO_PIN_12;
     gpio.Mode = GPIO_MODE_OUTPUT_PP;
     gpio.Pull = GPIO_NOPULL;
     HAL_GPIO_Init(GPIOA, &gpio);
+
+    gpio.Pin = GPIO_PIN_0;
+    HAL_GPIO_Init(GPIOB, &gpio);
 
     (void)HAL_I2C_DeInit(bus);
     stage_bus_init();
     const bool adc_ready = adc_setup();
     timebase_init();
-    HAL_NVIC_SetPriority(USART2_IRQn, 1U, 0U);
+    HAL_NVIC_SetPriority(USART2_IRQn, 2U, 0U);
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     __HAL_UART_ENABLE_IT(uart, UART_IT_RXNE);
 

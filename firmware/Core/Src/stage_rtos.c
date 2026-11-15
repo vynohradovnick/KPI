@@ -126,6 +126,8 @@ static volatile uint8_t serial_write, serial_read;
 static volatile uint32_t serial_drops, serial_ore, message_drops;
 static volatile uint32_t storage_errors, journal_drops, result_drops;
 static volatile bool serial_gap, fixture_fault;
+static volatile uint32_t move_reply;
+static volatile bool move_accepted;
 static bool adc_ready;
 static volatile uint32_t switches, idle_loops;
 static uint32_t started_ms;
@@ -262,10 +264,13 @@ static void control_task(void *arg)
             } else if (message.kind==MSG_IMU) apply_imu(&message);
             else if (message.kind==MSG_FAULT) fixture_fault=message.value;
             else if (message.kind==MSG_MOVE) {
+                bool accepted=message.value || desk.mode==MOVING;
                 if (message.value) {
                     desk.mode=MOVING; desk.mount=false; desk.mount_streak=0;
                     event(now,STAGE_MOVE);
                 } else if (desk.mode==MOVING) { desk.mode=SETTLING; desk.mount_streak=0; }
+                move_accepted=accepted;
+                move_reply=message.time;
             }
         }
         bool edge=stage_motion_sample(&desk.motion,HAL_GPIO_ReadPin(GPIOA,PIR_PIN)==GPIO_PIN_SET);
@@ -374,6 +379,7 @@ static void os_metrics(void)
         (unsigned long)switches,(unsigned long)idle_loops,(unsigned long)(HAL_GetTick()-started_ms));
 }
 static uint32_t journal_cursor,journal_stop;
+static uint32_t move_request;
 static void command(const char *line)
 {
     Message message={.time=HAL_GetTick()};
@@ -387,8 +393,16 @@ static void command(const char *line)
         printf("log begin last=%lu\r\n",(unsigned long)journal_stop);
     } else if (!strcmp(line,"move on") || !strcmp(line,"move off")) {
         message.kind=MSG_MOVE; message.value=!strcmp(line,"move on");
+        message.time=++move_request;
         if (xQueueSend(inbox,&message,0)!=pdPASS) { ++message_drops; puts("ERR busy\r"); }
-        else if (!message.value) puts("OK settling\r");
+        else {
+            /* One console serializes commands; cue alone validates and changes mode. */
+            uint32_t deadline=HAL_GetTick()+100U;
+            while (move_reply!=message.time && !due(HAL_GetTick(),deadline)) vTaskDelay(1);
+            if (move_reply!=message.time) puts("ERR busy\r");
+            else if (!move_accepted) puts("ERR command\r");
+            else if (!message.value) puts("OK settling\r");
+        }
     } else if (!strcmp(line,"i2c fault") || !strcmp(line,"i2c restore")) {
         message.kind=MSG_FAULT; message.value=!strcmp(line,"i2c fault");
         if (xQueueSend(inbox,&message,0)!=pdPASS) { ++message_drops; puts("ERR busy\r"); }

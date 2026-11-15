@@ -134,19 +134,19 @@ void SysTick_Handler(void)
   /* USER CODE BEGIN SysTick_IRQn 0 */
 
   /* USER CODE END SysTick_IRQn 0 */
+  extern void stage_tick_pin(unsigned high);
+  stage_tick_pin(1);
 #ifdef STAGE_RTOS
   extern volatile unsigned stage_scheduler_running;
   extern void xPortSysTickHandler(void);
-  extern void stage_tick_pin(unsigned high);
-  stage_tick_pin(1);
   if (stage_scheduler_running) {
     uwTick += 1000U / STAGE_TICK_HZ;
     xPortSysTickHandler();
   } else { HAL_IncTick(); }
-  stage_tick_pin(0);
 #else
   HAL_IncTick();
 #endif
+  stage_tick_pin(0);
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
   /* USER CODE END SysTick_IRQn 1 */
