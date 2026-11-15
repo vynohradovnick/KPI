@@ -107,6 +107,7 @@ typedef struct {
     StageMotion motion;
     StageImu imu;
     uint32_t end_ms;
+    uint32_t show_ms;
     uint32_t storage_errors;
     uint32_t journal_cursor;
     uint32_t journal_stop;
@@ -439,6 +440,7 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
                 HAL_GPIO_ReadPin(GPIOA, PIR_PIN) == GPIO_PIN_SET);
             const bool begin = edge && desk.mode == WAITING;
             const bool end = desk.mode == SHOWING && due(now, desk.end_ms) && !edge;
+            if (begin) desk.show_ms = now;
             if (edge && (desk.mode == WAITING || desk.mode == SHOWING)) {
                 desk.end_ms = now + 15000U;
                 desk.mode = SHOWING;
@@ -446,7 +448,7 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
                 desk.mode = WAITING;
             }
             const bool led = desk.mode == SHOWING &&
-                (!desk.light.dim || ((now / 250U) & 1U) == 0U);
+                (!desk.light.dim || (((now - desk.show_ms) / 250U) & 1U) == 0U);
             HAL_GPIO_WritePin(Led_GPIO_Port, Led_Pin, led ? GPIO_PIN_SET : GPIO_PIN_RESET);
             HAL_GPIO_WritePin(GPIOA, GPIO_PIN_7, GPIO_PIN_RESET);
             record_duration(&pir, t);

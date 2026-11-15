@@ -110,7 +110,7 @@ typedef struct {
     StageLight light;
     StageMotion motion;
     StageImu imu;
-    uint32_t end_ms, mount_streak;
+    uint32_t end_ms, show_ms, mount_streak;
     uint16_t light_raw, light_median;
     bool mount;
 } Desk;
@@ -271,10 +271,11 @@ static void control_task(void *arg)
         bool edge=stage_motion_sample(&desk.motion,HAL_GPIO_ReadPin(GPIOA,PIR_PIN)==GPIO_PIN_SET);
         bool begin_show=edge && desk.mode==WAITING;
         bool end_show=desk.mode==SHOWING && due(now,desk.end_ms) && !edge;
+        if (begin_show) desk.show_ms=now;
         if (edge && (desk.mode==WAITING || desk.mode==SHOWING)) {
             desk.mode=SHOWING; desk.end_ms=now+15000U;
         } else if (end_show) desk.mode=WAITING;
-        bool led=desk.mode==SHOWING && (!desk.light.dim || ((now/250U)&1U)==0);
+        bool led=desk.mode==SHOWING && (!desk.light.dim || (((now-desk.show_ms)/250U)&1U)==0);
         HAL_GPIO_WritePin(Led_GPIO_Port,Led_Pin,led?GPIO_PIN_SET:GPIO_PIN_RESET);
         HAL_GPIO_WritePin(GPIOA,GPIO_PIN_12,desk.mount?GPIO_PIN_SET:GPIO_PIN_RESET);
         GPIOA->BSRR=GPIO_PIN_7<<16;
