@@ -71,7 +71,7 @@ class JournalValidation(unittest.TestCase):
 
 
 class CollectorProtocol(unittest.TestCase):
-    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False):
+    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False, mcu_flood=False, control_pause=False):
         class FakeUART:
             def __init__(self):
                 self.chunks = [
@@ -80,6 +80,7 @@ class CollectorProtocol(unittest.TestCase):
                     b"event=1 t_ms=100 stored=1\r\n",
                     b"t_ms=5000 mode=show log_err=0 rx_drop=0\r\n",
                     b"t_ms=10000 mode=show log_err=0 rx_drop=0\r\n"]
+                if mcu_flood:self.chunks[2:2]=[b""]*60
             def __enter__(self): return self
             def __exit__(self, *args): pass
             def read(self, size): return self.chunks.pop(0) if self.chunks else b""
@@ -105,17 +106,22 @@ class CollectorProtocol(unittest.TestCase):
             clock = iter(i * .1 for i in range(10000))
             argv = ["collect_stage.py", "--port", "48504", "--out", str(root / "out"),
                     "--elf", str(elf), "--mcu-ms", "10000"]
-            if alternating_flood:
+            if alternating_flood or mcu_flood or control_pause:
                 scenario=root/"scenario.json"
-                scenario.write_text(json.dumps([{"at_ms":0,"commands":["move on","move off"],"rate_hz":2,"duration_ms":2500}]))
+                item={"at_ms":0,"commands":["move on","move off"],"rate_hz":2}
+                item.update({"duration_mcu_ms":3500} if mcu_flood else {"duration_ms":2500})
+                plan=[item]
+                if control_pause:plan.append({"at_ms":0,"command":"marker","pause_flood_ms":700,"delay_command_ms":500})
+                scenario.write_text(json.dumps(plan))
                 argv += ["--scenario",str(scenario)]
             with patch.object(sys, "argv", argv), \
                     patch.object(collector.time, "monotonic", side_effect=lambda: next(clock)), \
                     patch.object(collector.serial, "serial_for_url", return_value=FakeUART()):
                 result = collector.main()
-            if alternating_flood:
-                sent=[json.loads(line)["command"] for line in (root/"out/commands.jsonl").read_text().splitlines()]
-                return result,[command for command in sent if command.startswith("move ")]
+            if alternating_flood or mcu_flood or control_pause:
+                sent=[json.loads(line) for line in (root/"out/commands.jsonl").read_text().splitlines()]
+                if mcu_flood or control_pause:return result,sent,json.loads((root/"out/S2.result.json").read_text())
+                return result,[row["command"] for row in sent if row["command"].startswith("move ")]
             return result
 
     def test_final_readback_requested_and_validated(self):
@@ -135,6 +141,23 @@ class CollectorProtocol(unittest.TestCase):
         self.assertEqual(result,0)
         self.assertGreaterEqual(len(commands),2)
         self.assertEqual(commands,[["move on","move off"][index%2] for index in range(len(commands))])
+
+    def test_flood_duration_uses_MCU_progress_not_host_elapsed(self):
+        result,commands,summary=self.exercise(False,mcu_flood=True)
+        moves=[row for row in commands if row["command"].startswith("move ")]
+        self.assertEqual(result,0)
+        self.assertGreaterEqual(len(moves),10)
+        self.assertTrue(all(row["mcu_observed_ms"]==0 for row in moves))
+
+    def test_control_guard_delays_command_and_resumes_flood(self):
+        result,commands,summary=self.exercise(False,control_pause=True)
+        guard=summary["control_pauses"][0]
+        marker=next(row for row in commands if row["command"]=="marker")
+        moves=[row for row in commands if row["command"].startswith("move ")]
+        self.assertEqual(result,0)
+        self.assertGreaterEqual(marker["host_elapsed_s"]-guard["begin_host_elapsed_s"],.5)
+        self.assertTrue(moves)
+        self.assertGreaterEqual(moves[0]["host_elapsed_s"],guard["end_host_elapsed_s"])
 
 
 if __name__ == "__main__":

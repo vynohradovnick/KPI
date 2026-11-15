@@ -49,6 +49,8 @@ def main():
     memory_snapshots, task_snapshots, task_details, queue_snapshots, os_snapshots = [], [], [], [], []
     boots = gaps = errors = rx_drops = 0
     flood = None
+    control_pause = None
+    control_pauses = []
     first = last = None
     memory_at = 0
     position = 0
@@ -147,7 +149,14 @@ def main():
                     while position < len(scenario) and elapsed >= scenario[position]["at_ms"]:
                         item = scenario[position]
                         if "rate_hz" in item:
-                            flood = {**item, "next": now, "end": now+item["duration_ms"]/1000}
+                            flood = {**item, "next": now,
+                                     "end": now+item["duration_ms"]/1000 if "duration_ms" in item else None,
+                                     "end_mcu": item["at_ms"]+item["duration_mcu_ms"] if "duration_mcu_ms" in item else None}
+                        elif "pause_flood_ms" in item:
+                            control_pause={**item,"send_at":now+item.get("delay_command_ms",0)/1000,
+                                           "resume_at":now+item["pause_flood_ms"]/1000,"sent":False}
+                            control_pauses.append({"begin_host_elapsed_s":now-started,"begin_mcu_observed_ms":last,
+                                                   "duration_host_ms":item["pause_flood_ms"],"command":item["command"]})
                         else:
                             send(item["command"], item.get("repeats", 1))
                         position += 1
@@ -159,8 +168,16 @@ def main():
                     if ending and log_complete and now-final_at >= 2:
                         state = "verified" if not gaps and not errors else "failed"
                         break
-                if flood and now >= flood["next"]:
-                    if now >= flood["end"]:
+                if control_pause:
+                    if not control_pause["sent"] and now>=control_pause["send_at"]:
+                        send(control_pause["command"],control_pause.get("repeats",1));control_pause["sent"]=True
+                    if now>=control_pause["resume_at"]:
+                        control_pauses[-1].update(end_host_elapsed_s=now-started,end_mcu_observed_ms=last)
+                        control_pause=None
+                        if flood:flood["next"]=now+1/flood["rate_hz"]
+                if flood and now >= flood["next"] and not control_pause:
+                    if ((flood["end"] is not None and now >= flood["end"])
+                            or (flood["end_mcu"] is not None and last-first>=flood["end_mcu"])):
                         flood = None
                     else:
                         sequence = flood.get("commands", [flood.get("command", "status")])
@@ -207,6 +224,7 @@ def main():
         "memory_snapshots": memory_snapshots, "task_snapshots": task_snapshots,
         "task_details": task_details, "queue_snapshots": queue_snapshots, "os_snapshots": os_snapshots,
         "log_complete": log_complete, "elf_sha256": hashes["elf"],
+        "control_pauses": control_pauses,
         "raw_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest() if raw_path.exists() else None,
         "host_elapsed_s": time.monotonic()-started})
     return 0 if state == "verified" else 1
