@@ -135,6 +135,7 @@ C_INCLUDES =  \
 
 ifeq ($(RTOS),1)
 C_DEFS += -DSTAGE_RTOS
+AS_DEFS += -DSTAGE_RTOS
 C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
 endif
 CFLAGS += -flto

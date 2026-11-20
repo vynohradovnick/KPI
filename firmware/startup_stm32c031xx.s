@@ -49,8 +49,17 @@ defined in linker script */
   .weak Reset_Handler
   .type Reset_Handler, %function
 Reset_Handler:
+#ifdef STAGE_RTOS
+  /* Select privileged MSP before startup, including retained-state reset. */
+  movs  r0, #0
+  msr   CONTROL, r0
+  isb
+  ldr   r0, =_estack
+  msr   MSP, r0
+#else
   ldr   r0, =_estack
   mov   sp, r0          /* set stack pointer */
+#endif
 
 /* Copy the data segment initializers from flash to SRAM */
   movs r1, #0

@@ -6,6 +6,10 @@
 #define SLOTS (FLASH_PAGE_SIZE / sizeof(StageRecord))
 
 _Static_assert(sizeof(StageRecord) == 16U, "journal record layout");
+static uint32_t cached_number;
+static unsigned cached_page, cached_slot;
+static bool cache_ready;
+static StageJournalDiagnostics diagnostics;
 
 static uintptr_t address(unsigned page, unsigned slot)
 {
@@ -68,10 +72,24 @@ static uint32_t latest(unsigned *page_out, unsigned *slot_out)
     return number;
 }
 
+static void refresh_cache(void)
+{
+    cached_number=latest(&cached_page,&cached_slot);
+    cache_ready=true;
+}
+
+void stage_journal_init(void)
+{
+    diagnostics=(StageJournalDiagnostics){0};
+    refresh_cache();
+}
+
+StageJournalDiagnostics stage_journal_diagnostics(void) { return diagnostics; }
+
 uint32_t stage_journal_latest(void)
 {
-    unsigned page, slot;
-    return latest(&page, &slot);
+    if (!cache_ready) refresh_cache();
+    return cached_number;
 }
 
 bool stage_journal_read(uint32_t number, StageRecord *record)
@@ -90,8 +108,9 @@ bool stage_journal_read(uint32_t number, StageRecord *record)
 
 bool stage_journal_append(uint32_t uptime_ms, enum StageEvent event)
 {
-    unsigned page, slot;
-    const uint32_t previous = latest(&page, &slot);
+    const uint32_t previous = stage_journal_latest();
+    unsigned page=cached_page, slot=cached_slot;
+    if (diagnostics.blocked) return false;
     if (previous == UINT32_MAX - 1U || HAL_FLASH_Unlock() != HAL_OK) {
         return false;
     }
@@ -111,7 +130,22 @@ bool stage_journal_append(uint32_t uptime_ms, enum StageEvent event)
             .TypeErase = FLASH_TYPEERASE_PAGES, .Page = JOURNAL_PAGE_0 + page, .NbPages = 1
         };
         uint32_t failed_page = 0;
+        ++diagnostics.erase_calls;
+        diagnostics.last_page=erase.Page;
         ok = HAL_FLASHEx_Erase(&erase, &failed_page) == HAL_OK;
+        if (ok) {
+            unsigned uncleared=0;
+            for (unsigned n=0;n<SLOTS;++n) {
+                const StageRecord old=read_slot(page,n);
+                if (!blank(&old)) ++uncleared;
+            }
+            diagnostics.last_uncleared_slots=uncleared;
+            if (uncleared) {
+                ++diagnostics.erase_verify_failures;
+                diagnostics.blocked=true;
+                ok=false;
+            }
+        }
         slot = 0;
     }
     StageRecord r = { .number = previous + 1U, .uptime_ms = uptime_ms, .event = event };
@@ -125,9 +159,14 @@ bool stage_journal_append(uint32_t uptime_ms, enum StageEvent event)
     }
     (void)HAL_FLASH_Lock();
     if (!ok) {
+        if (!diagnostics.blocked) cache_ready=false;
         return false;
     }
     const StageRecord saved = read_slot(page, slot);
-    return valid(&saved) && saved.number == r.number && saved.uptime_ms == r.uptime_ms &&
-           saved.event == r.event;
+    bool verified=valid(&saved) && saved.number == r.number && saved.uptime_ms == r.uptime_ms &&
+                  saved.event == r.event;
+    if (verified) {
+        cached_number=r.number; cached_page=page; cached_slot=slot;
+    } else cache_ready=false;
+    return verified;
 }

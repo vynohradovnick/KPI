@@ -362,6 +362,12 @@ static void task_metrics(void)
     }
     printf("drops inbox=%lu journal=%lu result=%lu ore=%lu\r\n",(unsigned long)message_drops,
         (unsigned long)journal_drops,(unsigned long)result_drops,(unsigned long)serial_ore);
+    xSemaphoreTake(journal_mutex,portMAX_DELAY);
+    StageJournalDiagnostics j=stage_journal_diagnostics();
+    xSemaphoreGive(journal_mutex);
+    printf("JOURNAL erases=%lu erase_verify_failures=%lu uncleared_slots=%lu page=%lu blocked=%u\r\n",
+        (unsigned long)j.erase_calls,(unsigned long)j.erase_verify_failures,
+        (unsigned long)j.last_uncleared_slots,(unsigned long)j.last_page,(unsigned)j.blocked);
 }
 static void os_metrics(void)
 {
@@ -390,6 +396,7 @@ static void command(const char *line)
     else if (!strcmp(line,"log")) {
         xSemaphoreTake(journal_mutex,portMAX_DELAY); journal_stop=stage_journal_latest(); xSemaphoreGive(journal_mutex);
         journal_cursor=journal_stop>255U?journal_stop-255U:1U;
+        GPIOB->BSRR=GPIO_PIN_3;
         printf("log begin last=%lu\r\n",(unsigned long)journal_stop);
     } else if (!strcmp(line,"move on") || !strcmp(line,"move off")) {
         message.kind=MSG_MOVE; message.value=!strcmp(line,"move on");
@@ -413,8 +420,11 @@ static void io_task(void *arg)
 {
     (void)arg; char line[32]; unsigned used=0; bool discard=false;
     uint32_t report_at=HAL_GetTick(); JournalResult result;
+    xSemaphoreTake(journal_mutex,portMAX_DELAY);
+    uint32_t boot_last=stage_journal_latest();
+    xSemaphoreGive(journal_mutex);
     printf("StageCue lab4 | ADC=%s | log_last=%lu | FreeRTOS=11.1.0 tick=%u\r\n",adc_ready?"ok":"init-error",
-        (unsigned long)stage_journal_latest(),(unsigned)configTICK_RATE_HZ);
+        (unsigned long)boot_last,(unsigned)configTICK_RATE_HZ);
     for (;;) {
         /* Only this task calls libc formatting or transmits UART. */
         while (xQueueReceive(journal_results,&result,0)==pdPASS)
@@ -432,7 +442,9 @@ static void io_task(void *arg)
             else if (!discard) line[used++]=c;
         }
         if (journal_cursor) {
-            if (journal_cursor>journal_stop) { journal_cursor=0; puts("log end\r"); }
+            if (journal_cursor>journal_stop) {
+                journal_cursor=0; puts("log end\r"); GPIOB->BSRR=GPIO_PIN_3<<16;
+            }
             else {
                 StageRecord record;
                 xSemaphoreTake(journal_mutex,portMAX_DELAY);
@@ -459,7 +471,7 @@ void stage_rtos_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
     HAL_GPIO_Init(GPIOA,&gpio);
     gpio.Pin=ADC_MARK|GPIO_PIN_11|GPIO_PIN_4|GPIO_PIN_6|GPIO_PIN_7|GPIO_PIN_9|GPIO_PIN_10|GPIO_PIN_12;
     gpio.Mode=GPIO_MODE_OUTPUT_PP; gpio.Pull=GPIO_NOPULL; HAL_GPIO_Init(GPIOA,&gpio);
-    gpio.Pin=GPIO_PIN_0; HAL_GPIO_Init(GPIOB,&gpio);
+    gpio.Pin=GPIO_PIN_0|GPIO_PIN_3; HAL_GPIO_Init(GPIOB,&gpio);
     (void)HAL_I2C_DeInit(bus); stage_bus_init(); adc_ready=adc_setup();
     __HAL_RCC_TIM3_CLK_ENABLE(); TIM3->PSC=SystemCoreClock/1000000U-1U;
     TIM3->ARR=0xffffU; TIM3->EGR=TIM_EGR_UG; TIM3->CR1=TIM_CR1_CEN;
@@ -468,6 +480,7 @@ void stage_rtos_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
     stage_osbench_start(uart);
     return;
 #endif
+    stage_journal_init();
     inbox=xQueueCreate(8,sizeof(Message)); journal_jobs=xQueueCreate(16,sizeof(JournalJob));
     journal_results=xQueueCreate(16,sizeof(JournalResult)); journal_mutex=xSemaphoreCreateMutex();
     configASSERT(inbox && journal_jobs && journal_results && journal_mutex);

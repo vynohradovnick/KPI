@@ -287,11 +287,16 @@ static void handle_command(StageDesk *desk, const char *command, uint32_t now,
     } else if (strcmp(command, "log") == 0) {
         desk->journal_stop = stage_journal_latest();
         desk->journal_cursor = desk->journal_stop > 255U ? desk->journal_stop - 255U : 1U;
+        GPIOB->BSRR = GPIO_PIN_3;
         printf("log begin last=%lu\r\n", (unsigned long)desk->journal_stop);
     } else if (strcmp(command, "metrics") == 0) {
         task_line("pir", pir);
         task_line("ldr", ldr);
         task_line("imu", imu);
+        StageJournalDiagnostics j=stage_journal_diagnostics();
+        printf("JOURNAL erases=%lu erase_verify_failures=%lu uncleared_slots=%lu page=%lu blocked=%u\r\n",
+            (unsigned long)j.erase_calls,(unsigned long)j.erase_verify_failures,
+            (unsigned long)j.last_uncleared_slots,(unsigned long)j.last_page,(unsigned)j.blocked);
     } else if (strcmp(command,"tasks")==0 || strcmp(command,"heap")==0) {
         memory_line();
     } else if (strcmp(command, "i2c fault") == 0) {
@@ -351,6 +356,7 @@ static void service_log(StageDesk *desk)
     if (desk->journal_cursor > desk->journal_stop) {
         desk->journal_cursor = 0;
         puts("log end\r");
+        GPIOB->BSRR = GPIO_PIN_3 << 16;
         return;
     }
     StageRecord record;
@@ -407,13 +413,14 @@ void stage_probe_run(I2C_HandleTypeDef *bus, UART_HandleTypeDef *uart)
     gpio.Pull = GPIO_NOPULL;
     HAL_GPIO_Init(GPIOA, &gpio);
 
-    gpio.Pin = GPIO_PIN_0;
+    gpio.Pin = GPIO_PIN_0 | GPIO_PIN_3;
     HAL_GPIO_Init(GPIOB, &gpio);
 
     (void)HAL_I2C_DeInit(bus);
     stage_bus_init();
     const bool adc_ready = adc_setup();
     timebase_init();
+    stage_journal_init();
     HAL_NVIC_SetPriority(USART2_IRQn, 2U, 0U);
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     __HAL_UART_ENABLE_IT(uart, UART_IT_RXNE);
