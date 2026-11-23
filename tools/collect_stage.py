@@ -41,7 +41,10 @@ def main():
     parser.add_argument("--scenario", type=Path)
     parser.add_argument("--allow-rx-drop", action="store_true")
     parser.add_argument("--initial-last", type=int, default=0)
+    parser.add_argument("--passive", action="store_true", help="MCU-timed fixture owns all UART input")
     args = parser.parse_args()
+    if args.passive and args.scenario:
+        parser.error("passive input cannot also run a host UART scenario")
     args.out.mkdir(parents=True, exist_ok=True)
     scenario = json.loads(args.scenario.read_text()) if args.scenario else []
     scenario.sort(key=lambda item: item["at_ms"])
@@ -68,6 +71,7 @@ def main():
     save(args.out / "identity.json", {"elf": str(args.elf.resolve()), "sha256": hashes,
          "port": args.port, "target_mcu_ms": args.mcu_ms,
          "initial_last": args.initial_last,
+         "input_mode": "MCU-timed fixture; no host TX" if args.passive else "host UART",
          "scenario": scenario, "collector": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()})
     try:
         with serial.serial_for_url(f"rfc2217://127.0.0.1:{args.port}", 115200,
@@ -75,6 +79,8 @@ def main():
                 (args.out / "uart.raw").open("wb", buffering=0) as raw, \
                 (args.out / "commands.jsonl").open("w", buffering=1) as sent:
             def send(command, repeats=1):
+                if args.passive:
+                    return
                 payload = (command + "\n").encode() * repeats
                 uart.write(payload)
                 item = {"mcu_observed_ms": last, "host_elapsed_s": time.monotonic()-started,
@@ -215,6 +221,7 @@ def main():
     save(args.out / "S2.result.json", {"state": state, "detail": detail,
         "mcu_start_ms": first, "mcu_end_ms": last, "mcu_elapsed_ms": elapsed,
         "target_mcu_ms": args.mcu_ms, "status_count": len(statuses), "boot_lines_observed": boots,
+        "input_mode": "MCU-timed fixture; no host TX" if args.passive else "host UART",
         "status_gaps": gaps, "storage_errors": errors, "event_count": len(events),
         "rx_drops": rx_drops,
         "journal_records": len(records), "journal_records_matched": matching,

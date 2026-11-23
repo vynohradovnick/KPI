@@ -21,7 +21,6 @@ def main():
     text = ""
     commands = []
     begun = time.monotonic()
-    next_isr = None
     isr_sent = 0
     state = "timeout"
     with serial.serial_for_url(f"rfc2217://127.0.0.1:{args.port}", 115200, timeout=.01) as uart, \
@@ -33,13 +32,11 @@ def main():
                 text += chunk.decode(errors="replace")
             now = time.monotonic()
             if args.mode == "isr" and "BENCH start" in text:
-                if next_isr is None:
-                    next_isr = now+.1
-                if isr_sent < 30 and now >= next_isr:
+                ready = [int(n) for n in re.findall(r"BENCH ready trial=(\d+)\r?\n", text)]
+                if ready and max(ready) == isr_sent and isr_sent < 30:
                     uart.write(b"x")
-                    commands.append({"byte": "x", "host_elapsed_s": now-begun})
+                    commands.append({"byte": "x", "trial": isr_sent, "host_elapsed_s": now-begun})
                     isr_sent += 1
-                    next_isr += .25
             if "BENCH done\r\n" in text or "BENCH stack done\r\n" in text:
                 state = "completed"
                 break

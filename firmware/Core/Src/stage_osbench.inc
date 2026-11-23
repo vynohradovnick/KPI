@@ -80,6 +80,7 @@ static void bench_report_task(void *arg)
     if (STAGE_DIAG==1 || STAGE_DIAG==2 || STAGE_DIAG==6 || STAGE_DIAG==7) {
         for (bench_round=0;bench_round<30;++bench_round) {
             if (STAGE_DIAG!=7) xTaskNotifyGive(bench_low);
+            else printf("BENCH ready trial=%lu\r\n",(unsigned long)bench_round);
             ulTaskNotifyTake(pdTRUE,portMAX_DELAY);
             printf("BENCH trial=%lu latency=%lu unit=%s\r\n",(unsigned long)bench_round,
                 (unsigned long)bench_wait[bench_round],STAGE_DIAG>=6?"us":"ms");

@@ -71,7 +71,7 @@ class JournalValidation(unittest.TestCase):
 
 
 class CollectorProtocol(unittest.TestCase):
-    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False, mcu_flood=False, control_pause=False):
+    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False, mcu_flood=False, control_pause=False, passive=False):
         class FakeUART:
             def __init__(self):
                 self.chunks = [
@@ -81,10 +81,15 @@ class CollectorProtocol(unittest.TestCase):
                     b"t_ms=5000 mode=show log_err=0 rx_drop=0\r\n",
                     b"t_ms=10000 mode=show log_err=0 rx_drop=0\r\n"]
                 if mcu_flood:self.chunks[2:2]=[b""]*60
+                if passive:self.chunks.extend([
+                    b"HEAP free=600 min_ever_free=600 total=8192\r\n",
+                    b"task=pir n=1000 miss=0 late_max_ms=1 work_max_us=20\r\n",
+                    b"log begin last=1\r\nlog n=1 t_ms=100 event=1\r\nlog end\r\n"])
             def __enter__(self): return self
             def __exit__(self, *args): pass
             def read(self, size): return self.chunks.pop(0) if self.chunks else b""
             def write(self, data):
+                if passive:raise AssertionError("host TX would interfere with MCU-timed fixture")
                 if data == b"heap\n" or data == b"tasks\n":
                     self.chunks.append(b"HEAP c_arena=1032 c_used=1032 msp_used=888 elapsed_ms=10000 ore=0\r\n")
                 if data == b"metrics\n":
@@ -106,6 +111,7 @@ class CollectorProtocol(unittest.TestCase):
             clock = iter(i * .1 for i in range(10000))
             argv = ["collect_stage.py", "--port", "48504", "--out", str(root / "out"),
                     "--elf", str(elf), "--mcu-ms", "10000"]
+            if passive:argv.append("--passive")
             if alternating_flood or mcu_flood or control_pause:
                 scenario=root/"scenario.json"
                 item={"at_ms":0,"commands":["move on","move off"],"rate_hz":2}
@@ -118,6 +124,7 @@ class CollectorProtocol(unittest.TestCase):
                     patch.object(collector.time, "monotonic", side_effect=lambda: next(clock)), \
                     patch.object(collector.serial, "serial_for_url", return_value=FakeUART()):
                 result = collector.main()
+            if passive:self.assertEqual((root/"out/commands.jsonl").read_text(), "")
             if alternating_flood or mcu_flood or control_pause:
                 sent=[json.loads(line) for line in (root/"out/commands.jsonl").read_text().splitlines()]
                 if mcu_flood or control_pause:return result,sent,json.loads((root/"out/S2.result.json").read_text())
@@ -135,6 +142,9 @@ class CollectorProtocol(unittest.TestCase):
 
     def test_final_snapshot_with_delayed_ack_passes(self):
         self.assertEqual(self.exercise(False, delayed_ack=True), 0)
+
+    def test_passive_collection_never_writes_host_UART(self):
+        self.assertEqual(self.exercise(False, passive=True), 0)
 
     def test_timed_alternating_commands_are_sent_in_order(self):
         result,commands=self.exercise(False,alternating_flood=True)
