@@ -182,7 +182,7 @@ void USART2_IRQHandler(void)
 #if defined(STAGE_DIAG) && STAGE_DIAG == 7
         if (tasks[0]) vTaskNotifyGiveFromISR(tasks[0], &woken);
 #else
-        if (tasks[3]) vTaskNotifyGiveFromISR(tasks[3], &woken);
+        /* The console consumes this ring on its bounded 10 ms wait. */
 #endif
     }
     GPIOA->BSRR = GPIO_PIN_11<<16;
