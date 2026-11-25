@@ -1,6 +1,7 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
+firmware = 'firmware/build-rtos/firmware-erased.hex'
+elf = 'firmware/build-rtos/firmware.elf'
 
-rfc2217ServerPort = 49361
+rfc2217ServerPort = 48504
+vcdFile = 'firmware/build-rtos/demo-lab4.vcd'

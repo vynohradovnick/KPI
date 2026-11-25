@@ -3,3 +3,4 @@ firmware/build/
 firmware/build-*/
 wokwi.vcd
 *.swp
+__pycache__/

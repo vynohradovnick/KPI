@@ -3,7 +3,7 @@
 Підказки для оператора демонстраційного стенда. Команда: Виноградов
 Ніколай Денисович і Кузьменко Юлія Сергіївна, ІО-з31.
 
-Плата Nucleo-C031C6. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi.
+Плата Nucleo-C031C6. Збірка Docker з Ubuntu 24.04; STM32 HAL і Wokwi.
 
 ```sh
 make build
@@ -18,6 +18,8 @@ PIR, LDR і MPU-6050 та видає телеметрію через USART2, 115
 - [Сенсорний стенд і перевірки ЛР2](docs/lab2.md)
 - [Режими, журнал і план експериментів ЛР3](docs/lab3.md)
 - [Задачі та взаємодія FreeRTOS](docs/rtos-design.md)
+- [Порівняння головного циклу та FreeRTOS](docs/comparison.md)
+- [Результати ЛР4](docs/lab4-report.md)
 
 Поточна конфігурація збирає FreeRTOS у `firmware/build-rtos`.
 Для версії з головним циклом: `make build RTOS=0`, результат у
