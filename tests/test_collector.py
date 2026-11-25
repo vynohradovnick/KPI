@@ -71,9 +71,11 @@ class JournalValidation(unittest.TestCase):
 
 
 class CollectorProtocol(unittest.TestCase):
-    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False, mcu_flood=False, control_pause=False, passive=False):
+    def exercise(self, missing_record, after_snapshot=False, delayed_ack=False, alternating_flood=False, mcu_flood=False, control_pause=False, passive=False, busy_tail=False):
         class FakeUART:
             def __init__(self):
+                self.busy = False
+                self.recovery_scheduled = False
                 self.chunks = [
                     b"StageCue lab3\r\n",
                     b"t_ms=0 mode=wait log_err=0 rx_drop=0\r\n",
@@ -81,15 +83,27 @@ class CollectorProtocol(unittest.TestCase):
                     b"t_ms=5000 mode=show log_err=0 rx_drop=0\r\n",
                     b"t_ms=10000 mode=show log_err=0 rx_drop=0\r\n"]
                 if mcu_flood:self.chunks[2:2]=[b""]*60
+                if alternating_flood or control_pause:self.chunks[2:2]=[b""]*30
                 if passive:self.chunks.extend([
                     b"HEAP free=600 min_ever_free=600 total=8192\r\n",
                     b"task=pir n=1000 miss=0 late_max_ms=1 work_max_us=20\r\n",
                     b"log begin last=1\r\nlog n=1 t_ms=100 event=1\r\nlog end\r\n"])
             def __enter__(self): return self
             def __exit__(self, *args): pass
-            def read(self, size): return self.chunks.pop(0) if self.chunks else b""
+            def read(self, size):
+                data = self.chunks.pop(0) if self.chunks else b""
+                if busy_tail and data.startswith(b"t_ms=10000 "):
+                    self.busy = True
+                if data.startswith(b"t_ms=11000 "):
+                    self.busy = False
+                return data
             def write(self, data):
                 if passive:raise AssertionError("host TX would interfere with MCU-timed fixture")
+                if data == b"\n" and not self.recovery_scheduled:
+                    self.chunks.append(b"t_ms=11000 mode=show log_err=0 rx_drop=0\r\n")
+                    self.recovery_scheduled = True
+                if self.busy and data in (b"metrics\n", b"tasks\n", b"heap\n", b"log\n"):
+                    return
                 if data == b"heap\n" or data == b"tasks\n":
                     self.chunks.append(b"HEAP c_arena=1032 c_used=1032 msp_used=888 elapsed_ms=10000 ore=0\r\n")
                 if data == b"metrics\n":
@@ -112,10 +126,11 @@ class CollectorProtocol(unittest.TestCase):
             argv = ["collect_stage.py", "--port", "48504", "--out", str(root / "out"),
                     "--elf", str(elf), "--mcu-ms", "10000"]
             if passive:argv.append("--passive")
-            if alternating_flood or mcu_flood or control_pause:
+            if alternating_flood or mcu_flood or control_pause or busy_tail:
                 scenario=root/"scenario.json"
                 item={"at_ms":0,"commands":["move on","move off"],"rate_hz":2}
                 item.update({"duration_mcu_ms":3500} if mcu_flood else {"duration_ms":2500})
+                if busy_tail:item={"at_ms":0,"command":"status","rate_hz":100,"duration_mcu_ms":10000}
                 plan=[item]
                 if control_pause:plan.append({"at_ms":0,"command":"marker","pause_flood_ms":700,"delay_command_ms":500})
                 scenario.write_text(json.dumps(plan))
@@ -125,14 +140,22 @@ class CollectorProtocol(unittest.TestCase):
                     patch.object(collector.serial, "serial_for_url", return_value=FakeUART()):
                 result = collector.main()
             if passive:self.assertEqual((root/"out/commands.jsonl").read_text(), "")
-            if alternating_flood or mcu_flood or control_pause:
+            if alternating_flood or mcu_flood or control_pause or busy_tail:
                 sent=[json.loads(line) for line in (root/"out/commands.jsonl").read_text().splitlines()]
-                if mcu_flood or control_pause:return result,sent,json.loads((root/"out/S2.result.json").read_text())
+                if mcu_flood or control_pause or busy_tail:return result,sent,json.loads((root/"out/S2.result.json").read_text())
                 return result,[row["command"] for row in sent if row["command"].startswith("move ")]
             return result
 
     def test_final_readback_requested_and_validated(self):
         self.assertEqual(self.exercise(False), 0)
+
+    def test_final_queries_wait_for_MCU_progress_after_flood(self):
+        result, sent, summary = self.exercise(False, busy_tail=True)
+        self.assertEqual(result, 0)
+        self.assertTrue(summary["journal_validation"])
+        final = [row for row in sent if row["command"] in ("metrics", "tasks", "log")]
+        self.assertTrue(final)
+        self.assertTrue(all(row["mcu_observed_ms"] >= 11000 for row in final))
 
     def test_final_empty_readback_fails_after_real_request(self):
         self.assertEqual(self.exercise(True), 1)

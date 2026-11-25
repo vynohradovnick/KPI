@@ -62,6 +62,8 @@ def main():
     state = "running"
     detail = ""
     ending = False
+    final_queries_sent = False
+    drain_until = None
     log_complete = False
     final_log_started = False
     final_last = None
@@ -126,7 +128,7 @@ def main():
                         if event:
                             events.append(tuple(map(int, event.groups())))
                         header = re.fullmatch(r"log begin last=(\d+)", text)
-                        if header and ending:
+                        if header and ending and final_queries_sent:
                             final_log_started = True
                             final_last = int(header[1])
                             final_acknowledged = sum(stored == 1 for kind, stamp, stored in events)
@@ -152,7 +154,7 @@ def main():
                             raise ValueError(text)
                 if last is not None:
                     elapsed = last-first
-                    while position < len(scenario) and elapsed >= scenario[position]["at_ms"]:
+                    while not ending and position < len(scenario) and elapsed >= scenario[position]["at_ms"]:
                         item = scenario[position]
                         if "rate_hz" in item:
                             flood = {**item, "next": now,
@@ -169,9 +171,19 @@ def main():
                     if elapsed >= memory_at and not ending:
                         send("heap"); memory_at += 60_000
                     if elapsed >= args.mcu_ms and not ending:
-                        ending = True; final_at = now
-                        send("metrics"); send("tasks"); send("log")
-                    if ending and log_complete and now-final_at >= 2:
+                        ending = True
+                        if not args.passive and (flood is not None or rx_drops):
+                            drain_until = last + 1000
+                            send("")
+                        flood = None
+                        control_pause = None
+                    if ending and not final_queries_sent and (drain_until is None or last >= drain_until):
+                        final_queries_sent = True
+                        final_at = now
+                        if drain_until is not None:
+                            send("")
+                        send("metrics"); send("tasks"); send("heap"); send("log")
+                    if ending and log_complete and final_at is not None and now-final_at >= 2:
                         state = "verified" if not gaps and not errors else "failed"
                         break
                 if control_pause:
@@ -193,7 +205,7 @@ def main():
                         flood["next"] += 1/flood["rate_hz"]
                 if now-activity > 60:
                     raise TimeoutError("no UART progress for 60 host seconds; MCU duration unproved")
-                if ending and now-final_at > 90:
+                if ending and final_at is not None and now-final_at > 90:
                     raise TimeoutError("final journal readback did not finish")
     except Exception as exc:
         state, detail = "failed", str(exc)

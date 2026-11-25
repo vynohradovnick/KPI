@@ -1,5 +1,6 @@
 RTOS ?= 1
 IMAGE ?= stagecue-stm32-build:local
+PYTHON ?= python3
 
 .PHONY: image build clean
 
@@ -25,3 +26,7 @@ test:
 		firmware/Core/Src/stage_journal.c tests/test_stage_journal.c \
 		-o firmware/build/test_stage_journal
 	./firmware/build/test_stage_journal
+
+.PHONY: test-collector
+test-collector:
+	"$(PYTHON)" -m unittest discover -s tests -p 'test_*.py'
