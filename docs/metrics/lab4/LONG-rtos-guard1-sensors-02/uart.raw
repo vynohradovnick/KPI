@@ -1,0 +1,576 @@
+StageCue lab4 | ADC=ok | log_last=128 | FreeRTOS=11.1.0 tick=1000
+t_ms=59 mode=wait pir=0 adc=1000 med=1000 dim=0 imu=stale mount=0 a_mg=0,0,0 log_err=0 rx_drop=0
+OS task=console runtime_ms=17 total_ms=101 free_min_words=278 prio=1
+OS task=IDLE runtime_ms=11 total_ms=101 free_min_words=75 prio=0
+OS task=imu runtime_ms=27 total_ms=101 free_min_words=190 prio=2
+OS task=cue runtime_ms=41 total_ms=101 free_min_words=199 prio=4
+OS task=light runtime_ms=0 total_ms=101 free_min_words=111 prio=3
+OS task=journal runtime_ms=0 total_ms=101 free_min_words=141 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=288 switches=45 idle_loops=3978 elapsed_ms=134
+t_ms=5059 mode=wait pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=5081 stored=1
+OK settling
+event=2 t_ms=5641 stored=1
+event=1 t_ms=5671 stored=1
+event=3 t_ms=6081 stored=1
+OK settling
+event=2 t_ms=6621 stored=1
+event=1 t_ms=6651 stored=1
+event=3 t_ms=7091 stored=1
+OK settling
+event=2 t_ms=7621 stored=1
+event=1 t_ms=7651 stored=1
+event=3 t_ms=8091 stored=1
+OK settling
+event=2 t_ms=8641 stored=1
+event=1 t_ms=8671 stored=1
+event=3 t_ms=9091 stored=1
+OK settling
+event=2 t_ms=9641 stored=1
+event=1 t_ms=9671 stored=1
+t_ms=10059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=10091 stored=1
+OK settling
+event=2 t_ms=10641 stored=1
+event=1 t_ms=10671 stored=1
+event=3 t_ms=11091 stored=1
+OK settling
+event=2 t_ms=11641 stored=1
+event=1 t_ms=11671 stored=1
+event=3 t_ms=12091 stored=1
+OK settling
+event=2 t_ms=12621 stored=1
+event=1 t_ms=12651 stored=1
+event=3 t_ms=13091 stored=1
+OK settling
+event=2 t_ms=13641 stored=1
+event=1 t_ms=13671 stored=1
+event=3 t_ms=14091 stored=1
+OK settling
+event=2 t_ms=14641 stored=1
+event=1 t_ms=14671 stored=1
+t_ms=15059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=15081 stored=1
+OK settling
+event=2 t_ms=15641 stored=1
+event=1 t_ms=15671 stored=1
+event=3 t_ms=16091 stored=1
+OK settling
+event=2 t_ms=16621 stored=1
+event=1 t_ms=16651 stored=1
+event=3 t_ms=17091 stored=1
+OK settling
+event=2 t_ms=17641 stored=1
+event=1 t_ms=17671 stored=1
+event=3 t_ms=18081 stored=1
+OK settling
+event=2 t_ms=18621 stored=1
+event=1 t_ms=18651 stored=1
+event=3 t_ms=19091 stored=1
+OK settling
+event=2 t_ms=19641 stored=1
+event=1 t_ms=19671 stored=1
+t_ms=20059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=20081 stored=1
+OK settling
+event=2 t_ms=20641 stored=1
+event=1 t_ms=20671 stored=1
+event=3 t_ms=21081 stored=1
+OK settling
+event=2 t_ms=21641 stored=1
+event=1 t_ms=21671 stored=1
+event=3 t_ms=22091 stored=1
+OK settling
+event=2 t_ms=22621 stored=1
+event=1 t_ms=22651 stored=1
+event=3 t_ms=23091 stored=1
+OK settling
+event=2 t_ms=23621 stored=1
+event=1 t_ms=23651 stored=1
+event=3 t_ms=24091 stored=1
+OK settling
+event=2 t_ms=24641 stored=1
+event=1 t_ms=24671 stored=1
+t_ms=25059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=25091 stored=1
+OK settling
+event=2 t_ms=25621 stored=1
+event=1 t_ms=25651 stored=1
+event=3 t_ms=26091 stored=1
+OK settling
+event=2 t_ms=26641 stored=1
+event=1 t_ms=26671 stored=1
+event=3 t_ms=27091 stored=1
+OK settling
+event=2 t_ms=27641 stored=1
+event=1 t_ms=27671 stored=1
+event=3 t_ms=28091 stored=1
+OK settling
+event=2 t_ms=28641 stored=1
+event=1 t_ms=28671 stored=1
+event=3 t_ms=29091 stored=1
+OK settling
+event=2 t_ms=29641 stored=1
+event=1 t_ms=29671 stored=1
+t_ms=30059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=30091 stored=1
+OK settling
+event=2 t_ms=30641 stored=1
+event=1 t_ms=30671 stored=1
+event=3 t_ms=31091 stored=1
+OK settling
+event=2 t_ms=31641 stored=1
+event=1 t_ms=31671 stored=1
+event=3 t_ms=32091 stored=1
+OK settling
+event=2 t_ms=32641 stored=1
+event=1 t_ms=32671 stored=1
+event=3 t_ms=33091 stored=1
+OK settling
+event=2 t_ms=33641 stored=1
+event=1 t_ms=33671 stored=1
+event=3 t_ms=34091 stored=1
+OK settling
+event=2 t_ms=34641 stored=1
+event=1 t_ms=34671 stored=1
+t_ms=35059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=35091 stored=1
+OK settling
+event=2 t_ms=35641 stored=1
+event=1 t_ms=35671 stored=1
+event=3 t_ms=36091 stored=1
+OK settling
+event=2 t_ms=36641 stored=1
+event=1 t_ms=36671 stored=1
+event=3 t_ms=37091 stored=1
+OK settling
+event=2 t_ms=37641 stored=1
+event=1 t_ms=37671 stored=1
+event=3 t_ms=38091 stored=1
+OK settling
+event=2 t_ms=38641 stored=1
+event=1 t_ms=38671 stored=1
+event=3 t_ms=39091 stored=1
+OK settling
+event=2 t_ms=39641 stored=1
+event=1 t_ms=39671 stored=1
+t_ms=40059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=40091 stored=1
+OK settling
+event=2 t_ms=40641 stored=1
+event=1 t_ms=40671 stored=1
+event=3 t_ms=41091 stored=1
+OK settling
+event=2 t_ms=41641 stored=1
+event=1 t_ms=41671 stored=1
+event=3 t_ms=42091 stored=1
+OK settling
+event=2 t_ms=42641 stored=1
+event=1 t_ms=42671 stored=1
+event=3 t_ms=43091 stored=1
+OK settling
+event=2 t_ms=43641 stored=1
+event=1 t_ms=43671 stored=1
+event=3 t_ms=44091 stored=1
+OK settling
+event=2 t_ms=44641 stored=1
+event=1 t_ms=44671 stored=1
+t_ms=45059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=45091 stored=1
+OK settling
+event=2 t_ms=45641 stored=1
+event=1 t_ms=45671 stored=1
+event=3 t_ms=46091 stored=1
+OK settling
+event=2 t_ms=46641 stored=1
+event=1 t_ms=46671 stored=1
+event=3 t_ms=47091 stored=1
+OK settling
+event=2 t_ms=47641 stored=1
+event=1 t_ms=47671 stored=0
+event=3 t_ms=48101 stored=0
+OK settling
+event=2 t_ms=48641 stored=0
+event=1 t_ms=48671 stored=0
+event=3 t_ms=49091 stored=0
+OK settling
+event=2 t_ms=49641 stored=0
+event=1 t_ms=49671 stored=0
+t_ms=50059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=7 rx_drop=0
+event=3 t_ms=50091 stored=0
+OK settling
+event=2 t_ms=50641 stored=0
+event=1 t_ms=50671 stored=0
+event=3 t_ms=51101 stored=0
+OK settling
+event=2 t_ms=51641 stored=0
+event=1 t_ms=51671 stored=0
+event=3 t_ms=52091 stored=0
+OK settling
+event=2 t_ms=52641 stored=0
+event=1 t_ms=52671 stored=0
+event=3 t_ms=53101 stored=0
+OK settling
+event=2 t_ms=53641 stored=0
+event=1 t_ms=53671 stored=0
+event=3 t_ms=54091 stored=0
+OK settling
+event=2 t_ms=54641 stored=0
+event=1 t_ms=54671 stored=0
+t_ms=55059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=22 rx_drop=0
+event=3 t_ms=55091 stored=0
+OK settling
+event=2 t_ms=55641 stored=0
+event=1 t_ms=55671 stored=0
+event=3 t_ms=56091 stored=0
+OK settling
+event=2 t_ms=56641 stored=0
+event=1 t_ms=56671 stored=0
+event=3 t_ms=57091 stored=0
+OK settling
+event=2 t_ms=57641 stored=0
+event=1 t_ms=57671 stored=0
+event=3 t_ms=58091 stored=0
+OK settling
+event=2 t_ms=58641 stored=0
+event=1 t_ms=58671 stored=0
+event=3 t_ms=59091 stored=0
+OK settling
+event=2 t_ms=59641 stored=0
+event=1 t_ms=59671 stored=0
+t_ms=60059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=37 rx_drop=0
+OS task=console runtime_ms=760 total_ms=60094 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=35131 total_ms=60094 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=60094 free_min_words=111 prio=3
+OS task=cue runtime_ms=41 total_ms=60094 free_min_words=199 prio=4
+OS task=imu runtime_ms=24027 total_ms=60094 free_min_words=190 prio=2
+OS task=journal runtime_ms=130 total_ms=60094 free_min_words=139 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=320 switches=25556 idle_loops=14318345 elapsed_ms=60130
+event=3 t_ms=60191 stored=0
+OK settling
+event=2 t_ms=60641 stored=0
+event=1 t_ms=60671 stored=0
+event=3 t_ms=61091 stored=0
+OK settling
+event=2 t_ms=61641 stored=0
+event=1 t_ms=61671 stored=0
+event=3 t_ms=62091 stored=0
+OK settling
+event=2 t_ms=62641 stored=0
+event=1 t_ms=62671 stored=0
+event=3 t_ms=63091 stored=0
+OK settling
+event=2 t_ms=63641 stored=0
+event=1 t_ms=63671 stored=0
+event=3 t_ms=64091 stored=0
+OK settling
+event=2 t_ms=64641 stored=0
+event=1 t_ms=64671 stored=0
+t_ms=65059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=52 rx_drop=0
+t_ms=70059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=52 rx_drop=0
+t_ms=75059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=52 rx_drop=0
+event=2 t_ms=79671 stored=0
+event=1 t_ms=79691 stored=0
+t_ms=80059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=54 rx_drop=0
+t_ms=85059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=54 rx_drop=0
+t_ms=90059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=54 rx_drop=0
+event=2 t_ms=94691 stored=0
+event=1 t_ms=94711 stored=0
+t_ms=95059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=56 rx_drop=0
+t_ms=100059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=56 rx_drop=0
+t_ms=105059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=56 rx_drop=0
+event=2 t_ms=109711 stored=0
+event=1 t_ms=109731 stored=0
+t_ms=110059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=58 rx_drop=0
+t_ms=115059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=58 rx_drop=0
+t_ms=120059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=58 rx_drop=0
+OS task=console runtime_ms=1013 total_ms=120095 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=70878 total_ms=120095 free_min_words=75 prio=0
+OS task=light runtime_ms=1 total_ms=120095 free_min_words=111 prio=3
+OS task=cue runtime_ms=41 total_ms=120095 free_min_words=199 prio=4
+OS task=imu runtime_ms=48027 total_ms=120095 free_min_words=190 prio=2
+OS task=journal runtime_ms=130 total_ms=120095 free_min_words=139 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=320 switches=50728 idle_loops=28913344 elapsed_ms=120132
+event=2 t_ms=124731 stored=0
+event=1 t_ms=124751 stored=0
+t_ms=125059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=60 rx_drop=0
+t_ms=130059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=60 rx_drop=0
+t_ms=135059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=60 rx_drop=0
+event=2 t_ms=139751 stored=0
+event=1 t_ms=139771 stored=0
+t_ms=140059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=62 rx_drop=0
+t_ms=145059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=62 rx_drop=0
+t_ms=150059 mode=show pir=0 adc=1000 med=1000 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=62 rx_drop=0
+task=pir n=15005 miss=0 late_max_ms=6 work_max_us=259
+detail=pir min_us=44 avg_us=98 jitter_max_ms=4 invalid=0
+task=ldr n=3001 miss=0 late_max_ms=6 work_max_us=146
+detail=ldr min_us=128 avg_us=131 jitter_max_ms=4 invalid=0
+task=imu n=7503 miss=0 late_max_ms=2 work_max_us=11520
+detail=imu min_us=7726 avg_us=7743 jitter_max_ms=0 invalid=0
+drops inbox=0 journal=0 result=0 ore=0
+JOURNAL erases=2 erase_verify_failures=1 uncleared_slots=128 page=14 blocked=1
+OS task=console runtime_ms=1185 total_ms=150165 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=88743 total_ms=150165 free_min_words=75 prio=0
+OS task=imu runtime_ms=60051 total_ms=150165 free_min_words=190 prio=2
+OS task=cue runtime_ms=41 total_ms=150165 free_min_words=199 prio=4
+OS task=light runtime_ms=1 total_ms=150165 free_min_words=111 prio=3
+OS task=journal runtime_ms=130 total_ms=150165 free_min_words=139 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=320 switches=63313 idle_loops=36208295 elapsed_ms=150210
+log begin last=256
+log n=1 t_ms=100 event=1
+log n=2 t_ms=200 event=2
+log n=3 t_ms=300 event=3
+log n=4 t_ms=400 event=4
+log n=5 t_ms=500 event=5
+log n=6 t_ms=600 event=6
+log n=7 t_ms=700 event=1
+log n=8 t_ms=800 event=2
+log n=9 t_ms=900 event=3
+log n=10 t_ms=1000 event=4
+log n=11 t_ms=1100 event=5
+log n=12 t_ms=1200 event=6
+log n=13 t_ms=1300 event=1
+log n=14 t_ms=1400 event=2
+log n=15 t_ms=1500 event=3
+log n=16 t_ms=1600 event=4
+log n=17 t_ms=1700 event=5
+log n=18 t_ms=1800 event=6
+log n=19 t_ms=1900 event=1
+log n=20 t_ms=2000 event=2
+log n=21 t_ms=2100 event=3
+log n=22 t_ms=2200 event=4
+log n=23 t_ms=2300 event=5
+log n=24 t_ms=2400 event=6
+log n=25 t_ms=2500 event=1
+log n=26 t_ms=2600 event=2
+log n=27 t_ms=2700 event=3
+log n=28 t_ms=2800 event=4
+log n=29 t_ms=2900 event=5
+log n=30 t_ms=3000 event=6
+log n=31 t_ms=3100 event=1
+log n=32 t_ms=3200 event=2
+log n=33 t_ms=3300 event=3
+log n=34 t_ms=3400 event=4
+log n=35 t_ms=3500 event=5
+log n=36 t_ms=3600 event=6
+log n=37 t_ms=3700 event=1
+log n=38 t_ms=3800 event=2
+log n=39 t_ms=3900 event=3
+log n=40 t_ms=4000 event=4
+log n=41 t_ms=4100 event=5
+log n=42 t_ms=4200 event=6
+log n=43 t_ms=4300 event=1
+log n=44 t_ms=4400 event=2
+log n=45 t_ms=4500 event=3
+log n=46 t_ms=4600 event=4
+log n=47 t_ms=4700 event=5
+log n=48 t_ms=4800 event=6
+log n=49 t_ms=4900 event=1
+log n=50 t_ms=5000 event=2
+log n=51 t_ms=5100 event=3
+log n=52 t_ms=5200 event=4
+log n=53 t_ms=5300 event=5
+log n=54 t_ms=5400 event=6
+log n=55 t_ms=5500 event=1
+log n=56 t_ms=5600 event=2
+log n=57 t_ms=5700 event=3
+log n=58 t_ms=5800 event=4
+log n=59 t_ms=5900 event=5
+log n=60 t_ms=6000 event=6
+log n=61 t_ms=6100 event=1
+log n=62 t_ms=6200 event=2
+log n=63 t_ms=6300 event=3
+log n=64 t_ms=6400 event=4
+log n=65 t_ms=6500 event=5
+log n=66 t_ms=6600 event=6
+log n=67 t_ms=6700 event=1
+log n=68 t_ms=6800 event=2
+log n=69 t_ms=6900 event=3
+log n=70 t_ms=7000 event=4
+log n=71 t_ms=7100 event=5
+log n=72 t_ms=7200 event=6
+log n=73 t_ms=7300 event=1
+log n=74 t_ms=7400 event=2
+log n=75 t_ms=7500 event=3
+log n=76 t_ms=7600 event=4
+log n=77 t_ms=7700 event=5
+log n=78 t_ms=7800 event=6
+log n=79 t_ms=7900 event=1
+log n=80 t_ms=8000 event=2
+log n=81 t_ms=8100 event=3
+log n=82 t_ms=8200 event=4
+log n=83 t_ms=8300 event=5
+log n=84 t_ms=8400 event=6
+log n=85 t_ms=8500 event=1
+log n=86 t_ms=8600 event=2
+log n=87 t_ms=8700 event=3
+log n=88 t_ms=8800 event=4
+log n=89 t_ms=8900 event=5
+log n=90 t_ms=9000 event=6
+log n=91 t_ms=9100 event=1
+log n=92 t_ms=9200 event=2
+log n=93 t_ms=9300 event=3
+log n=94 t_ms=9400 event=4
+log n=95 t_ms=9500 event=5
+log n=96 t_ms=9600 event=6
+log n=97 t_ms=9700 event=1
+log n=98 t_ms=9800 event=2
+log n=99 t_ms=9900 event=3
+log n=100 t_ms=10000 event=4
+log n=101 t_ms=10100 event=5
+log n=102 t_ms=10200 event=6
+log n=103 t_ms=10300 event=1
+log n=104 t_ms=10400 event=2
+log n=105 t_ms=10500 event=3
+log n=106 t_ms=10600 event=4
+log n=107 t_ms=10700 event=5
+log n=108 t_ms=10800 event=6
+log n=109 t_ms=10900 event=1
+log n=110 t_ms=11000 event=2
+log n=111 t_ms=11100 event=3
+log n=112 t_ms=11200 event=4
+log n=113 t_ms=11300 event=5
+log n=114 t_ms=11400 event=6
+log n=115 t_ms=11500 event=1
+log n=116 t_ms=11600 event=2
+log n=117 t_ms=11700 event=3
+log n=118 t_ms=11800 event=4
+log n=119 t_ms=11900 event=5
+log n=120 t_ms=12000 event=6
+log n=121 t_ms=12100 event=1
+log n=122 t_ms=12200 event=2
+log n=123 t_ms=12300 event=3
+log n=124 t_ms=12400 event=4
+log n=125 t_ms=12500 event=5
+log n=126 t_ms=12600 event=6
+log n=127 t_ms=12700 event=1
+log n=128 t_ms=12800 event=2
+log n=129 t_ms=5081 event=3
+log n=130 t_ms=5641 event=2
+log n=131 t_ms=5671 event=1
+log n=132 t_ms=6081 event=3
+log n=133 t_ms=6621 event=2
+log n=134 t_ms=6651 event=1
+log n=135 t_ms=7091 event=3
+log n=136 t_ms=7621 event=2
+log n=137 t_ms=7651 event=1
+log n=138 t_ms=8091 event=3
+log n=139 t_ms=8641 event=2
+log n=140 t_ms=8671 event=1
+log n=141 t_ms=9091 event=3
+log n=142 t_ms=9641 event=2
+log n=143 t_ms=9671 event=1
+log n=144 t_ms=10091 event=3
+log n=145 t_ms=10641 event=2
+log n=146 t_ms=10671 event=1
+log n=147 t_ms=11091 event=3
+log n=148 t_ms=11641 event=2
+log n=149 t_ms=11671 event=1
+log n=150 t_ms=12091 event=3
+log n=151 t_ms=12621 event=2
+log n=152 t_ms=12651 event=1
+log n=153 t_ms=13091 event=3
+log n=154 t_ms=13641 event=2
+log n=155 t_ms=13671 event=1
+log n=156 t_ms=14091 event=3
+log n=157 t_ms=14641 event=2
+log n=158 t_ms=14671 event=1
+log n=159 t_ms=15081 event=3
+log n=160 t_ms=15641 event=2
+log n=161 t_ms=15671 event=1
+log n=162 t_ms=16091 event=3
+log n=163 t_ms=16621 event=2
+log n=164 t_ms=16651 event=1
+log n=165 t_ms=17091 event=3
+log n=166 t_ms=17641 event=2
+log n=167 t_ms=17671 event=1
+log n=168 t_ms=18081 event=3
+log n=169 t_ms=18621 event=2
+log n=170 t_ms=18651 event=1
+log n=171 t_ms=19091 event=3
+log n=172 t_ms=19641 event=2
+log n=173 t_ms=19671 event=1
+log n=174 t_ms=20081 event=3
+log n=175 t_ms=20641 event=2
+log n=176 t_ms=20671 event=1
+log n=177 t_ms=21081 event=3
+log n=178 t_ms=21641 event=2
+log n=179 t_ms=21671 event=1
+log n=180 t_ms=22091 event=3
+log n=181 t_ms=22621 event=2
+log n=182 t_ms=22651 event=1
+log n=183 t_ms=23091 event=3
+log n=184 t_ms=23621 event=2
+log n=185 t_ms=23651 event=1
+log n=186 t_ms=24091 event=3
+log n=187 t_ms=24641 event=2
+log n=188 t_ms=24671 event=1
+log n=189 t_ms=25091 event=3
+log n=190 t_ms=25621 event=2
+log n=191 t_ms=25651 event=1
+log n=192 t_ms=26091 event=3
+log n=193 t_ms=26641 event=2
+log n=194 t_ms=26671 event=1
+log n=195 t_ms=27091 event=3
+log n=196 t_ms=27641 event=2
+log n=197 t_ms=27671 event=1
+log n=198 t_ms=28091 event=3
+log n=199 t_ms=28641 event=2
+log n=200 t_ms=28671 event=1
+log n=201 t_ms=29091 event=3
+log n=202 t_ms=29641 event=2
+log n=203 t_ms=29671 event=1
+log n=204 t_ms=30091 event=3
+log n=205 t_ms=30641 event=2
+log n=206 t_ms=30671 event=1
+log n=207 t_ms=31091 event=3
+log n=208 t_ms=31641 event=2
+log n=209 t_ms=31671 event=1
+log n=210 t_ms=32091 event=3
+log n=211 t_ms=32641 event=2
+log n=212 t_ms=32671 event=1
+log n=213 t_ms=33091 event=3
+log n=214 t_ms=33641 event=2
+log n=215 t_ms=33671 event=1
+log n=216 t_ms=34091 event=3
+log n=217 t_ms=34641 event=2
+log n=218 t_ms=34671 event=1
+log n=219 t_ms=35091 event=3
+log n=220 t_ms=35641 event=2
+log n=221 t_ms=35671 event=1
+log n=222 t_ms=36091 event=3
+log n=223 t_ms=36641 event=2
+log n=224 t_ms=36671 event=1
+log n=225 t_ms=37091 event=3
+log n=226 t_ms=37641 event=2
+log n=227 t_ms=37671 event=1
+log n=228 t_ms=38091 event=3
+log n=229 t_ms=38641 event=2
+log n=230 t_ms=38671 event=1
+log n=231 t_ms=39091 event=3
+log n=232 t_ms=39641 event=2
+log n=233 t_ms=39671 event=1
+log n=234 t_ms=40091 event=3
+log n=235 t_ms=40641 event=2
+log n=236 t_ms=40671 event=1
+log n=237 t_ms=41091 event=3
+log n=238 t_ms=41641 event=2
+log n=239 t_ms=41671 event=1
+log n=240 t_ms=42091 event=3
+log n=241 t_ms=42641 event=2
+log n=242 t_ms=42671 event=1
+log n=243 t_ms=43091 event=3
+log n=244 t_ms=43641 event=2
+log n=245 t_ms=43671 event=1
+log n=246 t_ms=44091 event=3
+log n=247 t_ms=44641 event=2
+log n=248 t_ms=44671 event=1
+log n=249 t_ms=45091 event=3
+log n=250 t_ms=45641 event=2
+log n=251 t_ms=45671 event=1
+log n=252 t_ms=46091 event=3
+log n=253 t_ms=46641 event=2
+log n=254 t_ms=46671 event=1
+log n=255 t_ms=47091 event=3
+log n=256 t_ms=47641 event=2
+log end

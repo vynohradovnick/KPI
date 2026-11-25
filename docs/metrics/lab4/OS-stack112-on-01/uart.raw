@@ -1,0 +1,3 @@
+BENCH stack words=112 check=2
+BENCH stack continued hwm=0
+FATAL stack overflow

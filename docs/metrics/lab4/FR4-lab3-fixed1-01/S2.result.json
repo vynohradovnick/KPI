@@ -1,0 +1,131 @@
+{
+  "state": "failed",
+  "detail": " journal latest number differs from successful event count",
+  "mcu_start_ms": 19,
+  "mcu_end_ms": 595001,
+  "mcu_elapsed_ms": 594982,
+  "target_mcu_ms": 590000,
+  "status_count": 120,
+  "boot_lines_observed": 1,
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 60,
+  "rx_drops": 0,
+  "journal_records": 59,
+  "journal_records_matched": 59,
+  "journal_last": 59,
+  "journal_validation": false,
+  "memory_snapshots": [
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 920,
+      "elapsed_ms": 73,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 65027,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 125034,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 185036,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 245020,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 305030,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 365031,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 425033,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 485027,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 545027,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 595070,
+      "ore": 0
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 59373,
+      "miss": 130,
+      "late_max_ms": 23,
+      "work_max_us": 33
+    },
+    {
+      "name": "ldr",
+      "n": 11901,
+      "miss": 0,
+      "late_max_ms": 19,
+      "work_max_us": 102
+    },
+    {
+      "name": "imu",
+      "n": 29752,
+      "miss": 0,
+      "late_max_ms": 15,
+      "work_max_us": 11042
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=10 avg_us=22 jitter_max_ms=22",
+    "detail=ldr min_us=73 avg_us=100 jitter_max_ms=19",
+    "detail=imu min_us=7568 avg_us=7570 jitter_max_ms=12"
+  ],
+  "queue_snapshots": [],
+  "os_snapshots": [],
+  "log_complete": true,
+  "elf_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+  "raw_sha256": "a2dfc90db08259287d78cc805f5a2c2552e09e135217096ff6b64ba70c289c12",
+  "host_elapsed_s": 598.4712812500001
+}

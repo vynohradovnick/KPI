@@ -1,0 +1,391 @@
+{
+  "state": "verified-acquisition-pair",
+  "utc": "2026-11-25T15:34:34.171533+00:00",
+  "comparison_day": "2026-11-25",
+  "versions": {
+    "lab3": {
+      "run": "S2-lab3-frozen-20261125",
+      "MCU_elapsed_ms": 3609992,
+      "native_conservative_ms": 3609915.3955326504,
+      "native_per_MCU": 0.9999791051447303,
+      "max_fit_residual_ms": 0.5871034925803542,
+      "native_capture_end_ms": 3659676.4863,
+      "BOOT": 1,
+      "status_count": 723,
+      "journal_records": 180,
+      "journal_matched": 180,
+      "RX_drops": 0,
+      "storage_errors": 0,
+      "ORE": 0,
+      "queue_snapshots": [],
+      "health_after5s": {
+        "statuses": 722,
+        "IMU_stale": 0,
+        "dim": 0,
+        "unexpected_mount": 0
+      },
+      "PIR_LED_ms": {
+        "n": 90,
+        "min": 2.811525,
+        "mean": 14.738974444444445,
+        "median": 14.482175000000002,
+        "max": 32.138975,
+        "p95": 25.088341250000003
+      },
+      "missing_PIR_LED": 0,
+      "PIR_deadline_failures": 0,
+      "ADC_period_ms": {
+        "n": 71901,
+        "min": 26.88785,
+        "mean": 49.99895913443485,
+        "median": 49.99845,
+        "max": 73.1103,
+        "p95": 57.64054999999999
+      },
+      "flash_us": {
+        "n": 180,
+        "min": 630.85,
+        "mean": 637.2463888888889,
+        "median": 631.0,
+        "max": 1616.475,
+        "p95": 633.75
+      },
+      "GPIO_category_percent": {
+        "0": 61.10437763143255,
+        "2": 0.2397565959666203,
+        "3": 38.07143166342142,
+        "4": 0.25799112586926287,
+        "1": 0.306168421418637,
+        "5": 0.020274561891515993
+      },
+      "tasks": [
+        {
+          "name": "pir",
+          "n": 360429,
+          "miss": 575,
+          "late_max_ms": 24,
+          "work_max_us": 20,
+          "min_us": 11,
+          "avg_us": 12,
+          "jitter_max_ms": 23,
+          "miss_percent": 0.15927801354001617
+        },
+        {
+          "name": "ldr",
+          "n": 72201,
+          "miss": 0,
+          "late_max_ms": 23,
+          "work_max_us": 105,
+          "min_us": 74,
+          "avg_us": 102,
+          "jitter_max_ms": 23,
+          "miss_percent": 0.0
+        },
+        {
+          "name": "imu",
+          "n": 180502,
+          "miss": 0,
+          "late_max_ms": 15,
+          "work_max_us": 11060,
+          "min_us": 7578,
+          "avg_us": 7580,
+          "jitter_max_ms": 12,
+          "miss_percent": 0.0
+        }
+      ],
+      "memory_snapshot_count": 63,
+      "memory": {
+        "c_arena": {
+          "first": 1032,
+          "last": 1032,
+          "min": 1032,
+          "max": 1032
+        },
+        "c_used": {
+          "first": 1032,
+          "last": 1032,
+          "min": 1032,
+          "max": 1032
+        },
+        "msp_used": {
+          "first": 920,
+          "last": 936,
+          "min": 920,
+          "max": 936
+        },
+        "ore": {
+          "first": 0,
+          "last": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "OS_task_last": {},
+      "OS_task_min_free_words": {},
+      "hashes": {
+        "firmware.elf": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+        "uart.raw": "6c8146fc296eb7379f1336b9d96f0ac29a05c2512a36126954da804b828ce26f",
+        "capture.vcd": "9f5df3c13cd06cd871f86370187e56cd8e7b2ff425921737602f0847b6058eef",
+        "S2.result.json": "2e4aa35bcd7d067eea27f689291d4746fadbde04b55543ce99a75962362c2139",
+        "clock-validation.json": "ddc887c81933d8ee16c86e322eeb0de970a39fda7f25395ce4ed9ad5eb05c450",
+        "analysis.json": "d9f64c85fde51ee204dabc35f0b7e803fbfeb19b0e7987cbf6c399e375d640e2",
+        "diagram.json": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+        "scenario.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      }
+    },
+    "rtos": {
+      "run": "S2-rtos-frozen-20261125",
+      "MCU_elapsed_ms": 3609995,
+      "native_conservative_ms": 3609919.5829697684,
+      "native_per_MCU": 0.999979150652243,
+      "max_fit_residual_ms": 0.0754945375956595,
+      "native_capture_end_ms": 3676030.7304,
+      "BOOT": 1,
+      "status_count": 723,
+      "journal_records": 180,
+      "journal_matched": 180,
+      "RX_drops": 0,
+      "storage_errors": 0,
+      "ORE": 0,
+      "queue_snapshots": [
+        {
+          "inbox": 0,
+          "journal": 0,
+          "result": 0,
+          "ore": 0
+        }
+      ],
+      "health_after5s": {
+        "statuses": 722,
+        "IMU_stale": 0,
+        "dim": 0,
+        "unexpected_mount": 0
+      },
+      "PIR_LED_ms": {
+        "n": 90,
+        "min": 10.124425,
+        "mean": 14.6514225,
+        "median": 14.370787499999999,
+        "max": 19.4347,
+        "p95": 19.319850000000002
+      },
+      "missing_PIR_LED": 0,
+      "PIR_deadline_failures": 0,
+      "ADC_period_ms": {
+        "n": 71901,
+        "min": 40.89995,
+        "mean": 49.99888951579255,
+        "median": 49.9987,
+        "max": 54.097875,
+        "p95": 50.05145
+      },
+      "flash_us": {
+        "n": 180,
+        "min": 633.25,
+        "mean": 795.9134722222223,
+        "median": 648.55,
+        "max": 2078.725,
+        "p95": 1688.45
+      },
+      "GPIO_category_percent": {
+        "0": 56.787616566063974,
+        "1": 1.9459830556328233,
+        "4": 1.5201778490959665,
+        "2": 0.45203426912378303,
+        "3": 39.289518894297636,
+        "5": 0.00466936578581363
+      },
+      "tasks": [
+        {
+          "name": "pir",
+          "n": 361006,
+          "miss": 0,
+          "late_max_ms": 6,
+          "work_max_us": 208,
+          "min_us": 44,
+          "avg_us": 98,
+          "jitter_max_ms": 9,
+          "miss_percent": 0.0
+        },
+        {
+          "name": "ldr",
+          "n": 72202,
+          "miss": 0,
+          "late_max_ms": 6,
+          "work_max_us": 147,
+          "min_us": 129,
+          "avg_us": 131,
+          "jitter_max_ms": 9,
+          "miss_percent": 0.0
+        },
+        {
+          "name": "imu",
+          "n": 180503,
+          "miss": 0,
+          "late_max_ms": 5,
+          "work_max_us": 11520,
+          "min_us": 7726,
+          "avg_us": 7740,
+          "jitter_max_ms": 5,
+          "miss_percent": 0.0
+        }
+      ],
+      "memory_snapshot_count": 63,
+      "memory": {
+        "c_arena": {
+          "first": 0,
+          "last": 0,
+          "min": 0,
+          "max": 0
+        },
+        "c_used": {
+          "first": 0,
+          "last": 0,
+          "min": 0,
+          "max": 0
+        },
+        "free": {
+          "first": 592,
+          "last": 592,
+          "min": 592,
+          "max": 592
+        },
+        "idle_loops": {
+          "first": 15424,
+          "last": 879840030,
+          "min": 15424,
+          "max": 879840030
+        },
+        "min_ever_free": {
+          "first": 592,
+          "last": 592,
+          "min": 592,
+          "max": 592
+        },
+        "msp_used": {
+          "first": 296,
+          "last": 296,
+          "min": 296,
+          "max": 296
+        },
+        "switches": {
+          "first": 60,
+          "last": 1520214,
+          "min": 60,
+          "max": 1520214
+        },
+        "total": {
+          "first": 8192,
+          "last": 8192,
+          "min": 8192,
+          "max": 8192
+        }
+      },
+      "OS_task_last": {
+        "console": {
+          "name": "console",
+          "runtime_ms": 11785,
+          "total_ms": 3610254,
+          "free_min_words": 269,
+          "prio": 1
+        },
+        "IDLE": {
+          "name": "IDLE",
+          "runtime_ms": 2154181,
+          "total_ms": 3610254,
+          "free_min_words": 75,
+          "prio": 0
+        },
+        "light": {
+          "name": "light",
+          "runtime_ms": 0,
+          "total_ms": 3610254,
+          "free_min_words": 106,
+          "prio": 3
+        },
+        "imu": {
+          "name": "imu",
+          "runtime_ms": 1444107,
+          "total_ms": 3610254,
+          "free_min_words": 187,
+          "prio": 2
+        },
+        "cue": {
+          "name": "cue",
+          "runtime_ms": 6,
+          "total_ms": 3610254,
+          "free_min_words": 194,
+          "prio": 4
+        },
+        "journal": {
+          "name": "journal",
+          "runtime_ms": 170,
+          "total_ms": 3610254,
+          "free_min_words": 139,
+          "prio": 1
+        }
+      },
+      "OS_task_min_free_words": {
+        "console": 269,
+        "IDLE": 75,
+        "light": 106,
+        "imu": 187,
+        "cue": 194,
+        "journal": 139
+      },
+      "hashes": {
+        "firmware.elf": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+        "uart.raw": "97fbadcffc07ec100e619f24bd36636d43ce75a246ffeb9a0bb5832fc77580fd",
+        "capture.vcd": "0273b788c572850c6fc27f02c470982f9d567ad4913e167395ec4196a370ac55",
+        "S2.result.json": "3af01d5945fae80faacb493213eb879745c96d021275ae44a5c231c244c1ff9f",
+        "clock-validation.json": "361a5f2741f0fe33c21334a6f01eace513aacbfcb3a53d5b3bbab46dd9fc905d",
+        "analysis.json": "5a4d26cc71af5c21d8a0889a0621d688156aed3e7f0eecda4fe1c1308c1bff47",
+        "diagram.json": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+        "scenario.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      }
+    }
+  },
+  "differences": [
+    {
+      "metric": "PIR_LED_max",
+      "lab3": 32.138975,
+      "rtos": 19.4347,
+      "absolute_delta": -12.704275000000003,
+      "relative_delta_percent": -39.52918535827605,
+      "unit": "ms"
+    },
+    {
+      "metric": "PIR_miss_percent",
+      "lab3": 0.15927801354001617,
+      "rtos": 0.0,
+      "absolute_delta": -0.15927801354001617,
+      "relative_delta_percent": -100.0,
+      "unit": "percentage points"
+    },
+    {
+      "metric": "idle_category",
+      "lab3": 61.10437763143255,
+      "rtos": 56.787616566063974,
+      "absolute_delta": -4.316761065368574,
+      "relative_delta_percent": -7.064569238240634,
+      "unit": "percentage points"
+    },
+    {
+      "metric": "flash_call_max",
+      "lab3": 1616.475,
+      "rtos": 2078.725,
+      "absolute_delta": 462.25,
+      "relative_delta_percent": 28.596173773179295,
+      "unit": "us"
+    }
+  ],
+  "H2": {
+    "criterion_percent": 0.25,
+    "RTOS_actual_percent": 0.0,
+    "confirmed": true,
+    "scope": "Matched repaired baseline alreadyincludesjournalcache; do notattributeallhistoricalimprovement solelytoOS."
+  },
+  "FR02_nominal": "verified",
+  "method": "Same frozenELFs/setup/date/input, target3605000MCUms each; continuousMCUandnativevalidated separately. Native latency/ADC/flash/categories use common5..3600s, final task counters include shortreadbacktail. Different final tails disclosed, nohostelapsedproof.",
+  "script_sha256": "54798ed42136237683ebcc773baef3e28b0ec1d13f84319dcb7490184c6f08e5"
+}

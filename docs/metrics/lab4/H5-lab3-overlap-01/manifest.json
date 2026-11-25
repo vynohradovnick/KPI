@@ -1,0 +1,106 @@
+{
+  "run": "H5-lab3-overlap-01",
+  "ELF_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+  "artifacts": [
+    {
+      "source_run_file": "H5-lab3-overlap-01/uart.raw",
+      "file": "metrics/lab4/H5-lab3-overlap-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "f40d4d8b18d3959e53557e56014c4dadf00cf74819d4c372ab0d2d09dc0ccc7c",
+      "export_sha256": "f40d4d8b18d3959e53557e56014c4dadf00cf74819d4c372ab0d2d09dc0ccc7c",
+      "original_bytes": 2093951,
+      "export_bytes": 2093951
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/commands.jsonl",
+      "file": "metrics/lab4/H5-lab3-overlap-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "7235d9cb5ed306c7d3a6b75cde832600fcf363bf126d0d065f86cbdd9d0863a0",
+      "export_sha256": "7235d9cb5ed306c7d3a6b75cde832600fcf363bf126d0d065f86cbdd9d0863a0",
+      "original_bytes": 3399467,
+      "export_bytes": 3399467
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/scenario.json",
+      "file": "metrics/lab4/H5-lab3-overlap-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "f17e4d025610c6763fb121f83e6a817381c98f31490c1b8341e3c6b23df630b9",
+      "export_sha256": "f17e4d025610c6763fb121f83e6a817381c98f31490c1b8341e3c6b23df630b9",
+      "original_bytes": 2140,
+      "export_bytes": 2140
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/diagram.json",
+      "file": "metrics/lab4/H5-lab3-overlap-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "export_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "original_bytes": 3351,
+      "export_bytes": 3351
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/firmware.elf",
+      "file": "metrics/lab4/H5-lab3-overlap-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "export_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "original_bytes": 342440,
+      "export_bytes": 342440
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/firmware-erased.hex",
+      "file": "metrics/lab4/H5-lab3-overlap-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "export_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "original_bytes": 63780,
+      "export_bytes": 63780
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/S2.result.json",
+      "file": "metrics/lab4/H5-lab3-overlap-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "20f41f995f098b05b2e441fa74d19eb813d4ed14b96ada81c5346e059d44ffba",
+      "export_sha256": "20f41f995f098b05b2e441fa74d19eb813d4ed14b96ada81c5346e059d44ffba",
+      "original_bytes": 6615,
+      "export_bytes": 6615
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/S3-analysis.json",
+      "file": "metrics/lab4/H5-lab3-overlap-01/S3-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "0eee4795c0adfa7979589713e98d3ad8a6be865be6073cbc301d8a08e0d03124",
+      "export_sha256": "0eee4795c0adfa7979589713e98d3ad8a6be865be6073cbc301d8a08e0d03124",
+      "original_bytes": 27477,
+      "export_bytes": 27477
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/analysis.json",
+      "file": "metrics/lab4/H5-lab3-overlap-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "c9cafdfd517ca235701882d980bbb84338e40ac3d0fc7b91ac5a0cd66d2b62c0",
+      "export_sha256": "c9cafdfd517ca235701882d980bbb84338e40ac3d0fc7b91ac5a0cd66d2b62c0",
+      "original_bytes": 23036,
+      "export_bytes": 23036
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/capture-os.vcd",
+      "file": "captures/lab4/H5-lab3-overlap-01-capture-os.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "ceaf790cfaed603bed4bf16dba93e1167140b01317e71d9b74e64020203f92cf",
+      "export_sha256": "fbdbf1478e14b107a1c5461362df6d36e751b0390abedc1d3627ef515647d638",
+      "original_bytes": 34426900,
+      "export_bytes": 8871128
+    },
+    {
+      "source_run_file": "H5-lab3-overlap-01/capture.vcd",
+      "file": "captures/lab4/H5-lab3-overlap-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "336397d26dc7bea843af5dee4ce221ea61a591eda9e8fda6b1b4f23af256b273",
+      "export_sha256": "1c336f0795eae825f3a6f740bde5f109ca591690082b05129708dafefb11688c",
+      "original_bytes": 8736693,
+      "export_bytes": 2305395
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

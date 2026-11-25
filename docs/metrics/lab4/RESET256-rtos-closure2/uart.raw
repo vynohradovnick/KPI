@@ -1,0 +1,284 @@
+StageCue lab4 | ADC=ok | log_last=256 | FreeRTOS=11.1.0 tick=1000
+t_ms=95 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=stale mount=0 a_mg=0,0,0 log_err=0 rx_drop=0
+OS task=console runtime_ms=17 total_ms=135 free_min_words=278 prio=1
+OS task=IDLE runtime_ms=9 total_ms=135 free_min_words=75 prio=0
+OS task=imu runtime_ms=27 total_ms=135 free_min_words=190 prio=2
+OS task=cue runtime_ms=77 total_ms=135 free_min_words=199 prio=4
+OS task=light runtime_ms=0 total_ms=135 free_min_words=111 prio=3
+OS task=journal runtime_ms=0 total_ms=135 free_min_words=141 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=288 switches=45 idle_loops=3078 elapsed_ms=132
+t_ms=5095 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=10095 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+task=pir n=1005 miss=0 late_max_ms=2 work_max_us=203
+detail=pir min_us=44 avg_us=97 jitter_max_ms=0 invalid=0
+task=ldr n=201 miss=0 late_max_ms=2 work_max_us=132
+detail=ldr min_us=129 avg_us=131 jitter_max_ms=0 invalid=0
+task=imu n=503 miss=0 late_max_ms=2 work_max_us=11520
+detail=imu min_us=7726 avg_us=7749 jitter_max_ms=0 invalid=0
+drops inbox=0 journal=0 result=0 ore=0
+JOURNAL erases=0 erase_verify_failures=0 uncleared_slots=0 page=0 blocked=0
+OS task=console runtime_ms=132 total_ms=10200 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=5927 total_ms=10200 free_min_words=75 prio=0
+OS task=imu runtime_ms=4051 total_ms=10200 free_min_words=190 prio=2
+OS task=cue runtime_ms=77 total_ms=10200 free_min_words=199 prio=4
+OS task=light runtime_ms=0 total_ms=10200 free_min_words=111 prio=3
+OS task=journal runtime_ms=0 total_ms=10200 free_min_words=141 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=288 switches=4238 idle_loops=2421200 elapsed_ms=10200
+log begin last=256
+log n=1 t_ms=100 event=1
+log n=2 t_ms=200 event=2
+log n=3 t_ms=300 event=3
+log n=4 t_ms=400 event=4
+log n=5 t_ms=500 event=5
+log n=6 t_ms=600 event=6
+log n=7 t_ms=700 event=1
+log n=8 t_ms=800 event=2
+log n=9 t_ms=900 event=3
+log n=10 t_ms=1000 event=4
+log n=11 t_ms=1100 event=5
+log n=12 t_ms=1200 event=6
+log n=13 t_ms=1300 event=1
+log n=14 t_ms=1400 event=2
+log n=15 t_ms=1500 event=3
+log n=16 t_ms=1600 event=4
+log n=17 t_ms=1700 event=5
+log n=18 t_ms=1800 event=6
+log n=19 t_ms=1900 event=1
+log n=20 t_ms=2000 event=2
+log n=21 t_ms=2100 event=3
+log n=22 t_ms=2200 event=4
+log n=23 t_ms=2300 event=5
+log n=24 t_ms=2400 event=6
+log n=25 t_ms=2500 event=1
+log n=26 t_ms=2600 event=2
+log n=27 t_ms=2700 event=3
+log n=28 t_ms=2800 event=4
+log n=29 t_ms=2900 event=5
+log n=30 t_ms=3000 event=6
+log n=31 t_ms=3100 event=1
+log n=32 t_ms=3200 event=2
+log n=33 t_ms=3300 event=3
+log n=34 t_ms=3400 event=4
+log n=35 t_ms=3500 event=5
+log n=36 t_ms=3600 event=6
+log n=37 t_ms=3700 event=1
+log n=38 t_ms=3800 event=2
+log n=39 t_ms=3900 event=3
+log n=40 t_ms=4000 event=4
+log n=41 t_ms=4100 event=5
+log n=42 t_ms=4200 event=6
+log n=43 t_ms=4300 event=1
+log n=44 t_ms=4400 event=2
+log n=45 t_ms=4500 event=3
+log n=46 t_ms=4600 event=4
+log n=47 t_ms=4700 event=5
+log n=48 t_ms=4800 event=6
+log n=49 t_ms=4900 event=1
+log n=50 t_ms=5000 event=2
+log n=51 t_ms=5100 event=3
+log n=52 t_ms=5200 event=4
+log n=53 t_ms=5300 event=5
+log n=54 t_ms=5400 event=6
+log n=55 t_ms=5500 event=1
+log n=56 t_ms=5600 event=2
+log n=57 t_ms=5700 event=3
+log n=58 t_ms=5800 event=4
+log n=59 t_ms=5900 event=5
+log n=60 t_ms=6000 event=6
+log n=61 t_ms=6100 event=1
+log n=62 t_ms=6200 event=2
+log n=63 t_ms=6300 event=3
+log n=64 t_ms=6400 event=4
+log n=65 t_ms=6500 event=5
+log n=66 t_ms=6600 event=6
+log n=67 t_ms=6700 event=1
+log n=68 t_ms=6800 event=2
+log n=69 t_ms=6900 event=3
+log n=70 t_ms=7000 event=4
+log n=71 t_ms=7100 event=5
+log n=72 t_ms=7200 event=6
+log n=73 t_ms=7300 event=1
+log n=74 t_ms=7400 event=2
+log n=75 t_ms=7500 event=3
+log n=76 t_ms=7600 event=4
+log n=77 t_ms=7700 event=5
+log n=78 t_ms=7800 event=6
+log n=79 t_ms=7900 event=1
+log n=80 t_ms=8000 event=2
+log n=81 t_ms=8100 event=3
+log n=82 t_ms=8200 event=4
+log n=83 t_ms=8300 event=5
+log n=84 t_ms=8400 event=6
+log n=85 t_ms=8500 event=1
+log n=86 t_ms=8600 event=2
+log n=87 t_ms=8700 event=3
+log n=88 t_ms=8800 event=4
+log n=89 t_ms=8900 event=5
+log n=90 t_ms=9000 event=6
+log n=91 t_ms=9100 event=1
+log n=92 t_ms=9200 event=2
+log n=93 t_ms=9300 event=3
+log n=94 t_ms=9400 event=4
+log n=95 t_ms=9500 event=5
+log n=96 t_ms=9600 event=6
+log n=97 t_ms=9700 event=1
+log n=98 t_ms=9800 event=2
+log n=99 t_ms=9900 event=3
+log n=100 t_ms=10000 event=4
+log n=101 t_ms=10100 event=5
+log n=102 t_ms=10200 event=6
+log n=103 t_ms=10300 event=1
+log n=104 t_ms=10400 event=2
+log n=105 t_ms=10500 event=3
+log n=106 t_ms=10600 event=4
+log n=107 t_ms=10700 event=5
+log n=108 t_ms=10800 event=6
+log n=109 t_ms=10900 event=1
+log n=110 t_ms=11000 event=2
+log n=111 t_ms=11100 event=3
+log n=112 t_ms=11200 event=4
+log n=113 t_ms=11300 event=5
+log n=114 t_ms=11400 event=6
+log n=115 t_ms=11500 event=1
+log n=116 t_ms=11600 event=2
+log n=117 t_ms=11700 event=3
+log n=118 t_ms=11800 event=4
+log n=119 t_ms=11900 event=5
+log n=120 t_ms=12000 event=6
+log n=121 t_ms=12100 event=1
+log n=122 t_ms=12200 event=2
+log n=123 t_ms=12300 event=3
+log n=124 t_ms=12400 event=4
+log n=125 t_ms=12500 event=5
+log n=126 t_ms=12600 event=6
+log n=127 t_ms=12700 event=1
+log n=128 t_ms=12800 event=2
+log n=129 t_ms=12900 event=3
+log n=130 t_ms=13000 event=4
+log n=131 t_ms=13100 event=5
+log n=132 t_ms=13200 event=6
+log n=133 t_ms=13300 event=1
+log n=134 t_ms=13400 event=2
+log n=135 t_ms=13500 event=3
+log n=136 t_ms=13600 event=4
+log n=137 t_ms=13700 event=5
+log n=138 t_ms=13800 event=6
+log n=139 t_ms=13900 event=1
+log n=140 t_ms=14000 event=2
+log n=141 t_ms=14100 event=3
+log n=142 t_ms=14200 event=4
+log n=143 t_ms=14300 event=5
+log n=144 t_ms=14400 event=6
+log n=145 t_ms=14500 event=1
+log n=146 t_ms=14600 event=2
+log n=147 t_ms=14700 event=3
+log n=148 t_ms=14800 event=4
+log n=149 t_ms=14900 event=5
+log n=150 t_ms=15000 event=6
+log n=151 t_ms=15100 event=1
+log n=152 t_ms=15200 event=2
+log n=153 t_ms=15300 event=3
+log n=154 t_ms=15400 event=4
+log n=155 t_ms=15500 event=5
+log n=156 t_ms=15600 event=6
+log n=157 t_ms=15700 event=1
+log n=158 t_ms=15800 event=2
+log n=159 t_ms=15900 event=3
+log n=160 t_ms=16000 event=4
+log n=161 t_ms=16100 event=5
+log n=162 t_ms=16200 event=6
+log n=163 t_ms=16300 event=1
+log n=164 t_ms=16400 event=2
+log n=165 t_ms=16500 event=3
+log n=166 t_ms=16600 event=4
+log n=167 t_ms=16700 event=5
+log n=168 t_ms=16800 event=6
+log n=169 t_ms=16900 event=1
+log n=170 t_ms=17000 event=2
+log n=171 t_ms=17100 event=3
+log n=172 t_ms=17200 event=4
+log n=173 t_ms=17300 event=5
+log n=174 t_ms=17400 event=6
+log n=175 t_ms=17500 event=1
+log n=176 t_ms=17600 event=2
+log n=177 t_ms=17700 event=3
+log n=178 t_ms=17800 event=4
+log n=179 t_ms=17900 event=5
+log n=180 t_ms=18000 event=6
+log n=181 t_ms=18100 event=1
+log n=182 t_ms=18200 event=2
+log n=183 t_ms=18300 event=3
+log n=184 t_ms=18400 event=4
+log n=185 t_ms=18500 event=5
+log n=186 t_ms=18600 event=6
+log n=187 t_ms=18700 event=1
+log n=188 t_ms=18800 event=2
+log n=189 t_ms=18900 event=3
+log n=190 t_ms=19000 event=4
+log n=191 t_ms=19100 event=5
+log n=192 t_ms=19200 event=6
+log n=193 t_ms=19300 event=1
+log n=194 t_ms=19400 event=2
+log n=195 t_ms=19500 event=3
+log n=196 t_ms=19600 event=4
+log n=197 t_ms=19700 event=5
+log n=198 t_ms=19800 event=6
+log n=199 t_ms=19900 event=1
+log n=200 t_ms=20000 event=2
+log n=201 t_ms=20100 event=3
+log n=202 t_ms=20200 event=4
+log n=203 t_ms=20300 event=5
+log n=204 t_ms=20400 event=6
+log n=205 t_ms=20500 event=1
+log n=206 t_ms=20600 event=2
+log n=207 t_ms=20700 event=3
+log n=208 t_ms=20800 event=4
+log n=209 t_ms=20900 event=5
+log n=210 t_ms=21000 event=6
+log n=211 t_ms=21100 event=1
+log n=212 t_ms=21200 event=2
+log n=213 t_ms=21300 event=3
+log n=214 t_ms=21400 event=4
+log n=215 t_ms=21500 event=5
+log n=216 t_ms=21600 event=6
+log n=217 t_ms=21700 event=1
+log n=218 t_ms=21800 event=2
+log n=219 t_ms=21900 event=3
+log n=220 t_ms=22000 event=4
+log n=221 t_ms=22100 event=5
+log n=222 t_ms=22200 event=6
+log n=223 t_ms=22300 event=1
+log n=224 t_ms=22400 event=2
+log n=225 t_ms=22500 event=3
+log n=226 t_ms=22600 event=4
+log n=227 t_ms=22700 event=5
+log n=228 t_ms=22800 event=6
+log n=229 t_ms=22900 event=1
+log n=230 t_ms=23000 event=2
+log n=231 t_ms=23100 event=3
+log n=232 t_ms=23200 event=4
+log n=233 t_ms=23300 event=5
+log n=234 t_ms=23400 event=6
+log n=235 t_ms=23500 event=1
+log n=236 t_ms=23600 event=2
+log n=237 t_ms=23700 event=3
+log n=238 t_ms=23800 event=4
+log n=239 t_ms=23900 event=5
+log n=240 t_ms=24000 event=6
+log n=241 t_ms=24100 event=1
+log n=242 t_ms=24200 event=2
+log n=243 t_ms=24300 event=3
+log n=244 t_ms=24400 event=4
+log n=245 t_ms=24500 event=5
+log n=246 t_ms=24600 event=6
+log n=247 t_ms=24700 event=1
+log n=248 t_ms=24800 event=2
+log n=249 t_ms=24900 event=3
+log n=250 t_ms=25000 event=4
+log n=251 t_ms=25100 event=5
+log n=252 t_ms=25200 event=6
+log n=253 t_ms=25300 event=1
+log n=254 t_ms=25400 event=2
+log n=255 t_ms=25500 event=3
+log n=256 t_ms=25600 event=4
+log end

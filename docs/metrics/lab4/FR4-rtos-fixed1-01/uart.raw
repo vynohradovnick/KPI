@@ -1,0 +1,326 @@
+StageCue lab4 | ADC=ok | log_last=0 | FreeRTOS=11.1.0 tick=1000
+t_ms=31 mode=wait pir=0 adc=2500 med=2500 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=20 total_ms=100 free_min_words=278 prio=1
+OS task=IDLE runtime_ms=29 total_ms=100 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=100 free_min_words=111 prio=3
+OS task=imu runtime_ms=43 total_ms=100 free_min_words=190 prio=2
+OS task=cue runtime_ms=3 total_ms=100 free_min_words=201 prio=4
+OS task=journal runtime_ms=0 total_ms=100 free_min_words=141 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=256 switches=61 idle_loops=11743 elapsed_ms=171
+event=1 t_ms=1263 stored=1
+t_ms=5021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=10021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=15021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=16263 stored=1
+t_ms=20021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=21263 stored=1
+t_ms=25021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=30021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=35021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=36263 stored=1
+t_ms=40021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=41263 stored=1
+t_ms=45021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=50021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=55021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=56263 stored=1
+t_ms=60021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=61263 stored=1
+t_ms=65021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=228 total_ms=65056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=38763 total_ms=65056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=65056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=65056 free_min_words=201 prio=4
+OS task=imu runtime_ms=26027 total_ms=65056 free_min_words=190 prio=2
+OS task=journal runtime_ms=30 total_ms=65056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=256 switches=27348 idle_loops=15796931 elapsed_ms=65129
+t_ms=70022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=75021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=76263 stored=1
+t_ms=80021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=81263 stored=1
+t_ms=85021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=90021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=95021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=96263 stored=1
+t_ms=100021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=101263 stored=1
+t_ms=105021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=110021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=115021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=116263 stored=1
+t_ms=120021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=121263 stored=1
+t_ms=125021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=428 total_ms=125061 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=74531 total_ms=125061 free_min_words=75 prio=0
+OS task=imu runtime_ms=50027 total_ms=125061 free_min_words=190 prio=2
+OS task=cue runtime_ms=3 total_ms=125061 free_min_words=201 prio=4
+OS task=light runtime_ms=0 total_ms=125061 free_min_words=111 prio=3
+OS task=journal runtime_ms=66 total_ms=125061 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=272 switches=52750 idle_loops=30368485 elapsed_ms=125134
+t_ms=130021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=135021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=136263 stored=1
+t_ms=140021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=141263 stored=1
+t_ms=145021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=150021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=155021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=156263 stored=1
+t_ms=160022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=161263 stored=1
+t_ms=165022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=170021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=175021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=176263 stored=1
+t_ms=180022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=181263 stored=1
+t_ms=185021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=630 total_ms=185056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=110279 total_ms=185056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=185056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=185056 free_min_words=201 prio=4
+OS task=imu runtime_ms=74027 total_ms=185056 free_min_words=190 prio=2
+OS task=journal runtime_ms=112 total_ms=185056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=272 switches=78463 idle_loops=44924870 elapsed_ms=185130
+t_ms=190021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=195021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=196263 stored=1
+t_ms=200021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=201263 stored=1
+t_ms=205021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=210021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=215021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=216263 stored=1
+t_ms=220021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=221263 stored=1
+t_ms=225022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=230021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=235021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=236263 stored=1
+t_ms=240022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=241263 stored=1
+t_ms=245022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=830 total_ms=245056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=146022 total_ms=245056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=245056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=245056 free_min_words=201 prio=4
+OS task=imu runtime_ms=98027 total_ms=245056 free_min_words=190 prio=2
+OS task=journal runtime_ms=169 total_ms=245056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=272 switches=104168 idle_loops=59479149 elapsed_ms=245130
+t_ms=250021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=255021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=256263 stored=1
+t_ms=260021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=261263 stored=1
+t_ms=265021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=270021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=275021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=276263 stored=1
+t_ms=280021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=281263 stored=1
+t_ms=285021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=290021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=295021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=296263 stored=1
+t_ms=300021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=301263 stored=1
+t_ms=305021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=1035 total_ms=305056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=181750 total_ms=305056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=305056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=305056 free_min_words=201 prio=4
+OS task=imu runtime_ms=122027 total_ms=305056 free_min_words=190 prio=2
+OS task=journal runtime_ms=236 total_ms=305056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=296 switches=129313 idle_loops=74040224 elapsed_ms=305130
+t_ms=310021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=315021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=316263 stored=1
+t_ms=320021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=321263 stored=1
+t_ms=325021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=330021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=335021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=336263 stored=1
+t_ms=340021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=341263 stored=1
+t_ms=345021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=350021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=355021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=356263 stored=1
+t_ms=360021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=361263 stored=1
+t_ms=365021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=1238 total_ms=365056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=217468 total_ms=365056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=365056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=365056 free_min_words=201 prio=4
+OS task=imu runtime_ms=146027 total_ms=365056 free_min_words=190 prio=2
+OS task=journal runtime_ms=315 total_ms=365056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=296 switches=154469 idle_loops=88596331 elapsed_ms=365130
+t_ms=370021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=375021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=376263 stored=1
+t_ms=380021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=381263 stored=1
+t_ms=385021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=390021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=395021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=396263 stored=1
+t_ms=400021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=401273 stored=1
+t_ms=405021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=410021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=415021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=416273 stored=1
+t_ms=420021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=421273 stored=1
+t_ms=425021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=1440 total_ms=425056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=253176 total_ms=425056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=425056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=425056 free_min_words=201 prio=4
+OS task=imu runtime_ms=170027 total_ms=425056 free_min_words=190 prio=2
+OS task=journal runtime_ms=405 total_ms=425056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=296 switches=179622 idle_loops=103147868 elapsed_ms=425130
+t_ms=430021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=435021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=436273 stored=1
+t_ms=440021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=441273 stored=1
+t_ms=445021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=450021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=455021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=456273 stored=1
+t_ms=460021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=461273 stored=1
+t_ms=465021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=470021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=475021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=476273 stored=1
+t_ms=480021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=481273 stored=1
+t_ms=485021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=1641 total_ms=485057 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=288876 total_ms=485057 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=485057 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=485057 free_min_words=201 prio=4
+OS task=imu runtime_ms=194027 total_ms=485057 free_min_words=190 prio=2
+OS task=journal runtime_ms=504 total_ms=485057 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=296 switches=204773 idle_loops=117695227 elapsed_ms=485131
+t_ms=490021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=495021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=496273 stored=1
+t_ms=500022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=501273 stored=1
+t_ms=505022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=510021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=515021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=516273 stored=1
+t_ms=520022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=521273 stored=1
+t_ms=525022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=530021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=535021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=536273 stored=1
+t_ms=540021 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=541273 stored=1
+t_ms=545021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OS task=console runtime_ms=1844 total_ms=545056 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=324564 total_ms=545056 free_min_words=75 prio=0
+OS task=light runtime_ms=0 total_ms=545056 free_min_words=111 prio=3
+OS task=cue runtime_ms=3 total_ms=545056 free_min_words=201 prio=4
+OS task=imu runtime_ms=218027 total_ms=545056 free_min_words=190 prio=2
+OS task=journal runtime_ms=613 total_ms=545056 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=296 switches=230660 idle_loops=132222789 elapsed_ms=545130
+t_ms=550021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=555021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=556273 stored=1
+t_ms=560022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=561273 stored=1
+t_ms=565022 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=570021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=575021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=576273 stored=1
+t_ms=580022 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=581273 stored=1
+t_ms=585021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=590021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=595021 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+task=pir n=59505 miss=0 late_max_ms=5 work_max_us=222
+detail=pir min_us=44 avg_us=108 jitter_max_ms=4 invalid=0
+task=ldr n=11901 miss=0 late_max_ms=5 work_max_us=131
+detail=ldr min_us=127 avg_us=129 jitter_max_ms=4 invalid=0
+task=imu n=29753 miss=0 late_max_ms=1 work_max_us=11523
+detail=imu min_us=7727 avg_us=7741 jitter_max_ms=0 invalid=0
+drops inbox=0 journal=0 result=0 ore=0
+OS task=console runtime_ms=2061 total_ms=595119 free_min_words=269 prio=1
+OS task=IDLE runtime_ms=354307 total_ms=595119 free_min_words=75 prio=0
+OS task=imu runtime_ms=238051 total_ms=595119 free_min_words=190 prio=2
+OS task=cue runtime_ms=3 total_ms=595119 free_min_words=201 prio=4
+OS task=light runtime_ms=0 total_ms=595119 free_min_words=111 prio=3
+OS task=journal runtime_ms=691 total_ms=595119 free_min_words=127 prio=1
+HEAP free=592 min_ever_free=592 total=8192 c_arena=0 c_used=0 msp_used=296 switches=252188 idle_loops=144330489 elapsed_ms=595193
+log begin last=59
+log n=1 t_ms=1263 event=1
+log n=2 t_ms=16263 event=2
+log n=3 t_ms=21263 event=1
+log n=4 t_ms=36263 event=2
+log n=5 t_ms=41263 event=1
+log n=6 t_ms=56263 event=2
+log n=7 t_ms=61263 event=1
+log n=8 t_ms=76263 event=2
+log n=9 t_ms=81263 event=1
+log n=10 t_ms=96263 event=2
+log n=11 t_ms=101263 event=1
+log n=12 t_ms=116263 event=2
+log n=13 t_ms=121263 event=1
+log n=14 t_ms=136263 event=2
+log n=15 t_ms=141263 event=1
+log n=16 t_ms=156263 event=2
+log n=17 t_ms=161263 event=1
+log n=18 t_ms=176263 event=2
+log n=19 t_ms=181263 event=1
+log n=20 t_ms=196263 event=2
+log n=21 t_ms=201263 event=1
+log n=22 t_ms=216263 event=2
+log n=23 t_ms=221263 event=1
+log n=24 t_ms=236263 event=2
+log n=25 t_ms=241263 event=1
+log n=26 t_ms=256263 event=2
+log n=27 t_ms=261263 event=1
+log n=28 t_ms=276263 event=2
+log n=29 t_ms=281263 event=1
+log n=30 t_ms=296263 event=2
+log n=31 t_ms=301263 event=1
+log n=32 t_ms=316263 event=2
+log n=33 t_ms=321263 event=1
+log n=34 t_ms=336263 event=2
+log n=35 t_ms=341263 event=1
+log n=36 t_ms=356263 event=2
+log n=37 t_ms=361263 event=1
+log n=38 t_ms=376263 event=2
+log n=39 t_ms=381263 event=1
+log n=40 t_ms=396263 event=2
+log n=41 t_ms=401273 event=1
+log n=42 t_ms=416273 event=2
+log n=43 t_ms=421273 event=1
+log n=44 t_ms=436273 event=2
+log n=45 t_ms=441273 event=1
+log n=46 t_ms=456273 event=2
+log n=47 t_ms=461273 event=1
+log n=48 t_ms=476273 event=2
+log n=49 t_ms=481273 event=1
+log n=50 t_ms=496273 event=2
+log n=51 t_ms=501273 event=1
+log n=52 t_ms=516273 event=2
+log n=53 t_ms=521273 event=1
+log n=54 t_ms=536273 event=2
+log n=55 t_ms=541273 event=1
+log n=56 t_ms=556273 event=2
+log n=57 t_ms=561273 event=1
+log n=58 t_ms=576273 event=2
+log n=59 t_ms=581273 event=1
+log end
+event=2 t_ms=596273 stored=1

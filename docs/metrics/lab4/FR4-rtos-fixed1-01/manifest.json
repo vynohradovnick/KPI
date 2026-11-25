@@ -1,0 +1,79 @@
+{
+  "run": "FR4-rtos-fixed1-01",
+  "ELF_sha256": "08c4d7ec128d3c16ea70d41d879bf995d0a1c1e3aa789e08c4990ab2ae74bf0a",
+  "artifacts": [
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/uart.raw",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "39d95732cbb4d56caed95a6cd2a2dd7c79522050d643af75d08b93c480002441",
+      "export_sha256": "39d95732cbb4d56caed95a6cd2a2dd7c79522050d643af75d08b93c480002441",
+      "original_bytes": 22371,
+      "export_bytes": 22371
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/commands.jsonl",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "4a2694b01f0c7dfea03a0b7f2b18f055110ecd02485b307df7411aded4e043bb",
+      "export_sha256": "4a2694b01f0c7dfea03a0b7f2b18f055110ecd02485b307df7411aded4e043bb",
+      "original_bytes": 1324,
+      "export_bytes": 1324
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/diagram.json",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "export_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "original_bytes": 2230,
+      "export_bytes": 2230
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/firmware.elf",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "08c4d7ec128d3c16ea70d41d879bf995d0a1c1e3aa789e08c4990ab2ae74bf0a",
+      "export_sha256": "08c4d7ec128d3c16ea70d41d879bf995d0a1c1e3aa789e08c4990ab2ae74bf0a",
+      "original_bytes": 421224,
+      "export_bytes": 421224
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/firmware-erased.hex",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "881ae0ba0a7118612e385d99016ec32f1fc46b9300a718c227c41b093baa27f9",
+      "export_sha256": "881ae0ba0a7118612e385d99016ec32f1fc46b9300a718c227c41b093baa27f9",
+      "original_bytes": 80400,
+      "export_bytes": 80400
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/S2.result.json",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "724bd342071bdba127a6c36b7da4da9846954720b99bec537c585d3516cc6def",
+      "export_sha256": "724bd342071bdba127a6c36b7da4da9846954720b99bec537c585d3516cc6def",
+      "original_bytes": 12640,
+      "export_bytes": 12640
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/analysis.json",
+      "file": "metrics/lab4/FR4-rtos-fixed1-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "c1066246dfbf90c08536db80e0bc9d540e262b170a535830cfd769513b28a77e",
+      "export_sha256": "c1066246dfbf90c08536db80e0bc9d540e262b170a535830cfd769513b28a77e",
+      "original_bytes": 5065,
+      "export_bytes": 5065
+    },
+    {
+      "source_run_file": "FR4-rtos-fixed1-01/capture.vcd",
+      "file": "captures/lab4/FR4-rtos-fixed1-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "fa7850813355eba11007f0cd5d97c7d27ad357a4fdba5c545f045071c391c2ff",
+      "export_sha256": "394daf88ab394f10a392d17aa1603df34e6be9dd96e941c7380fc1098c87bbe1",
+      "original_bytes": 6019721,
+      "export_bytes": 1453015
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

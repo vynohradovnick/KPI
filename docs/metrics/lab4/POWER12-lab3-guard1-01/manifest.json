@@ -1,0 +1,61 @@
+{
+  "run": "POWER12-lab3-guard1-01",
+  "ELF_sha256": "c4e4a95a9a2e31ddffa9f67e5fc4034809a632e5b3d50425a68ddd58ca9ef3cc",
+  "artifacts": [
+    {
+      "source_run_file": "POWER12-lab3-guard1-01/uart.raw",
+      "file": "metrics/lab4/POWER12-lab3-guard1-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "57580456cc17787566343414cba673d02e4f45154641a99b5d1e7524bd3d6925",
+      "export_sha256": "57580456cc17787566343414cba673d02e4f45154641a99b5d1e7524bd3d6925",
+      "original_bytes": 6450,
+      "export_bytes": 6450
+    },
+    {
+      "source_run_file": "POWER12-lab3-guard1-01/diagram.json",
+      "file": "metrics/lab4/POWER12-lab3-guard1-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "export_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "original_bytes": 2230,
+      "export_bytes": 2230
+    },
+    {
+      "source_run_file": "POWER12-lab3-guard1-01/firmware.elf",
+      "file": "metrics/lab4/POWER12-lab3-guard1-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "c4e4a95a9a2e31ddffa9f67e5fc4034809a632e5b3d50425a68ddd58ca9ef3cc",
+      "export_sha256": "c4e4a95a9a2e31ddffa9f67e5fc4034809a632e5b3d50425a68ddd58ca9ef3cc",
+      "original_bytes": 344384,
+      "export_bytes": 344384
+    },
+    {
+      "source_run_file": "POWER12-lab3-guard1-01/firmware-erased.hex",
+      "file": "metrics/lab4/POWER12-lab3-guard1-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "ee99b15183af2d90fbbbb27e89c633dc78f0b8cae7a052599716d1567adb7043",
+      "export_sha256": "ee99b15183af2d90fbbbb27e89c633dc78f0b8cae7a052599716d1567adb7043",
+      "original_bytes": 64604,
+      "export_bytes": 64604
+    },
+    {
+      "source_run_file": "POWER12-lab3-guard1-01/powercut.result.json",
+      "file": "metrics/lab4/POWER12-lab3-guard1-01/powercut.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "ffbcd7551099c4034489952b27f32c1da13482219ac5718f38e53e1f0a5bf610",
+      "export_sha256": "ffbcd7551099c4034489952b27f32c1da13482219ac5718f38e53e1f0a5bf610",
+      "original_bytes": 5465,
+      "export_bytes": 5465
+    },
+    {
+      "source_run_file": "POWER12-lab3-guard1-01/capture.vcd",
+      "file": "captures/lab4/POWER12-lab3-guard1-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "6062cfcbf69ad302d69cd36e66a38d40c4df17590102ac53d165a40bec5885fb",
+      "export_sha256": "0b80afe7f3cf79ca670a4d5424338e2b0267e6f68f3ea79d7beb8b456965d214",
+      "original_bytes": 802468,
+      "export_bytes": 199985
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

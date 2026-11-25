@@ -1,0 +1,23 @@
+{
+  "state": "verified",
+  "paired_events": 90,
+  "native_per_MCU_scale": 0.9999791051447303,
+  "MCU_to_native_offset_ms": 1.1841163830831647,
+  "max_fit_residual_ms": 0.5871034925803542,
+  "predicted_native_window_ms": [
+    20.18371938083304,
+    3609936.7534590163
+  ],
+  "conservative_native_duration_ms": 3609915.3955326504,
+  "method": "ordinal SHOW/LED pairs in bright nominal scenario; fit residual deducted twice; no host duration",
+  "collector_verified": true,
+  "physical_PIR_without_LED_ns": [],
+  "trailing_censored_PIR_ns": [],
+  "pairing_method": "New LED rise within500ms after physical nominal PIR rise; boot LED pulse excluded by input causality. FR deadline is checked separately.",
+  "hashes": {
+    "uart.raw": "6c8146fc296eb7379f1336b9d96f0ac29a05c2512a36126954da804b828ce26f",
+    "capture.vcd": "9f5df3c13cd06cd871f86370187e56cd8e7b2ff425921737602f0847b6058eef",
+    "S2.result.json": "2e4aa35bcd7d067eea27f689291d4746fadbde04b55543ce99a75962362c2139"
+  },
+  "analyzer_sha256": "907d0283a4586b840c9e68ba2dabc1a1aabc0f4303322044e8943a677f570a6e"
+}

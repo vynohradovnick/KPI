@@ -1,0 +1,193 @@
+{
+  "state": "failed",
+  "detail": "no UART progress for 60 host seconds; MCU duration unproved required memory or task measurements missing final journal header missing",
+  "mcu_start_ms": 24,
+  "mcu_end_ms": 154782,
+  "mcu_elapsed_ms": 154758,
+  "target_mcu_ms": 600000,
+  "status_count": 900,
+  "boot_lines_observed": 1,
+  "input_mode": "host UART",
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 35,
+  "rx_drops": 0,
+  "journal_records": 0,
+  "journal_records_matched": 0,
+  "journal_last": null,
+  "initial_last": 0,
+  "journal_validation": false,
+  "events_acknowledged_at_log_header": null,
+  "successful_events_after_log_snapshot": null,
+  "memory_snapshots": [
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 53,
+      "idle_loops": 8233,
+      "elapsed_ms": 152
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 320,
+      "switches": 24756,
+      "idle_loops": 13259904,
+      "elapsed_ms": 60130
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 320,
+      "switches": 49419,
+      "idle_loops": 26514705,
+      "elapsed_ms": 120133
+    }
+  ],
+  "task_snapshots": [],
+  "task_details": [],
+  "queue_snapshots": [],
+  "os_snapshots": [
+    {
+      "name": "console",
+      "runtime_ms": 18,
+      "total_ms": 84,
+      "free_min_words": 269,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 20,
+      "total_ms": 84,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 35,
+      "total_ms": 84,
+      "free_min_words": 190,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 84,
+      "free_min_words": 199,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 84,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 0,
+      "total_ms": 84,
+      "free_min_words": 141,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 3284,
+      "total_ms": 60059,
+      "free_min_words": 269,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 32723,
+      "total_ms": 60059,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 60059,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 60059,
+      "free_min_words": 198,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 24027,
+      "total_ms": 60059,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 14,
+      "total_ms": 60059,
+      "free_min_words": 139,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 6548,
+      "total_ms": 120062,
+      "free_min_words": 269,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 65449,
+      "total_ms": 120062,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 48027,
+      "total_ms": 120062,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 120062,
+      "free_min_words": 198,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 120062,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 27,
+      "total_ms": 120062,
+      "free_min_words": 139,
+      "prio": 1
+    }
+  ],
+  "log_complete": false,
+  "elf_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+  "control_pauses": [],
+  "raw_sha256": "4ed66e3e17f8a40bf5efabe37b7fa562e5be7fb38c92263042030976415dab7f",
+  "host_elapsed_s": 215.76067095799954
+}

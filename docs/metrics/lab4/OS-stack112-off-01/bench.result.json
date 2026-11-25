@@ -1,0 +1,10 @@
+{
+  "mode": "stack-off",
+  "state": "completed",
+  "trials": [],
+  "host_elapsed_s": 1.1858193329971982,
+  "commands": [],
+  "elf_sha256": "5d7e4bdefc98b4c86a9670b7860a149ba8ba119edd049d94b7fa8a546c8eb906",
+  "uart_sha256": "e9df3bfc6e988755463f094b5b8a619c159cc9f08087a8caf3e06e9f47754c6e",
+  "fatal": []
+}

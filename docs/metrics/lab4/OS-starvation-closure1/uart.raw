@@ -1,0 +1,32 @@
+BENCH start mode=3 tick=1000
+BENCH starvation=0 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=1 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=2 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=3 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=4 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=5 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=6 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=7 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=8 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=9 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=10 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=11 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=12 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=13 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=14 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=15 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=16 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=17 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=18 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=19 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=20 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=21 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=22 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=23 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=24 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=25 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=26 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=27 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=28 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH starvation=29 elapsed_ms=200 low_delta=0 idle_delta=0
+BENCH done

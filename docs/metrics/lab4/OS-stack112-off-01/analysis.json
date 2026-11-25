@@ -1,0 +1,47 @@
+{
+  "status": "verified",
+  "checks": {
+    "configuration": true,
+    "terminal_observation": true
+  },
+  "observations": {
+    "trials": [],
+    "fatal": [],
+    "stack_configs": [
+      [
+        "112",
+        "0"
+      ]
+    ],
+    "continued_hwm": [
+      0
+    ]
+  },
+  "mode": "stack-off",
+  "hashes": {
+    "uart": "e9df3bfc6e988755463f094b5b8a619c159cc9f08087a8caf3e06e9f47754c6e",
+    "analyzer": "fceb34a3426ef0ef6c968418427716cbcdac7f111e6b2e16dc5d65fd5817ee01",
+    "vcd": "6a186d13c8944d8ab6b5767abb8031012cdb12080f7f20f937480ec836a58af2"
+  },
+  "method": "native UART decode",
+  "RFC_validation": {
+    "status": "verified",
+    "checks": {
+      "configuration": true,
+      "terminal_observation": true
+    },
+    "observations": {
+      "trials": [],
+      "fatal": [],
+      "stack_configs": [
+        [
+          "112",
+          "0"
+        ]
+      ],
+      "continued_hwm": [
+        0
+      ]
+    }
+  }
+}

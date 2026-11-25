@@ -1,0 +1,19 @@
+{"mcu_observed_ms": null, "host_elapsed_s": 0.388725584, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 19, "host_elapsed_s": 0.8510580839999999, "command": "move off", "repeats": 1}
+{"mcu_observed_ms": 19, "host_elapsed_s": 0.851110709, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 10008, "host_elapsed_s": 11.045245417, "command": "garbage\nmetrics", "repeats": 1}
+{"mcu_observed_ms": 15008, "host_elapsed_s": 16.045858666999997, "command": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nmetrics", "repeats": 1}
+{"mcu_observed_ms": 20001, "host_elapsed_s": 21.040283499999997, "command": "bad\u0001line\nmetrics", "repeats": 1}
+{"mcu_observed_ms": 25008, "host_elapsed_s": 26.043949459, "command": "move on", "repeats": 1}
+{"mcu_observed_ms": 30008, "host_elapsed_s": 31.050203334, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 30033, "host_elapsed_s": 31.07405825, "command": "move off", "repeats": 1}
+{"mcu_observed_ms": 40008, "host_elapsed_s": 41.041455459, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 40028, "host_elapsed_s": 41.064416292, "command": "i2c fault", "repeats": 1}
+{"mcu_observed_ms": 50001, "host_elapsed_s": 51.037313084, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 50025, "host_elapsed_s": 51.061463542, "command": "i2c restore", "repeats": 1}
+{"mcu_observed_ms": 60008, "host_elapsed_s": 61.047392875, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 60034, "host_elapsed_s": 61.071539791999996, "command": "move on\nmove off\nmove off", "repeats": 1}
+{"mcu_observed_ms": 60034, "host_elapsed_s": 61.071686041999996, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 70008, "host_elapsed_s": 71.045520084, "command": "metrics", "repeats": 1}
+{"mcu_observed_ms": 70008, "host_elapsed_s": 71.04561504200001, "command": "tasks", "repeats": 1}
+{"mcu_observed_ms": 70008, "host_elapsed_s": 71.04567004200001, "command": "log", "repeats": 1}

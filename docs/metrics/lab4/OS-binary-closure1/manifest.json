@@ -1,0 +1,79 @@
+{
+  "run": "OS-binary-closure1",
+  "ELF_sha256": "80857acba45496a564478b7e19c142cef29b03d706249ec350dd04253ef02ed6",
+  "artifacts": [
+    {
+      "source_run_file": "OS-binary-closure1/uart.raw",
+      "file": "metrics/lab4/OS-binary-closure1/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "55df4adac6c47ee11f4e6046572cc1e0ad152ccb04e0b99a3443dac58d5422cb",
+      "export_sha256": "55df4adac6c47ee11f4e6046572cc1e0ad152ccb04e0b99a3443dac58d5422cb",
+      "original_bytes": 1112,
+      "export_bytes": 1112
+    },
+    {
+      "source_run_file": "OS-binary-closure1/diagram.json",
+      "file": "metrics/lab4/OS-binary-closure1/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "export_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "original_bytes": 3038,
+      "export_bytes": 3038
+    },
+    {
+      "source_run_file": "OS-binary-closure1/firmware.elf",
+      "file": "metrics/lab4/OS-binary-closure1/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "80857acba45496a564478b7e19c142cef29b03d706249ec350dd04253ef02ed6",
+      "export_sha256": "80857acba45496a564478b7e19c142cef29b03d706249ec350dd04253ef02ed6",
+      "original_bytes": 346156,
+      "export_bytes": 346156
+    },
+    {
+      "source_run_file": "OS-binary-closure1/firmware-erased.hex",
+      "file": "metrics/lab4/OS-binary-closure1/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "1b25bba1f8ac61a57dc28accdf30beaae87fdbaaad40b39383f1c1429337f4da",
+      "export_sha256": "1b25bba1f8ac61a57dc28accdf30beaae87fdbaaad40b39383f1c1429337f4da",
+      "original_bytes": 59420,
+      "export_bytes": 59420
+    },
+    {
+      "source_run_file": "OS-binary-closure1/bench.result.json",
+      "file": "metrics/lab4/OS-binary-closure1/bench.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6c39a3334399b79895b1d8fd47b23d2f5b7a30a318ed83e8720a91fa36f573ca",
+      "export_sha256": "6c39a3334399b79895b1d8fd47b23d2f5b7a30a318ed83e8720a91fa36f573ca",
+      "original_bytes": 2486,
+      "export_bytes": 2486
+    },
+    {
+      "source_run_file": "OS-binary-closure1/analysis.json",
+      "file": "metrics/lab4/OS-binary-closure1/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "55ec775acb1de8b8888536395e8c4db643f2b4f52d2020782c3b26714dc0da38",
+      "export_sha256": "55ec775acb1de8b8888536395e8c4db643f2b4f52d2020782c3b26714dc0da38",
+      "original_bytes": 4648,
+      "export_bytes": 4648
+    },
+    {
+      "source_run_file": "OS-binary-closure1/native-OS-analysis.json",
+      "file": "metrics/lab4/OS-binary-closure1/native-OS-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4fc4ff90bbb71c1d8a803dd5727a3142f2b8d8060fde024b484fd081f044efd7",
+      "export_sha256": "4fc4ff90bbb71c1d8a803dd5727a3142f2b8d8060fde024b484fd081f044efd7",
+      "original_bytes": 10720,
+      "export_bytes": 10720
+    },
+    {
+      "source_run_file": "OS-binary-closure1/capture.vcd",
+      "file": "captures/lab4/OS-binary-closure1-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "11eb372a8e0b06de5fa32d774be8bf1c2c943fe22b130ece3400749aa33127fc",
+      "export_sha256": "5de3225c38b767051084fa2a745a310268a07bc739a0203db7744d0cdd3c3f20",
+      "original_bytes": 1726477,
+      "export_bytes": 467295
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

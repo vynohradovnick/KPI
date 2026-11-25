@@ -1,0 +1,26 @@
+[
+  {
+    "at_ms": 9800,
+    "command": "move on"
+  },
+  {
+    "at_ms": 24800,
+    "command": "move off"
+  },
+  {
+    "at_ms": 106000,
+    "command": "move on"
+  },
+  {
+    "at_ms": 121000,
+    "command": "move off"
+  },
+  {
+    "at_ms": 202000,
+    "command": "move on"
+  },
+  {
+    "at_ms": 217000,
+    "command": "move off"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "run": "S3-rtos-buffer6M-01",
+  "ELF_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+  "artifacts": [
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/uart.raw",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "4ed66e3e17f8a40bf5efabe37b7fa562e5be7fb38c92263042030976415dab7f",
+      "export_sha256": "4ed66e3e17f8a40bf5efabe37b7fa562e5be7fb38c92263042030976415dab7f",
+      "original_bytes": 94169,
+      "export_bytes": 94169
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/commands.jsonl",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "2e69db13ea8b4ac9d73214c87136aea4edf29cdce277b5b459c878e67bb94e7f",
+      "export_sha256": "2e69db13ea8b4ac9d73214c87136aea4edf29cdce277b5b459c878e67bb94e7f",
+      "original_bytes": 238160,
+      "export_bytes": 238160
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/scenario.json",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "d6f1e07b88a63dcfe92600959bfa618fba5a900481916df4f3582ea8a46880f2",
+      "export_sha256": "d6f1e07b88a63dcfe92600959bfa618fba5a900481916df4f3582ea8a46880f2",
+      "original_bytes": 2185,
+      "export_bytes": 2185
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/diagram.json",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "export_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "original_bytes": 3351,
+      "export_bytes": 3351
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/firmware.elf",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+      "export_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+      "original_bytes": 424024,
+      "export_bytes": 424024
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/firmware-erased.hex",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "2383065d2f816b2d5faab61131168894eb40506e10d66d4da4fe9339159c21ef",
+      "export_sha256": "2383065d2f816b2d5faab61131168894eb40506e10d66d4da4fe9339159c21ef",
+      "original_bytes": 81420,
+      "export_bytes": 81420
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/S2.result.json",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "53be3cec7c2627f3de8b8fc5eb2d771d4db8581cf506588297941edf8ba5adf6",
+      "export_sha256": "53be3cec7c2627f3de8b8fc5eb2d771d4db8581cf506588297941edf8ba5adf6",
+      "original_bytes": 4035,
+      "export_bytes": 4035
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/S3-analysis.json",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/S3-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "b0de80368552670f54e431dcce6d061dda42124ebbeac451cf4a483c4426d739",
+      "export_sha256": "b0de80368552670f54e431dcce6d061dda42124ebbeac451cf4a483c4426d739",
+      "original_bytes": 25994,
+      "export_bytes": 25994
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/stall-native-analysis.json",
+      "file": "metrics/lab4/S3-rtos-buffer6M-01/stall-native-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "d6e77edf48725575ab46dc120d573990ab5502f4f4ffe3c0fbb45f7df385dd9f",
+      "export_sha256": "d6e77edf48725575ab46dc120d573990ab5502f4f4ffe3c0fbb45f7df385dd9f",
+      "original_bytes": 8994,
+      "export_bytes": 8994
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/capture-os.vcd",
+      "file": "captures/lab4/S3-rtos-buffer6M-01-capture-os.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "6d9f0b35c18b3ca76091c807bf24968b11782e7f536e417cadd0bf5f0602229c",
+      "export_sha256": "251d9142cd06bacf189a8f76a8ae75bb8690417e1a020555e47d41a600d543e4",
+      "original_bytes": 21647510,
+      "export_bytes": 5527090
+    },
+    {
+      "source_run_file": "S3-rtos-buffer6M-01/capture.vcd",
+      "file": "captures/lab4/S3-rtos-buffer6M-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "a600309b78c2e38ec0165525b137133d76ea1ae0e7602d4ea63d7266fc0fb24a",
+      "export_sha256": "f85ef2aee1ef33935bbca9c1da6e6669b2444ce8dff5f091e3dfc34e3158ae99",
+      "original_bytes": 1977651,
+      "export_bytes": 560137
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

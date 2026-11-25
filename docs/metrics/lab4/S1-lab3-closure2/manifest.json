@@ -1,0 +1,79 @@
+{
+  "run": "S1-lab3-closure2",
+  "ELF_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+  "artifacts": [
+    {
+      "source_run_file": "S1-lab3-closure2/uart.raw",
+      "file": "metrics/lab4/S1-lab3-closure2/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "b22167fb31838fe2e992c0d400b3fade20af6d6caf3e8c663e2efb8e4b04a1e0",
+      "export_sha256": "b22167fb31838fe2e992c0d400b3fade20af6d6caf3e8c663e2efb8e4b04a1e0",
+      "original_bytes": 4266,
+      "export_bytes": 4266
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/commands.jsonl",
+      "file": "metrics/lab4/S1-lab3-closure2/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "e1e5b16403ab2dad81991658c6d00bcb50f3ef2beaec43b52a6795b055f8d9df",
+      "export_sha256": "e1e5b16403ab2dad81991658c6d00bcb50f3ef2beaec43b52a6795b055f8d9df",
+      "original_bytes": 690,
+      "export_bytes": 690
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/diagram.json",
+      "file": "metrics/lab4/S1-lab3-closure2/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "export_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "original_bytes": 2623,
+      "export_bytes": 2623
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/firmware.elf",
+      "file": "metrics/lab4/S1-lab3-closure2/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "export_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "original_bytes": 342440,
+      "export_bytes": 342440
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/firmware-erased.hex",
+      "file": "metrics/lab4/S1-lab3-closure2/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "export_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "original_bytes": 63780,
+      "export_bytes": 63780
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/S2.result.json",
+      "file": "metrics/lab4/S1-lab3-closure2/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "90fb1bad4ee11cf14d18d3781e2df5b42d0a0bce34d79cc02f6ade5ec73dee8c",
+      "export_sha256": "90fb1bad4ee11cf14d18d3781e2df5b42d0a0bce34d79cc02f6ade5ec73dee8c",
+      "original_bytes": 1916,
+      "export_bytes": 1916
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/analysis.json",
+      "file": "metrics/lab4/S1-lab3-closure2/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "b836eb800bb958b423c2fe6ba77f8f1d524a56cf2bdba097dc759b539f39f5ab",
+      "export_sha256": "b836eb800bb958b423c2fe6ba77f8f1d524a56cf2bdba097dc759b539f39f5ab",
+      "original_bytes": 18903,
+      "export_bytes": 18903
+    },
+    {
+      "source_run_file": "S1-lab3-closure2/capture.vcd",
+      "file": "captures/lab4/S1-lab3-closure2-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "a1c7e1d81ebef868bd94d110bb93e6268d5f69faf896c0bb1b621ec6f88c0a15",
+      "export_sha256": "2c98919092f37c5a8c4ae9a52ed6f52f604d77b66c6be4de56d0c6e182a6a08e",
+      "original_bytes": 2192002,
+      "export_bytes": 568714
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

@@ -1,0 +1,97 @@
+{
+  "run": "S2-lab3-frozen-20261125",
+  "ELF_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+  "artifacts": [
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/uart.raw",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "6c8146fc296eb7379f1336b9d96f0ac29a05c2512a36126954da804b828ce26f",
+      "export_sha256": "6c8146fc296eb7379f1336b9d96f0ac29a05c2512a36126954da804b828ce26f",
+      "original_bytes": 95076,
+      "export_bytes": 95076
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/commands.jsonl",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "887fb7a78b2912fd427f6d7b3ea6b9d1f589198f9f2593ad6205339662ed10d4",
+      "export_sha256": "887fb7a78b2912fd427f6d7b3ea6b9d1f589198f9f2593ad6205339662ed10d4",
+      "original_bytes": 6543,
+      "export_bytes": 6543
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/scenario.json",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "export_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "original_bytes": 3,
+      "export_bytes": 3
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/diagram.json",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+      "export_sha256": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+      "original_bytes": 2911,
+      "export_bytes": 2911
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/firmware.elf",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "export_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "original_bytes": 342440,
+      "export_bytes": 342440
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/firmware-erased.hex",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "export_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "original_bytes": 63780,
+      "export_bytes": 63780
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/S2.result.json",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "2e4aa35bcd7d067eea27f689291d4746fadbde04b55543ce99a75962362c2139",
+      "export_sha256": "2e4aa35bcd7d067eea27f689291d4746fadbde04b55543ce99a75962362c2139",
+      "original_bytes": 9297,
+      "export_bytes": 9297
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/clock-validation.json",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/clock-validation.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "ddc887c81933d8ee16c86e322eeb0de970a39fda7f25395ce4ed9ad5eb05c450",
+      "export_sha256": "ddc887c81933d8ee16c86e322eeb0de970a39fda7f25395ce4ed9ad5eb05c450",
+      "original_bytes": 1072,
+      "export_bytes": 1072
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/analysis.json",
+      "file": "metrics/lab4/S2-lab3-frozen-20261125/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "d9f64c85fde51ee204dabc35f0b7e803fbfeb19b0e7987cbf6c399e375d640e2",
+      "export_sha256": "d9f64c85fde51ee204dabc35f0b7e803fbfeb19b0e7987cbf6c399e375d640e2",
+      "original_bytes": 31195,
+      "export_bytes": 31195
+    },
+    {
+      "source_run_file": "S2-lab3-frozen-20261125/capture.vcd",
+      "file": "captures/lab4/S2-lab3-frozen-20261125-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "9f5df3c13cd06cd871f86370187e56cd8e7b2ff425921737602f0847b6058eef",
+      "export_sha256": "1587448496ddb6580ba4985b9f32d81857a1a163ba18777afde7de475776906a",
+      "original_bytes": 44058351,
+      "export_bytes": 10809884
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

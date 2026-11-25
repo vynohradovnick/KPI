@@ -1,0 +1,26 @@
+{
+  "run": "FR2-rtos-SDAfix1-01",
+  "files": [
+    {
+      "file": "stage-fixture.chip.c",
+      "sha256": "3ff41f509a0f92edfcbfd6aa66dda5aedef119c0cdaa3f11d9e00eef2a658f4e",
+      "bytes": 4289
+    },
+    {
+      "file": "stage-fixture.chip.json",
+      "sha256": "819b94a3e87743269e84b47462004d19c1152c8f3e1d20e19374f6490f00c7f5",
+      "bytes": 331
+    },
+    {
+      "file": "stage-fixture.chip.wasm",
+      "sha256": "74c409fb868d863fb476bb12166f66436a549117f0e22e4b3a522f921c122ebd",
+      "bytes": 23171
+    },
+    {
+      "file": "wokwi.toml",
+      "sha256": "87acdb94c80e4dab7e2664a548e68d633e3fd67e5eb5b4716e03128640eed8fa",
+      "bytes": 192
+    }
+  ],
+  "scope": "Initial launch inputs. Copy to fresh scratch before Run; preserve archived HEX and saved native captures."
+}

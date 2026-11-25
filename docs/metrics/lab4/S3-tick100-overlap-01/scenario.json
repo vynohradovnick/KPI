@@ -1,0 +1,125 @@
+[
+  {
+    "at_ms": 0,
+    "rate_hz": 5,
+    "duration_mcu_ms": 150000,
+    "command": "status"
+  },
+  {
+    "at_ms": 150000,
+    "rate_hz": 25,
+    "duration_mcu_ms": 150000,
+    "command": "status"
+  },
+  {
+    "at_ms": 300000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 300000,
+    "rate_hz": 100,
+    "duration_mcu_ms": 300000,
+    "command": "status"
+  },
+  {
+    "at_ms": 320000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 340000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 360000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 380000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 400000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 420000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 440000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 460000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 480000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 500000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 520000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 540000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 560000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  },
+  {
+    "at_ms": 580000,
+    "command": "log",
+    "repeats": 3,
+    "pause_flood_ms": 400,
+    "delay_command_ms": 300
+  }
+]

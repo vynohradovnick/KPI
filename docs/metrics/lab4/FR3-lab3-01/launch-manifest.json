@@ -1,0 +1,26 @@
+{
+  "run": "FR3-lab3-01",
+  "files": [
+    {
+      "file": "stage-fixture.chip.c",
+      "sha256": "e501617c29e41a895259268b469567ee4b80a9c67dbee6a48906a3e5e9e1be7e",
+      "bytes": 3951
+    },
+    {
+      "file": "stage-fixture.chip.json",
+      "sha256": "4164b376cc63230454ec2330272e1423063511f9dbfd636a9617219e80a601ca",
+      "bytes": 314
+    },
+    {
+      "file": "stage-fixture.chip.wasm",
+      "sha256": "7d08939527b682f9ab73ab39d6982567b3a30d7c9c9c8412b5f4727026730317",
+      "bytes": 23009
+    },
+    {
+      "file": "wokwi.toml",
+      "sha256": "87acdb94c80e4dab7e2664a548e68d633e3fd67e5eb5b4716e03128640eed8fa",
+      "bytes": 192
+    }
+  ],
+  "scope": "Initial launch inputs. Copy to fresh scratch before Run; preserve archived HEX and saved native captures."
+}

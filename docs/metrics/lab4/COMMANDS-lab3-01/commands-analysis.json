@@ -1,0 +1,26 @@
+{
+  "status": "verified",
+  "checks": {
+    "invalid_and_redundant_commands": true,
+    "long_and_control_character_lines": true,
+    "only_valid_move_off_acknowledged": true,
+    "no_queue_rejection": true,
+    "move_observed": true,
+    "fault_then_recovery": true,
+    "sensor_and_command_recovery": true,
+    "no_log_or_rx_errors": true,
+    "journal_snapshot_completed": true
+  },
+  "counts": {
+    "ERR command": 3,
+    "ERR line": 2,
+    "ERR busy": 0,
+    "OK settling": 2
+  },
+  "status_count": 19,
+  "hashes": {
+    "uart": "e1280a9568bdbf754130a2816aeec7ffb63dedef1526fd29f231462b6c44b566",
+    "analyzer": "24b5a9bdd01c0b89ac003812d95c885305f7ce47f27c2118a9b7f9f10e42512a",
+    "elf": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c"
+  }
+}

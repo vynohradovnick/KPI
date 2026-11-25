@@ -1,0 +1,173 @@
+{
+  "state": "verified",
+  "detail": "",
+  "mcu_start_ms": 95,
+  "mcu_end_ms": 10095,
+  "mcu_elapsed_ms": 10000,
+  "target_mcu_ms": 10000,
+  "status_count": 3,
+  "boot_lines_observed": 1,
+  "input_mode": "host UART",
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 0,
+  "rx_drops": 0,
+  "journal_records": 256,
+  "journal_records_matched": 0,
+  "journal_last": 256,
+  "initial_last": 256,
+  "journal_validation": true,
+  "events_acknowledged_at_log_header": 0,
+  "successful_events_after_log_snapshot": 0,
+  "memory_snapshots": [
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 288,
+      "switches": 45,
+      "idle_loops": 3078,
+      "elapsed_ms": 132
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 288,
+      "switches": 4238,
+      "idle_loops": 2421200,
+      "elapsed_ms": 10200
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 1005,
+      "miss": 0,
+      "late_max_ms": 2,
+      "work_max_us": 203
+    },
+    {
+      "name": "ldr",
+      "n": 201,
+      "miss": 0,
+      "late_max_ms": 2,
+      "work_max_us": 132
+    },
+    {
+      "name": "imu",
+      "n": 503,
+      "miss": 0,
+      "late_max_ms": 2,
+      "work_max_us": 11520
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=44 avg_us=97 jitter_max_ms=0 invalid=0",
+    "detail=ldr min_us=129 avg_us=131 jitter_max_ms=0 invalid=0",
+    "detail=imu min_us=7726 avg_us=7749 jitter_max_ms=0 invalid=0"
+  ],
+  "queue_snapshots": [
+    {
+      "inbox": 0,
+      "journal": 0,
+      "result": 0,
+      "ore": 0
+    }
+  ],
+  "os_snapshots": [
+    {
+      "name": "console",
+      "runtime_ms": 17,
+      "total_ms": 135,
+      "free_min_words": 278,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 9,
+      "total_ms": 135,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 27,
+      "total_ms": 135,
+      "free_min_words": 190,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 77,
+      "total_ms": 135,
+      "free_min_words": 199,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 135,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 0,
+      "total_ms": 135,
+      "free_min_words": 141,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 132,
+      "total_ms": 10200,
+      "free_min_words": 269,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 5927,
+      "total_ms": 10200,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 4051,
+      "total_ms": 10200,
+      "free_min_words": 190,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 77,
+      "total_ms": 10200,
+      "free_min_words": 199,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 10200,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 0,
+      "total_ms": 10200,
+      "free_min_words": 141,
+      "prio": 1
+    }
+  ],
+  "log_complete": true,
+  "elf_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+  "control_pauses": [],
+  "raw_sha256": "731d2346eb0c44011ba7c06c5c4294502f3662286f1363a2f2f373f5a460d30e",
+  "host_elapsed_s": 13.026504082998144
+}

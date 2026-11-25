@@ -1,0 +1,333 @@
+{
+  "state": "verified",
+  "checks": {
+    "thirty_busy_intervals": true,
+    "low_and_idle_recovered": true
+  },
+  "mode": "starvation",
+  "rows": [
+    {
+      "begin_ns": 13598350,
+      "end_ns": 213294700,
+      "busy_ms": 199.69635,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83586.225,
+        "4": 9148.925,
+        "5": 7264.85
+      }
+    },
+    {
+      "begin_ns": 325677375,
+      "end_ns": 525287200,
+      "busy_ms": 199.609825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.7,
+        "4": 9144.975,
+        "5": 7265.325
+      }
+    },
+    {
+      "begin_ns": 637670875,
+      "end_ns": 837281700,
+      "busy_ms": 199.610825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.475,
+        "4": 9144.175,
+        "5": 7266.35
+      }
+    },
+    {
+      "begin_ns": 949664350,
+      "end_ns": 1149273950,
+      "busy_ms": 199.6096,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.65,
+        "4": 9145.25,
+        "5": 7265.1
+      }
+    },
+    {
+      "begin_ns": 1261657850,
+      "end_ns": 1461267450,
+      "busy_ms": 199.6096,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.675,
+        "4": 9145.25,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 1573651375,
+      "end_ns": 1773260950,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83588.925,
+        "4": 9146.0,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 1885644875,
+      "end_ns": 2085254700,
+      "busy_ms": 199.609825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.425,
+        "4": 9145.25,
+        "5": 7265.325
+      }
+    },
+    {
+      "begin_ns": 2197638375,
+      "end_ns": 2397247950,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83588.975,
+        "4": 9146.0,
+        "5": 7265.025
+      }
+    },
+    {
+      "begin_ns": 2509631875,
+      "end_ns": 2709242700,
+      "busy_ms": 199.610825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.475,
+        "4": 9144.175,
+        "5": 7266.35
+      }
+    },
+    {
+      "begin_ns": 2821625350,
+      "end_ns": 3021234950,
+      "busy_ms": 199.6096,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83589.65,
+        "4": 9145.25,
+        "5": 7265.1
+      }
+    },
+    {
+      "begin_ns": 3133618850,
+      "end_ns": 3333228450,
+      "busy_ms": 199.6096,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.45,
+        "4": 9247.5,
+        "5": 7265.05
+      }
+    },
+    {
+      "begin_ns": 3445612350,
+      "end_ns": 3645223200,
+      "busy_ms": 199.61085,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.65,
+        "4": 9246.0,
+        "5": 7266.35
+      }
+    },
+    {
+      "begin_ns": 3757605850,
+      "end_ns": 3957215450,
+      "busy_ms": 199.6096,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.4,
+        "4": 9247.5,
+        "5": 7265.1
+      }
+    },
+    {
+      "begin_ns": 4069599325,
+      "end_ns": 4269209950,
+      "busy_ms": 199.610625,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.9,
+        "4": 9246.0,
+        "5": 7266.1
+      }
+    },
+    {
+      "begin_ns": 4381592850,
+      "end_ns": 4581202450,
+      "busy_ms": 199.6096,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.4,
+        "4": 9247.5,
+        "5": 7265.1
+      }
+    },
+    {
+      "begin_ns": 4693586350,
+      "end_ns": 4893197200,
+      "busy_ms": 199.61085,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.9,
+        "4": 9245.75,
+        "5": 7266.35
+      }
+    },
+    {
+      "begin_ns": 5005579850,
+      "end_ns": 5205190700,
+      "busy_ms": 199.61085,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.675,
+        "4": 9246.0,
+        "5": 7266.325
+      }
+    },
+    {
+      "begin_ns": 5317573125,
+      "end_ns": 5517182950,
+      "busy_ms": 199.609825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.425,
+        "4": 9247.5,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 5629566875,
+      "end_ns": 5829177700,
+      "busy_ms": 199.610825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.675,
+        "4": 9246.0,
+        "5": 7266.325
+      }
+    },
+    {
+      "begin_ns": 5941560375,
+      "end_ns": 6141171200,
+      "busy_ms": 199.610825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.675,
+        "4": 9246.0,
+        "5": 7266.325
+      }
+    },
+    {
+      "begin_ns": 6253553875,
+      "end_ns": 6453163450,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.925,
+        "4": 9247.0,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 6565547375,
+      "end_ns": 6765158200,
+      "busy_ms": 199.610825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83488.175,
+        "4": 9245.5,
+        "5": 7266.325
+      }
+    },
+    {
+      "begin_ns": 6877540875,
+      "end_ns": 7077151700,
+      "busy_ms": 199.610825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83488.175,
+        "4": 9245.5,
+        "5": 7266.325
+      }
+    },
+    {
+      "begin_ns": 7189534375,
+      "end_ns": 7389143950,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.925,
+        "4": 9247.0,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 7501527625,
+      "end_ns": 7701138700,
+      "busy_ms": 199.611075,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83488.25,
+        "4": 9245.5,
+        "5": 7266.25
+      }
+    },
+    {
+      "begin_ns": 7813521375,
+      "end_ns": 8013131200,
+      "busy_ms": 199.609825,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.675,
+        "4": 9247.0,
+        "5": 7265.325
+      }
+    },
+    {
+      "begin_ns": 8125514875,
+      "end_ns": 8325124450,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.925,
+        "4": 9247.0,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 8437508375,
+      "end_ns": 8637117950,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.925,
+        "4": 9247.0,
+        "5": 7265.075
+      }
+    },
+    {
+      "begin_ns": 8749501875,
+      "end_ns": 8949111950,
+      "busy_ms": 199.610075,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83488.175,
+        "4": 9246.25,
+        "5": 7265.575
+      }
+    },
+    {
+      "begin_ns": 9061495375,
+      "end_ns": 9261104950,
+      "busy_ms": 199.609575,
+      "next_recovery_100ms_occupancy_us": {
+        "0": 83487.925,
+        "4": 9247.0,
+        "5": 7265.075
+      }
+    }
+  ],
+  "native_latency": {
+    "n": 30,
+    "min": 199.609575,
+    "mean": 199.612985,
+    "median": 199.609825,
+    "max": 199.69635,
+    "p95": 199.61097375
+  },
+  "method_differences": null,
+  "tick_width_us": {
+    "n": 61497,
+    "min": 3.0,
+    "mean": 30.863747418573265,
+    "median": 32.75,
+    "max": 47.5,
+    "p95": 32.75
+  },
+  "scope": "Task code bits grouped atomically at equal VCD timestamps; high=1, middle=3, report=4, low=5, idle=0. GPIO anchors include API/dispatch; internal timestamp is taken after GPIO, not at identical instruction. No invented accuracy threshold; both distributions and differences retained.",
+  "sha256": {
+    "capture.vcd": "4eeb1abd623b47e8071379fd24dc4c249f2a01198485775fd005dfd48cb8ed61",
+    "firmware.elf": "44ecd45514feb4d040f41ab468d2d77a86b97ea8e955e8f1f7d187ba676cd97a"
+  },
+  "analyzer_sha256": "69c2f345def350bd40190b71484be6b9bf0eb71903135964683a7bc386b2b95c"
+}

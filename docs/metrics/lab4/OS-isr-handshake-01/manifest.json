@@ -1,0 +1,79 @@
+{
+  "run": "OS-isr-handshake-01",
+  "ELF_sha256": "e6c63bbcfef6e2585560b463445096b03d2a784d8fd9553af8d9e3a44fbba8cb",
+  "artifacts": [
+    {
+      "source_run_file": "OS-isr-handshake-01/uart.raw",
+      "file": "metrics/lab4/OS-isr-handshake-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "5ddc336a551847be4f09e66be696bbc1b690176f0012d062ed7a550dd4249eaf",
+      "export_sha256": "5ddc336a551847be4f09e66be696bbc1b690176f0012d062ed7a550dd4249eaf",
+      "original_bytes": 1732,
+      "export_bytes": 1732
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/diagram.json",
+      "file": "metrics/lab4/OS-isr-handshake-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "export_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "original_bytes": 3038,
+      "export_bytes": 3038
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/firmware.elf",
+      "file": "metrics/lab4/OS-isr-handshake-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "e6c63bbcfef6e2585560b463445096b03d2a784d8fd9553af8d9e3a44fbba8cb",
+      "export_sha256": "e6c63bbcfef6e2585560b463445096b03d2a784d8fd9553af8d9e3a44fbba8cb",
+      "original_bytes": 347184,
+      "export_bytes": 347184
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/firmware-erased.hex",
+      "file": "metrics/lab4/OS-isr-handshake-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "e6ff921c28db48d098b0e0a3401d8f11be74ef1b3f1b0a0f927e377d97d1bcd0",
+      "export_sha256": "e6ff921c28db48d098b0e0a3401d8f11be74ef1b3f1b0a0f927e377d97d1bcd0",
+      "original_bytes": 59624,
+      "export_bytes": 59624
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/bench.result.json",
+      "file": "metrics/lab4/OS-isr-handshake-01/bench.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "e741f8f66b29d4e659d96a01c1cf89142215dc1c9cd63ce821c9b5b67ceba1d5",
+      "export_sha256": "e741f8f66b29d4e659d96a01c1cf89142215dc1c9cd63ce821c9b5b67ceba1d5",
+      "original_bytes": 5247,
+      "export_bytes": 5247
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/analysis.json",
+      "file": "metrics/lab4/OS-isr-handshake-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "0a6998ca58358fff6dce65a1bb3ad3e0a6f0e38e082406937a7721df07cf2c22",
+      "export_sha256": "0a6998ca58358fff6dce65a1bb3ad3e0a6f0e38e082406937a7721df07cf2c22",
+      "original_bytes": 4579,
+      "export_bytes": 4579
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/native-OS-analysis.json",
+      "file": "metrics/lab4/OS-isr-handshake-01/native-OS-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "579e658de2d660d3a7fa48add8aaa2cb012096cf863e8631821e270dfb292115",
+      "export_sha256": "579e658de2d660d3a7fa48add8aaa2cb012096cf863e8631821e270dfb292115",
+      "original_bytes": 6956,
+      "export_bytes": 6956
+    },
+    {
+      "source_run_file": "OS-isr-handshake-01/capture.vcd",
+      "file": "captures/lab4/OS-isr-handshake-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "e9cdd0a629e15ecae3d42882063a0dcba5bf862e5c899b4d0b5e6ec5d86a56b0",
+      "export_sha256": "9437518be95b8b37d1022a70bbf190ea905899e15dc46d870181de2c5afd6264",
+      "original_bytes": 2187255,
+      "export_bytes": 590773
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

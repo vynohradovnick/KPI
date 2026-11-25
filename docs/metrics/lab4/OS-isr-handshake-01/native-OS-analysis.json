@@ -1,0 +1,281 @@
+{
+  "state": "verified",
+  "checks": {
+    "thirty_anchors": true,
+    "thirty_internal_trials": true,
+    "native_intervals_within_TIM3_range": true
+  },
+  "mode": "isr",
+  "rows": [
+    {
+      "trial": 0,
+      "anchor_ns": 75050900,
+      "high_entry_ns": 75114750,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 1,
+      "anchor_ns": 240952425,
+      "high_entry_ns": 241016275,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 2,
+      "anchor_ns": 408053950,
+      "high_entry_ns": 408117800,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 3,
+      "anchor_ns": 566755400,
+      "high_entry_ns": 566819250,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 4,
+      "anchor_ns": 732956925,
+      "high_entry_ns": 733020775,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 5,
+      "anchor_ns": 900058450,
+      "high_entry_ns": 900122300,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 6,
+      "anchor_ns": 1066360000,
+      "high_entry_ns": 1066423850,
+      "native_us": 63.85,
+      "internal_us": 80,
+      "difference_us": -16.15
+    },
+    {
+      "trial": 7,
+      "anchor_ns": 1233461525,
+      "high_entry_ns": 1233541950,
+      "native_us": 80.425,
+      "internal_us": 96,
+      "difference_us": -15.575000000000003
+    },
+    {
+      "trial": 8,
+      "anchor_ns": 1391462975,
+      "high_entry_ns": 1391543400,
+      "native_us": 80.425,
+      "internal_us": 96,
+      "difference_us": -15.575000000000003
+    },
+    {
+      "trial": 9,
+      "anchor_ns": 1558464500,
+      "high_entry_ns": 1558544925,
+      "native_us": 80.425,
+      "internal_us": 96,
+      "difference_us": -15.575000000000003
+    },
+    {
+      "trial": 10,
+      "anchor_ns": 1716765925,
+      "high_entry_ns": 1716829775,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 11,
+      "anchor_ns": 1874367425,
+      "high_entry_ns": 1874431275,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 12,
+      "anchor_ns": 2040968925,
+      "high_entry_ns": 2041032775,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 13,
+      "anchor_ns": 2215870550,
+      "high_entry_ns": 2215934400,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 14,
+      "anchor_ns": 2383472050,
+      "high_entry_ns": 2383535900,
+      "native_us": 63.85,
+      "internal_us": 80,
+      "difference_us": -16.15
+    },
+    {
+      "trial": 15,
+      "anchor_ns": 2549773575,
+      "high_entry_ns": 2549837425,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 16,
+      "anchor_ns": 2708075025,
+      "high_entry_ns": 2708138875,
+      "native_us": 63.85,
+      "internal_us": 80,
+      "difference_us": -16.15
+    },
+    {
+      "trial": 17,
+      "anchor_ns": 2874776550,
+      "high_entry_ns": 2874840400,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 18,
+      "anchor_ns": 3041778075,
+      "high_entry_ns": 3041841925,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 19,
+      "anchor_ns": 3208379625,
+      "high_entry_ns": 3208443300,
+      "native_us": 63.675,
+      "internal_us": 94,
+      "difference_us": -30.325000000000003
+    },
+    {
+      "trial": 20,
+      "anchor_ns": 3374981150,
+      "high_entry_ns": 3375045000,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 21,
+      "anchor_ns": 3532782600,
+      "high_entry_ns": 3532846450,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 22,
+      "anchor_ns": 3699684125,
+      "high_entry_ns": 3699747975,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 23,
+      "anchor_ns": 3866785900,
+      "high_entry_ns": 3866849750,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 24,
+      "anchor_ns": 4024587600,
+      "high_entry_ns": 4024651450,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 25,
+      "anchor_ns": 4182889050,
+      "high_entry_ns": 4182952900,
+      "native_us": 63.85,
+      "internal_us": 80,
+      "difference_us": -16.15
+    },
+    {
+      "trial": 26,
+      "anchor_ns": 4341390525,
+      "high_entry_ns": 4341470950,
+      "native_us": 80.425,
+      "internal_us": 96,
+      "difference_us": -15.575000000000003
+    },
+    {
+      "trial": 27,
+      "anchor_ns": 4508192275,
+      "high_entry_ns": 4508256125,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 28,
+      "anchor_ns": 4674493800,
+      "high_entry_ns": 4674557650,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    },
+    {
+      "trial": 29,
+      "anchor_ns": 4841295350,
+      "high_entry_ns": 4841359200,
+      "native_us": 63.85,
+      "internal_us": 79,
+      "difference_us": -15.149999999999999
+    }
+  ],
+  "native_latency": {
+    "n": 30,
+    "min": 63.675,
+    "mean": 66.05416666666667,
+    "median": 63.85,
+    "max": 80.425,
+    "p95": 80.425
+  },
+  "method_differences": {
+    "n": 30,
+    "min": -30.325000000000003,
+    "mean": -15.845833333333333,
+    "median": -15.149999999999999,
+    "max": -15.149999999999999,
+    "p95": -15.149999999999999
+  },
+  "tick_width_us": {
+    "n": 64037,
+    "min": 3.0,
+    "mean": 14.00707403532333,
+    "median": 14.0,
+    "max": 32.75,
+    "p95": 14.0
+  },
+  "scope": "Task code bits grouped atomically at equal VCD timestamps; high=1, middle=3, report=4, low=5, idle=0. GPIO anchors include API/dispatch; internal timestamp is taken after GPIO, not at identical instruction. No invented accuracy threshold; both distributions and differences retained.",
+  "sha256": {
+    "capture.vcd": "e9cdd0a629e15ecae3d42882063a0dcba5bf862e5c899b4d0b5e6ec5d86a56b0",
+    "firmware.elf": "e6c63bbcfef6e2585560b463445096b03d2a784d8fd9553af8d9e3a44fbba8cb"
+  },
+  "analyzer_sha256": "69c2f345def350bd40190b71484be6b9bf0eb71903135964683a7bc386b2b95c"
+}

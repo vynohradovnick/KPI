@@ -1,0 +1,161 @@
+{
+  "mode": "mutex",
+  "state": "completed",
+  "trials": [
+    {
+      "trial": 0,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 1,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 2,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 3,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 4,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 5,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 6,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 7,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 8,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 9,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 10,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 11,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 12,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 13,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 14,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 15,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 16,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 17,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 18,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 19,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 20,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 21,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 22,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 23,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 24,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 25,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 26,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 27,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 28,
+      "latency": 80,
+      "unit": "ms"
+    },
+    {
+      "trial": 29,
+      "latency": 80,
+      "unit": "ms"
+    }
+  ],
+  "host_elapsed_s": 11.417843916002312,
+  "commands": [],
+  "elf_sha256": "3bb4879a1b49efdf9d097fa4f2bb778a508bf5815b6be1240b8182cff7ade036",
+  "uart_sha256": "fdc0c414289a3d409c64cccb24d3c0b02f855b3c8a6d5f20c678882e816ae544",
+  "fatal": []
+}

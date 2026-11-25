@@ -1,0 +1,151 @@
+{
+  "state": "verified",
+  "detail": "",
+  "mcu_start_ms": 19,
+  "mcu_end_ms": 70008,
+  "mcu_elapsed_ms": 69989,
+  "target_mcu_ms": 65000,
+  "status_count": 19,
+  "boot_lines_observed": 1,
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 6,
+  "rx_drops": 0,
+  "journal_records": 6,
+  "journal_records_matched": 6,
+  "journal_last": 6,
+  "initial_last": 0,
+  "journal_validation": true,
+  "events_acknowledged_at_log_header": 6,
+  "successful_events_after_log_snapshot": 0,
+  "memory_snapshots": [
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 920,
+      "elapsed_ms": 75,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 60076,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 70070,
+      "ore": 0
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 1001,
+      "miss": 2,
+      "late_max_ms": 19,
+      "work_max_us": 12
+    },
+    {
+      "name": "ldr",
+      "n": 201,
+      "miss": 0,
+      "late_max_ms": 7,
+      "work_max_us": 101
+    },
+    {
+      "name": "imu",
+      "n": 502,
+      "miss": 0,
+      "late_max_ms": 9,
+      "work_max_us": 11043
+    },
+    {
+      "name": "pir",
+      "n": 1498,
+      "miss": 6,
+      "late_max_ms": 32,
+      "work_max_us": 12
+    },
+    {
+      "name": "ldr",
+      "n": 301,
+      "miss": 0,
+      "late_max_ms": 12,
+      "work_max_us": 102
+    },
+    {
+      "name": "imu",
+      "n": 751,
+      "miss": 1,
+      "late_max_ms": 23,
+      "work_max_us": 11043
+    },
+    {
+      "name": "pir",
+      "n": 1993,
+      "miss": 10,
+      "late_max_ms": 33,
+      "work_max_us": 12
+    },
+    {
+      "name": "ldr",
+      "n": 401,
+      "miss": 0,
+      "late_max_ms": 23,
+      "work_max_us": 102
+    },
+    {
+      "name": "imu",
+      "n": 1000,
+      "miss": 2,
+      "late_max_ms": 33,
+      "work_max_us": 11043
+    },
+    {
+      "name": "pir",
+      "n": 6980,
+      "miss": 23,
+      "late_max_ms": 33,
+      "work_max_us": 12
+    },
+    {
+      "name": "ldr",
+      "n": 1401,
+      "miss": 0,
+      "late_max_ms": 23,
+      "work_max_us": 102
+    },
+    {
+      "name": "imu",
+      "n": 3499,
+      "miss": 3,
+      "late_max_ms": 33,
+      "work_max_us": 11044
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=11 avg_us=11 jitter_max_ms=19",
+    "detail=ldr min_us=72 avg_us=100 jitter_max_ms=7",
+    "detail=imu min_us=7569 avg_us=7577 jitter_max_ms=9",
+    "detail=pir min_us=10 avg_us=11 jitter_max_ms=23",
+    "detail=ldr min_us=72 avg_us=100 jitter_max_ms=12",
+    "detail=imu min_us=7569 avg_us=7574 jitter_max_ms=23",
+    "detail=pir min_us=10 avg_us=11 jitter_max_ms=33",
+    "detail=ldr min_us=72 avg_us=100 jitter_max_ms=23",
+    "detail=imu min_us=7568 avg_us=7573 jitter_max_ms=33",
+    "detail=pir min_us=10 avg_us=11 jitter_max_ms=33",
+    "detail=ldr min_us=72 avg_us=100 jitter_max_ms=23",
+    "detail=imu min_us=606 avg_us=6493 jitter_max_ms=33"
+  ],
+  "queue_snapshots": [],
+  "os_snapshots": [],
+  "log_complete": true,
+  "elf_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+  "control_pauses": [],
+  "raw_sha256": "e1280a9568bdbf754130a2816aeec7ffb63dedef1526fd29f231462b6c44b566",
+  "host_elapsed_s": 73.354165959
+}

@@ -1,0 +1,31 @@
+{
+  "status": "verified",
+  "checks": {
+    "malloc_hook_observed": true
+  },
+  "observations": {
+    "trials": [],
+    "fatal": [
+      "heap exhausted"
+    ]
+  },
+  "mode": "heap",
+  "hashes": {
+    "uart": "f2174b7dedc4fdf103a4c961979de173a32c4567dea9ba0a118fb3d49c340251",
+    "analyzer": "fceb34a3426ef0ef6c968418427716cbcdac7f111e6b2e16dc5d65fd5817ee01",
+    "vcd": "e33bbd1493874b7c63f58b58b73b090df5c472a96137d1d9d4643571d6389543"
+  },
+  "method": "native UART decode",
+  "RFC_validation": {
+    "status": "verified",
+    "checks": {
+      "malloc_hook_observed": true
+    },
+    "observations": {
+      "trials": [],
+      "fatal": [
+        "heap exhausted"
+      ]
+    }
+  }
+}

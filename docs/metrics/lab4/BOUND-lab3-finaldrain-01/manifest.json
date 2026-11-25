@@ -1,0 +1,142 @@
+{
+  "run": "BOUND-lab3-finaldrain-01",
+  "ELF_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+  "artifacts": [
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/uart.raw",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "59d5542f69d10e550f7c3dbf727af0b17f1bc6f67d60327012648c151d3b53ba",
+      "export_sha256": "59d5542f69d10e550f7c3dbf727af0b17f1bc6f67d60327012648c151d3b53ba",
+      "original_bytes": 1270240,
+      "export_bytes": 1270240
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/commands.jsonl",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "64bc8d24d7aab19424f776d0d692ceb2259afa53ee359d57b9d16936d7fd89c0",
+      "export_sha256": "64bc8d24d7aab19424f776d0d692ceb2259afa53ee359d57b9d16936d7fd89c0",
+      "original_bytes": 2968654,
+      "export_bytes": 2968654
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/scenario.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "90dcb5a92e2b74d9a859578a34538814b12c686ec251a087d10fe062cffb9eb0",
+      "export_sha256": "90dcb5a92e2b74d9a859578a34538814b12c686ec251a087d10fe062cffb9eb0",
+      "original_bytes": 514,
+      "export_bytes": 514
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/diagram.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "export_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "original_bytes": 3351,
+      "export_bytes": 3351
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/firmware.elf",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "export_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+      "original_bytes": 342440,
+      "export_bytes": 342440
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/firmware-erased.hex",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "export_sha256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+      "original_bytes": 63780,
+      "export_bytes": 63780
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/S2.result.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "7832d8839d3aeddc99a41e7f41eea690fc419312c216df8391b5ce6f2dbd4dad",
+      "export_sha256": "7832d8839d3aeddc99a41e7f41eea690fc419312c216df8391b5ce6f2dbd4dad",
+      "original_bytes": 2073,
+      "export_bytes": 2073
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/BOUND-analysis.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/BOUND-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "41d9639ca4d6822e747b9c1c54be8884a11d560a5d62dbb42b2924770167767f",
+      "export_sha256": "41d9639ca4d6822e747b9c1c54be8884a11d560a5d62dbb42b2924770167767f",
+      "original_bytes": 3892,
+      "export_bytes": 3892
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/S3-analysis.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/S3-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "cf0c1f4ad1c2b88a85d0cf6de58af0847f19f422217a71c74e2ac13e0b960da4",
+      "export_sha256": "cf0c1f4ad1c2b88a85d0cf6de58af0847f19f422217a71c74e2ac13e0b960da4",
+      "original_bytes": 24384,
+      "export_bytes": 24384
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/analysis.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "27780ad1ee08f412272339e80f2b0783eae9bd6746d1f685b762783a4c7e2be2",
+      "export_sha256": "27780ad1ee08f412272339e80f2b0783eae9bd6746d1f685b762783a4c7e2be2",
+      "original_bytes": 21075,
+      "export_bytes": 21075
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/capture-os.vcd",
+      "file": "captures/lab4/BOUND-lab3-finaldrain-01-capture-os.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "80ce6b029583e40ced3ade5274e66e5680a3b524b9cfd2c64f6ca73f43ced105",
+      "export_sha256": "160537a06557bd7cab4ed9a3a934caa95b3668668c57fe1a27029bd7808a7ce0",
+      "original_bytes": 28069700,
+      "export_bytes": 7244062
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/capture.vcd",
+      "file": "captures/lab4/BOUND-lab3-finaldrain-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "f8051916f9ebaef17d2e89adc89a6f5955c7722a9109fdae95b81e5854d46d03",
+      "export_sha256": "c1de797457dda9345805064efe267818af4c4ad2ba5ac30638bbc807bc373e5b",
+      "original_bytes": 6609078,
+      "export_bytes": 1728049
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/postload-latency/latency.result.json",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/postload-latency/latency.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "f9652bd5bd6495f2c7fadaac080179646151f25a420e5ed046a534145ccb534c",
+      "export_sha256": "f9652bd5bd6495f2c7fadaac080179646151f25a420e5ed046a534145ccb534c",
+      "original_bytes": 10940,
+      "export_bytes": 10940
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/postload-latency/lines.jsonl",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/postload-latency/lines.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "07d03723da88f3b4951947a5d19686cb47e8ae1273b265741b004e3d55ad7f20",
+      "export_sha256": "07d03723da88f3b4951947a5d19686cb47e8ae1273b265741b004e3d55ad7f20",
+      "original_bytes": 183440,
+      "export_bytes": 183440
+    },
+    {
+      "source_run_file": "BOUND-lab3-finaldrain-01/postload-latency/uart.raw",
+      "file": "metrics/lab4/BOUND-lab3-finaldrain-01/postload-latency/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "5134d02b63c730300858630b9cc8b75533586451ccb0b646e11ba6518e0c39f6",
+      "export_sha256": "5134d02b63c730300858630b9cc8b75533586451ccb0b646e11ba6518e0c39f6",
+      "original_bytes": 74909,
+      "export_bytes": 74909
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

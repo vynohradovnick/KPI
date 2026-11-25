@@ -1,0 +1,3 @@
+BENCH start mode=4 tick=1000
+BENCH queue sent=100 kept=4 dropped=96 timeout=1 wait_ms=20
+BENCH done

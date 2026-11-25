@@ -1,0 +1,11 @@
+{
+  "run": "OS-starvation-closure1",
+  "files": [
+    {
+      "file": "wokwi.toml",
+      "sha256": "6b24847b8d823f3523aba88f54aade85f4ea42d48257543b6667f0576ccadfa9",
+      "bytes": 124
+    }
+  ],
+  "scope": "Initial launch inputs. Copy to fresh scratch before Run; preserve archived HEX and saved native captures."
+}

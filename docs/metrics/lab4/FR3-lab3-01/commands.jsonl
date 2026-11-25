@@ -1,0 +1,16 @@
+{"mcu_observed_ms": null, "host_elapsed_s": 0.392060666, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 19, "host_elapsed_s": 0.608938458, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 15008, "host_elapsed_s": 15.5674515, "command": "move on", "repeats": 1}
+{"mcu_observed_ms": 30008, "host_elapsed_s": 30.568689374999998, "command": "move off", "repeats": 1}
+{"mcu_observed_ms": 65008, "host_elapsed_s": 65.568739208, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 110008, "host_elapsed_s": 110.567343041, "command": "move on", "repeats": 1}
+{"mcu_observed_ms": 125008, "host_elapsed_s": 125.565923833, "command": "move off", "repeats": 1}
+{"mcu_observed_ms": 125008, "host_elapsed_s": 125.56600641600001, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 185008, "host_elapsed_s": 185.562064416, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 205008, "host_elapsed_s": 205.563328083, "command": "move on", "repeats": 1}
+{"mcu_observed_ms": 220008, "host_elapsed_s": 220.56198537499998, "command": "move off", "repeats": 1}
+{"mcu_observed_ms": 245008, "host_elapsed_s": 245.559128625, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 305008, "host_elapsed_s": 305.557952833, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 315008, "host_elapsed_s": 315.561173166, "command": "metrics", "repeats": 1}
+{"mcu_observed_ms": 315008, "host_elapsed_s": 315.56126933300004, "command": "tasks", "repeats": 1}
+{"mcu_observed_ms": 315008, "host_elapsed_s": 315.561320333, "command": "log", "repeats": 1}

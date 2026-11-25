@@ -1,0 +1,94 @@
+{
+  "state": "failed",
+  "detail": " unexpected RX drops",
+  "mcu_start_ms": 19,
+  "mcu_end_ms": 305011,
+  "mcu_elapsed_ms": 304992,
+  "target_mcu_ms": 300000,
+  "status_count": 12114,
+  "boot_lines_observed": 1,
+  "input_mode": "host UART",
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 72,
+  "rx_drops": 8263,
+  "journal_records": 72,
+  "journal_records_matched": 72,
+  "journal_last": 72,
+  "initial_last": 0,
+  "journal_validation": true,
+  "events_acknowledged_at_log_header": 72,
+  "successful_events_after_log_snapshot": 0,
+  "memory_snapshots": [
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 920,
+      "elapsed_ms": 70,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 960,
+      "elapsed_ms": 60077,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 960,
+      "elapsed_ms": 300067,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 960,
+      "elapsed_ms": 305083,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 960,
+      "elapsed_ms": 305107,
+      "ore": 0
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 20427,
+      "miss": 10076,
+      "late_max_ms": 31,
+      "work_max_us": 37
+    },
+    {
+      "name": "ldr",
+      "n": 6101,
+      "miss": 0,
+      "late_max_ms": 30,
+      "work_max_us": 121
+    },
+    {
+      "name": "imu",
+      "n": 15239,
+      "miss": 13,
+      "late_max_ms": 23,
+      "work_max_us": 11060
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=10 avg_us=15 jitter_max_ms=30",
+    "detail=ldr min_us=74 avg_us=103 jitter_max_ms=30",
+    "detail=imu min_us=610 avg_us=7572 jitter_max_ms=15"
+  ],
+  "queue_snapshots": [],
+  "os_snapshots": [],
+  "log_complete": true,
+  "elf_sha256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+  "control_pauses": [],
+  "raw_sha256": "59d5542f69d10e550f7c3dbf727af0b17f1bc6f67d60327012648c151d3b53ba",
+  "host_elapsed_s": 308.15442079100467
+}

@@ -1,0 +1,61 @@
+{
+  "run": "POWER8-rtos-control0-02",
+  "ELF_sha256": "3a5b5b8f18a062a439ed1323a00570644b59c607f3395794ce62fe1ba6705193",
+  "artifacts": [
+    {
+      "source_run_file": "POWER8-rtos-control0-02/uart.raw",
+      "file": "metrics/lab4/POWER8-rtos-control0-02/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "39f9dbbbcdf66fc6ea89aadfcac1a6b0f130284231f00c80999758a6b879e7e1",
+      "export_sha256": "39f9dbbbcdf66fc6ea89aadfcac1a6b0f130284231f00c80999758a6b879e7e1",
+      "original_bytes": 7402,
+      "export_bytes": 7402
+    },
+    {
+      "source_run_file": "POWER8-rtos-control0-02/diagram.json",
+      "file": "metrics/lab4/POWER8-rtos-control0-02/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "export_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "original_bytes": 2230,
+      "export_bytes": 2230
+    },
+    {
+      "source_run_file": "POWER8-rtos-control0-02/firmware.elf",
+      "file": "metrics/lab4/POWER8-rtos-control0-02/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "3a5b5b8f18a062a439ed1323a00570644b59c607f3395794ce62fe1ba6705193",
+      "export_sha256": "3a5b5b8f18a062a439ed1323a00570644b59c607f3395794ce62fe1ba6705193",
+      "original_bytes": 426160,
+      "export_bytes": 426160
+    },
+    {
+      "source_run_file": "POWER8-rtos-control0-02/firmware-erased.hex",
+      "file": "metrics/lab4/POWER8-rtos-control0-02/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "d0231ae3ef16da898b1a8a1f4da8dd9781f91ea5e419556034d581fa93bbede4",
+      "export_sha256": "d0231ae3ef16da898b1a8a1f4da8dd9781f91ea5e419556034d581fa93bbede4",
+      "original_bytes": 81964,
+      "export_bytes": 81964
+    },
+    {
+      "source_run_file": "POWER8-rtos-control0-02/powercut.result.json",
+      "file": "metrics/lab4/POWER8-rtos-control0-02/powercut.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "53fe91ffb846dba943cf93af277694960fc831a9c91576f58e10ef7a514d08cf",
+      "export_sha256": "53fe91ffb846dba943cf93af277694960fc831a9c91576f58e10ef7a514d08cf",
+      "original_bytes": 5539,
+      "export_bytes": 5539
+    },
+    {
+      "source_run_file": "POWER8-rtos-control0-02/capture.vcd",
+      "file": "captures/lab4/POWER8-rtos-control0-02-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "824942b485d2b07db1dc6d5bc7a6dc49c6ba2ddbb3aa0c47fa8c1e414f5532de",
+      "export_sha256": "f553d65ef83d95462f58e3dc0055a44403cbbdddf831db59289c5458b771e16c",
+      "original_bytes": 797700,
+      "export_bytes": 199313
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

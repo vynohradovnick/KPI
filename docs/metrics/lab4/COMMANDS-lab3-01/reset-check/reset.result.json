@@ -1,0 +1,133 @@
+{
+  "state": "verified",
+  "detail": "",
+  "scope": "intentional UART reset with retained model flash; not continuous S2",
+  "initial_status": "t_ms=208654 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0",
+  "post_reset_boot": "\u0000\u0000StageCue lab3 | ADC=ok | log_last=6",
+  "before": {
+    "last": 6,
+    "records": [
+      [
+        1,
+        25028,
+        3
+      ],
+      [
+        2,
+        30101,
+        2
+      ],
+      [
+        3,
+        40061,
+        5
+      ],
+      [
+        4,
+        50061,
+        6
+      ],
+      [
+        5,
+        60059,
+        3
+      ],
+      [
+        6,
+        60121,
+        2
+      ]
+    ]
+  },
+  "after": {
+    "last": 6,
+    "records": [
+      [
+        1,
+        25028,
+        3
+      ],
+      [
+        2,
+        30101,
+        2
+      ],
+      [
+        3,
+        40061,
+        5
+      ],
+      [
+        4,
+        50061,
+        6
+      ],
+      [
+        5,
+        60059,
+        3
+      ],
+      [
+        6,
+        60121,
+        2
+      ]
+    ]
+  },
+  "commands": [
+    {
+      "command": "status",
+      "host_elapsed_s": 0.382396666
+    },
+    {
+      "command": "log",
+      "host_elapsed_s": 0.403239458
+    },
+    {
+      "command": "reset",
+      "host_elapsed_s": 0.457423541
+    },
+    {
+      "command": "status",
+      "host_elapsed_s": 0.4788465
+    },
+    {
+      "command": "log",
+      "host_elapsed_s": 0.510614375
+    }
+  ],
+  "phases": [
+    [
+      "t_ms=208654 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0"
+    ],
+    [
+      "log begin last=6",
+      "log n=1 t_ms=25028 event=3",
+      "log n=2 t_ms=30101 event=2",
+      "log n=3 t_ms=40061 event=5",
+      "log n=4 t_ms=50061 event=6",
+      "log n=5 t_ms=60059 event=3",
+      "log n=6 t_ms=60121 event=2",
+      "log end"
+    ],
+    [
+      "\u0000\u0000StageCue lab3 | ADC=ok | log_last=6"
+    ],
+    [
+      "t_ms=21 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0"
+    ],
+    [
+      "t_ms=21 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0",
+      "log begin last=6",
+      "log n=1 t_ms=25028 event=3",
+      "log n=2 t_ms=30101 event=2",
+      "log n=3 t_ms=40061 event=5",
+      "log n=4 t_ms=50061 event=6",
+      "log n=5 t_ms=60059 event=3",
+      "log n=6 t_ms=60121 event=2",
+      "log end"
+    ]
+  ],
+  "elf_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+  "raw_sha256": "31ec2540e1d87816ce107c48eefc70b000ae15e037775ee2ad81ccd8dfe45463"
+}

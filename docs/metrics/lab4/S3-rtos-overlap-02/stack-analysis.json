@@ -1,0 +1,36 @@
+{
+  "tasks": {
+    "console": {
+      "reserved_B": 2048,
+      "min_free_words": 259,
+      "max_used_B": 1012
+    },
+    "IDLE": {
+      "reserved_B": 384,
+      "min_free_words": 75,
+      "max_used_B": 84
+    },
+    "imu": {
+      "reserved_B": 1024,
+      "min_free_words": 186,
+      "max_used_B": 280
+    },
+    "cue": {
+      "reserved_B": 1024,
+      "min_free_words": 194,
+      "max_used_B": 248
+    },
+    "light": {
+      "reserved_B": 640,
+      "min_free_words": 106,
+      "max_used_B": 216
+    },
+    "journal": {
+      "reserved_B": 768,
+      "min_free_words": 137,
+      "max_used_B": 220
+    }
+  },
+  "sum_individual_max_used_B": 2060,
+  "scope": "High-water estimates over this run; sum of individual peaks need not be simultaneous; allocated RAM remains reserved. MSP separately296B."
+}

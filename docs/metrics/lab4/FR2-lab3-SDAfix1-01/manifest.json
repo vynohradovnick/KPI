@@ -1,0 +1,79 @@
+{
+  "run": "FR2-lab3-SDAfix1-01",
+  "ELF_sha256": "d545729a4e54ff8e71f46e20868dfdd1cb85aae7c563c5b5300fe0250f5746b4",
+  "artifacts": [
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/uart.raw",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "3ac10f136641160a3be997fad50c6ac2d87eb7c6d2768a60bf0d1871da5c14da",
+      "export_sha256": "3ac10f136641160a3be997fad50c6ac2d87eb7c6d2768a60bf0d1871da5c14da",
+      "original_bytes": 4601,
+      "export_bytes": 4601
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/commands.jsonl",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "a158791c243adb01282abc2fc093996fa35d3b0a2a0430b9a65eba54a23cec95",
+      "export_sha256": "a158791c243adb01282abc2fc093996fa35d3b0a2a0430b9a65eba54a23cec95",
+      "original_bytes": 688,
+      "export_bytes": 688
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/diagram.json",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "89d41ea2df931e4f9d033d3220bf3798569c413ecc9ca3da6c6acc87bfe89bd4",
+      "export_sha256": "89d41ea2df931e4f9d033d3220bf3798569c413ecc9ca3da6c6acc87bfe89bd4",
+      "original_bytes": 2499,
+      "export_bytes": 2499
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/firmware.elf",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "d545729a4e54ff8e71f46e20868dfdd1cb85aae7c563c5b5300fe0250f5746b4",
+      "export_sha256": "d545729a4e54ff8e71f46e20868dfdd1cb85aae7c563c5b5300fe0250f5746b4",
+      "original_bytes": 340520,
+      "export_bytes": 340520
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/firmware-erased.hex",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "6ed7e2082e837b854cee3971508fbafe1f0fc25209425a1b5c7c29a4a3d2522f",
+      "export_sha256": "6ed7e2082e837b854cee3971508fbafe1f0fc25209425a1b5c7c29a4a3d2522f",
+      "original_bytes": 62544,
+      "export_bytes": 62544
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/S2.result.json",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "cc6937a6f80611c095ea10499f6a9b2e8bb1d59b3c25d37446cbd4df99a71322",
+      "export_sha256": "cc6937a6f80611c095ea10499f6a9b2e8bb1d59b3c25d37446cbd4df99a71322",
+      "original_bytes": 1886,
+      "export_bytes": 1886
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/fault-analysis.json",
+      "file": "metrics/lab4/FR2-lab3-SDAfix1-01/fault-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "76e10e5e83f656306014ccc23ca7b4aecac74a9441a9fde6e5e63631b76edeb0",
+      "export_sha256": "76e10e5e83f656306014ccc23ca7b4aecac74a9441a9fde6e5e63631b76edeb0",
+      "original_bytes": 13305,
+      "export_bytes": 13305
+    },
+    {
+      "source_run_file": "FR2-lab3-SDAfix1-01/capture.vcd",
+      "file": "captures/lab4/FR2-lab3-SDAfix1-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "d80ae770630a609555e9ed197477979bcd2eb2968a0d0cab53f137652efbd90e",
+      "export_sha256": "7ddb118799a4fdce01d56ff9f4f754260cf8903592d2d52b761567a2e90bdd50",
+      "original_bytes": 66123342,
+      "export_bytes": 13621874
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

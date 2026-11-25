@@ -1,0 +1,133 @@
+{
+  "run": "S3-rtos-overlap-02",
+  "ELF_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+  "artifacts": [
+    {
+      "source_run_file": "S3-rtos-overlap-02/uart.raw",
+      "file": "metrics/lab4/S3-rtos-overlap-02/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "c345d985890defa752de9dfeee63cb0f4c404d7affd6bd323503f34aea63e631",
+      "export_sha256": "c345d985890defa752de9dfeee63cb0f4c404d7affd6bd323503f34aea63e631",
+      "original_bytes": 2215311,
+      "export_bytes": 2215311
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/commands.jsonl",
+      "file": "metrics/lab4/S3-rtos-overlap-02/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "544d32e90e71e276dc0b2c424a349bb5f4b0cef8d0b3defecbd63f624b9e19a5",
+      "export_sha256": "544d32e90e71e276dc0b2c424a349bb5f4b0cef8d0b3defecbd63f624b9e19a5",
+      "original_bytes": 3399291,
+      "export_bytes": 3399291
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/scenario.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "36de576e94ee697c487e79a4088aa60d3e7844d3b7f65003e101c5c14283f61f",
+      "export_sha256": "36de576e94ee697c487e79a4088aa60d3e7844d3b7f65003e101c5c14283f61f",
+      "original_bytes": 2185,
+      "export_bytes": 2185
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/diagram.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "export_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "original_bytes": 3351,
+      "export_bytes": 3351
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/firmware.elf",
+      "file": "metrics/lab4/S3-rtos-overlap-02/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "export_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "original_bytes": 423040,
+      "export_bytes": 423040
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/firmware-erased.hex",
+      "file": "metrics/lab4/S3-rtos-overlap-02/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "export_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "original_bytes": 80804,
+      "export_bytes": 80804
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/S2.result.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "2556ec25a885e7b1915ae293509c6ab726f279651b128b5956694e9af547661d",
+      "export_sha256": "2556ec25a885e7b1915ae293509c6ab726f279651b128b5956694e9af547661d",
+      "original_bytes": 18365,
+      "export_bytes": 18365
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/S3-analysis.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/S3-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "def34e0be86bfe57405d1c036988ff70e851d4a5bd36fb239c20e17622a102f5",
+      "export_sha256": "def34e0be86bfe57405d1c036988ff70e851d4a5bd36fb239c20e17622a102f5",
+      "original_bytes": 28262,
+      "export_bytes": 28262
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/analysis.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6f333bd3af7b8b2d5a9bd3c00afd92f5a20366ae151936e470fb4d1631ced5f0",
+      "export_sha256": "6f333bd3af7b8b2d5a9bd3c00afd92f5a20366ae151936e470fb4d1631ced5f0",
+      "original_bytes": 23049,
+      "export_bytes": 23049
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/mount-analysis.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/mount-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "eb63c03ff0be1905523cd224f6b2d76431b0c02d2e0a466f7c4ba695b43129f3",
+      "export_sha256": "eb63c03ff0be1905523cd224f6b2d76431b0c02d2e0a466f7c4ba695b43129f3",
+      "original_bytes": 46131,
+      "export_bytes": 46131
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/retry-analysis.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/retry-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "a62f0d20780ffddd913f682c1e448417ed7d9478e26d462c8d9816ed5faae964",
+      "export_sha256": "a62f0d20780ffddd913f682c1e448417ed7d9478e26d462c8d9816ed5faae964",
+      "original_bytes": 7558,
+      "export_bytes": 7558
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/stack-analysis.json",
+      "file": "metrics/lab4/S3-rtos-overlap-02/stack-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "2027d09c4407a3835e901cbbe74bd4b0179663337b0f0f03b58dbbd211a8db26",
+      "export_sha256": "2027d09c4407a3835e901cbbe74bd4b0179663337b0f0f03b58dbbd211a8db26",
+      "original_bytes": 810,
+      "export_bytes": 810
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/capture-os.vcd",
+      "file": "captures/lab4/S3-rtos-overlap-02-capture-os.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "997e209eed0d1d662f5717de70e44a191b19ef3314c28da5f296b1b27efa295b",
+      "export_sha256": "523b0f4df60471b4758ed30b8349ef9a3db8514eda3eb6e2a79cd8eec71e150b",
+      "original_bytes": 42546018,
+      "export_bytes": 11408123
+    },
+    {
+      "source_run_file": "S3-rtos-overlap-02/capture.vcd",
+      "file": "captures/lab4/S3-rtos-overlap-02-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "f04948b3da308e3665f025120ad97ee1185840bfd4c3b6914c90b285c4ea4bac",
+      "export_sha256": "a862581fb8196ab74368a1a9d0a2fd4f4a6bf5000288025c8ca00fa5a4a05f32",
+      "original_bytes": 12100136,
+      "export_bytes": 3227517
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

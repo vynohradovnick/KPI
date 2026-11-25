@@ -1,0 +1,79 @@
+{
+  "run": "OS-starvation-closure1",
+  "ELF_sha256": "44ecd45514feb4d040f41ab468d2d77a86b97ea8e955e8f1f7d187ba676cd97a",
+  "artifacts": [
+    {
+      "source_run_file": "OS-starvation-closure1/uart.raw",
+      "file": "metrics/lab4/OS-starvation-closure1/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "d27f32f26e98457f30b040781f6ce03e1d892d4fc4fdd3742e5c7a262462614e",
+      "export_sha256": "d27f32f26e98457f30b040781f6ce03e1d892d4fc4fdd3742e5c7a262462614e",
+      "original_bytes": 1862,
+      "export_bytes": 1862
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/diagram.json",
+      "file": "metrics/lab4/OS-starvation-closure1/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "export_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "original_bytes": 3038,
+      "export_bytes": 3038
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/firmware.elf",
+      "file": "metrics/lab4/OS-starvation-closure1/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "44ecd45514feb4d040f41ab468d2d77a86b97ea8e955e8f1f7d187ba676cd97a",
+      "export_sha256": "44ecd45514feb4d040f41ab468d2d77a86b97ea8e955e8f1f7d187ba676cd97a",
+      "original_bytes": 346412,
+      "export_bytes": 346412
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/firmware-erased.hex",
+      "file": "metrics/lab4/OS-starvation-closure1/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "362ba1277880ce37dfafa6185cacf4229f49b5597417849c5e12e8152b35d803",
+      "export_sha256": "362ba1277880ce37dfafa6185cacf4229f49b5597417849c5e12e8152b35d803",
+      "original_bytes": 59308,
+      "export_bytes": 59308
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/bench.result.json",
+      "file": "metrics/lab4/OS-starvation-closure1/bench.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "45c37a50888cb2ffc6e3356552b214fae3587c73cb5beba0a6b717fec99a92de",
+      "export_sha256": "45c37a50888cb2ffc6e3356552b214fae3587c73cb5beba0a6b717fec99a92de",
+      "original_bytes": 308,
+      "export_bytes": 308
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/analysis.json",
+      "file": "metrics/lab4/OS-starvation-closure1/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "3d5e68c30fed88b86a857856e2b814ec8fdefea2c7b347a221ed781a000dfd4a",
+      "export_sha256": "3d5e68c30fed88b86a857856e2b814ec8fdefea2c7b347a221ed781a000dfd4a",
+      "original_bytes": 5032,
+      "export_bytes": 5032
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/native-OS-analysis.json",
+      "file": "metrics/lab4/OS-starvation-closure1/native-OS-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "8d71e1d0764ddbdb6cc294615869b33c9943600a74b1c74c7c797471a608e46c",
+      "export_sha256": "8d71e1d0764ddbdb6cc294615869b33c9943600a74b1c74c7c797471a608e46c",
+      "original_bytes": 7597,
+      "export_bytes": 7597
+    },
+    {
+      "source_run_file": "OS-starvation-closure1/capture.vcd",
+      "file": "captures/lab4/OS-starvation-closure1-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "4eeb1abd623b47e8071379fd24dc4c249f2a01198485775fd005dfd48cb8ed61",
+      "export_sha256": "e4165a0095b49e8649fac7662e5cccd300fbe76b401604f885346341986374fe",
+      "original_bytes": 5626467,
+      "export_bytes": 1264365
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

@@ -1,0 +1,51 @@
+{
+  "status": "verified",
+  "checks": {
+    "configuration": true,
+    "overflow_hook_observed": true
+  },
+  "observations": {
+    "trials": [],
+    "fatal": [
+      "stack overflow"
+    ],
+    "stack_configs": [
+      [
+        "112",
+        "2"
+      ]
+    ],
+    "continued_hwm": [
+      0
+    ]
+  },
+  "mode": "stack-on",
+  "hashes": {
+    "uart": "703a872587e351635e27f48d446eee2391f702654b60503b1ca6da298c7af9f0",
+    "analyzer": "fceb34a3426ef0ef6c968418427716cbcdac7f111e6b2e16dc5d65fd5817ee01",
+    "vcd": "7b9bb719074f4dd455d33cf696b99f700a3b389662733ef5febd1d5018d245a6"
+  },
+  "method": "native UART decode",
+  "RFC_validation": {
+    "status": "verified",
+    "checks": {
+      "configuration": true,
+      "overflow_hook_observed": true
+    },
+    "observations": {
+      "trials": [],
+      "fatal": [
+        "stack overflow"
+      ],
+      "stack_configs": [
+        [
+          "112",
+          "2"
+        ]
+      ],
+      "continued_hwm": [
+        0
+      ]
+    }
+  }
+}

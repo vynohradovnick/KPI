@@ -1,0 +1,88 @@
+{
+  "run": "FR3-rtos-current-01",
+  "ELF_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+  "artifacts": [
+    {
+      "source_run_file": "FR3-rtos-current-01/uart.raw",
+      "file": "metrics/lab4/FR3-rtos-current-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "e6e73c67a95042cccd5747af5e0e443a831ad9eff0b1fc8d874e15c3c7e19fbb",
+      "export_sha256": "e6e73c67a95042cccd5747af5e0e443a831ad9eff0b1fc8d874e15c3c7e19fbb",
+      "original_bytes": 13499,
+      "export_bytes": 13499
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/commands.jsonl",
+      "file": "metrics/lab4/FR3-rtos-current-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "6c746488c5ee43449d50790ed50de0020b54bbad80d004e28b59a01216f84fe4",
+      "export_sha256": "6c746488c5ee43449d50790ed50de0020b54bbad80d004e28b59a01216f84fe4",
+      "original_bytes": 1517,
+      "export_bytes": 1517
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/scenario.json",
+      "file": "metrics/lab4/FR3-rtos-current-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "9580f2214d4eee093259f5e1f15969753eab363468bc5b880a3b9ec31d6f21c0",
+      "export_sha256": "9580f2214d4eee093259f5e1f15969753eab363468bc5b880a3b9ec31d6f21c0",
+      "original_bytes": 333,
+      "export_bytes": 333
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/diagram.json",
+      "file": "metrics/lab4/FR3-rtos-current-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "46eaeb63f86eeb67c2609d1c2ed25f8713c09112f838ef3fc007a0597b8bf087",
+      "export_sha256": "46eaeb63f86eeb67c2609d1c2ed25f8713c09112f838ef3fc007a0597b8bf087",
+      "original_bytes": 2269,
+      "export_bytes": 2269
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/firmware.elf",
+      "file": "metrics/lab4/FR3-rtos-current-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+      "export_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+      "original_bytes": 422024,
+      "export_bytes": 422024
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/firmware-erased.hex",
+      "file": "metrics/lab4/FR3-rtos-current-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "96acff248a7b187c80be5f5934feef2efa3de82521819c063aea43aa40916268",
+      "export_sha256": "96acff248a7b187c80be5f5934feef2efa3de82521819c063aea43aa40916268",
+      "original_bytes": 80532,
+      "export_bytes": 80532
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/S2.result.json",
+      "file": "metrics/lab4/FR3-rtos-current-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "05e5c3f7541d42dbafd7a44a9c35f4dc22dd312d0298b70dc72e9279245174e3",
+      "export_sha256": "05e5c3f7541d42dbafd7a44a9c35f4dc22dd312d0298b70dc72e9279245174e3",
+      "original_bytes": 8574,
+      "export_bytes": 8574
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/input-analysis.json",
+      "file": "metrics/lab4/FR3-rtos-current-01/input-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "ee12f3e7af0d251158c011770dbac421f7b91dbc596d3ef243a7756fb06b0ac5",
+      "export_sha256": "ee12f3e7af0d251158c011770dbac421f7b91dbc596d3ef243a7756fb06b0ac5",
+      "original_bytes": 24155,
+      "export_bytes": 24155
+    },
+    {
+      "source_run_file": "FR3-rtos-current-01/capture.vcd",
+      "file": "captures/lab4/FR3-rtos-current-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "0c3461a39efc46adde84376d05a96e5fd053fbf1b1dd5435a7a78ad641c325b7",
+      "export_sha256": "5cddaa01c555c9ef87729261a9b0883f93ffaf8f5366f82f320ca18c82555369",
+      "original_bytes": 1783800,
+      "export_bytes": 439677
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

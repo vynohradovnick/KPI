@@ -1,0 +1,62 @@
+BENCH start mode=7 tick=1000
+BENCH ready trial=0
+BENCH trial=0 latency=79 unit=us
+BENCH ready trial=1
+BENCH trial=1 latency=79 unit=us
+BENCH ready trial=2
+BENCH trial=2 latency=79 unit=us
+BENCH ready trial=3
+BENCH trial=3 latency=79 unit=us
+BENCH ready trial=4
+BENCH trial=4 latency=79 unit=us
+BENCH ready trial=5
+BENCH trial=5 latency=79 unit=us
+BENCH ready trial=6
+BENCH trial=6 latency=80 unit=us
+BENCH ready trial=7
+BENCH trial=7 latency=96 unit=us
+BENCH ready trial=8
+BENCH trial=8 latency=96 unit=us
+BENCH ready trial=9
+BENCH trial=9 latency=96 unit=us
+BENCH ready trial=10
+BENCH trial=10 latency=79 unit=us
+BENCH ready trial=11
+BENCH trial=11 latency=79 unit=us
+BENCH ready trial=12
+BENCH trial=12 latency=79 unit=us
+BENCH ready trial=13
+BENCH trial=13 latency=79 unit=us
+BENCH ready trial=14
+BENCH trial=14 latency=80 unit=us
+BENCH ready trial=15
+BENCH trial=15 latency=79 unit=us
+BENCH ready trial=16
+BENCH trial=16 latency=80 unit=us
+BENCH ready trial=17
+BENCH trial=17 latency=79 unit=us
+BENCH ready trial=18
+BENCH trial=18 latency=79 unit=us
+BENCH ready trial=19
+BENCH trial=19 latency=94 unit=us
+BENCH ready trial=20
+BENCH trial=20 latency=79 unit=us
+BENCH ready trial=21
+BENCH trial=21 latency=79 unit=us
+BENCH ready trial=22
+BENCH trial=22 latency=79 unit=us
+BENCH ready trial=23
+BENCH trial=23 latency=79 unit=us
+BENCH ready trial=24
+BENCH trial=24 latency=79 unit=us
+BENCH ready trial=25
+BENCH trial=25 latency=80 unit=us
+BENCH ready trial=26
+BENCH trial=26 latency=96 unit=us
+BENCH ready trial=27
+BENCH trial=27 latency=79 unit=us
+BENCH ready trial=28
+BENCH trial=28 latency=79 unit=us
+BENCH ready trial=29
+BENCH trial=29 latency=79 unit=us
+BENCH done

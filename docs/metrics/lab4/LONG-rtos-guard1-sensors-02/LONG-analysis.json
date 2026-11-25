@@ -1,0 +1,1322 @@
+{
+  "PIR_echoes": [
+    {
+      "PIR_ns": 5094156525,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 0,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 5656239075,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 1,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 5675950400,
+      "latency_ms": 19.711325
+    },
+    {
+      "PIR_ns": 6094135950,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 3,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 6636128400,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 4,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 6656021225,
+      "latency_ms": 19.892825
+    },
+    {
+      "PIR_ns": 7096511500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 6,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 7636107575,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 7,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 7656000400,
+      "latency_ms": 19.892825
+    },
+    {
+      "PIR_ns": 8096490650,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 9,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 8656176325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 10,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 8675887900,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 9096469825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 12,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 9656155475,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 13,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 9675867075,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 10096449750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 15,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 10656135150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 16,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 10675846225,
+      "latency_ms": 19.711075
+    },
+    {
+      "PIR_ns": 11096428150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 18,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 11656113800,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 19,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 11675825400,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 12096407325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 21,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 12636003400,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 22,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 12655896225,
+      "latency_ms": 19.892825
+    },
+    {
+      "PIR_ns": 13096386475,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 24,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 13656072150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 25,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 13675783725,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 14096365575,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 27,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 14656051300,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 28,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 14675762900,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 15093948425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 30,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 15656031225,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 31,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 15675742050,
+      "latency_ms": 19.710825
+    },
+    {
+      "PIR_ns": 16096323975,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 33,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 16635920050,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 34,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 16655812900,
+      "latency_ms": 19.89285
+    },
+    {
+      "PIR_ns": 17096303150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 36,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 17655988800,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 37,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 17675700400,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 18093885925,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 39,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 18635878400,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 40,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 18655771225,
+      "latency_ms": 19.892825
+    },
+    {
+      "PIR_ns": 19096261475,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 42,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 19655947150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 43,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 19675658725,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 20093843525,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 45,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 20655926325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 46,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 20675637900,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 21093768200,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 48,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 21655905475,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 49,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 21675617075,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 22096199000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 51,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 22635795075,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 52,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 22655687900,
+      "latency_ms": 19.892825
+    },
+    {
+      "PIR_ns": 23096178150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 54,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 23635774225,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 55,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 23655667075,
+      "latency_ms": 19.89285
+    },
+    {
+      "PIR_ns": 24096157325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 57,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 24655842975,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 58,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 24675554575,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 25096136500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 60,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 25635732575,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 61,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 25655625400,
+      "latency_ms": 19.892825
+    },
+    {
+      "PIR_ns": 26096116400,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 63,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 26655801825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 64,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 26675512900,
+      "latency_ms": 19.711075
+    },
+    {
+      "PIR_ns": 27096094825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 66,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 27655780475,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 67,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 27675492075,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 28096074000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 69,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 28655759650,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 70,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 28675471225,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 29096053150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 72,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 29655738825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 73,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 29675450400,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 30096032325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 75,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 30655717975,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 76,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 30675429575,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 31096011500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 78,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 31655697900,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 79,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 31675408725,
+      "latency_ms": 19.710825
+    },
+    {
+      "PIR_ns": 32095990650,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 81,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 32655676325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 82,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 32675387900,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 33095969825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 84,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 33655655475,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 85,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 33675367075,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 34095949000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 87,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 34655634650,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 88,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 34675346225,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 35095928150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 90,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 35655613825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 91,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 35675325400,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 36095907325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 93,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 36655592975,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 94,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 36675304575,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 37095887000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 96,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 37655572150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 97,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 37675283725,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 38095865650,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 99,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 38655551325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 100,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 38675262900,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 39095844825,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 102,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 39655530325,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 103,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 39675242075,
+      "latency_ms": 19.71175
+    },
+    {
+      "PIR_ns": 40095824000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 105,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 40655509650,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 106,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 40675221225,
+      "latency_ms": 19.711575
+    },
+    {
+      "PIR_ns": 41095803150,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 108,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 41655488800,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 109,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 41675200400,
+      "latency_ms": 19.7116
+    },
+    {
+      "PIR_ns": 42095783075,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 111,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 42655468250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 112,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 42675179500,
+      "latency_ms": 19.71125
+    },
+    {
+      "PIR_ns": 43095761425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 114,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 43655447000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 115,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 43675158500,
+      "latency_ms": 19.7115
+    },
+    {
+      "PIR_ns": 44095740425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 117,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 44655426250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 118,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 44675137750,
+      "latency_ms": 19.7115
+    },
+    {
+      "PIR_ns": 45095719675,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 120,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 45655405250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 121,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 45675117000,
+      "latency_ms": 19.71175
+    },
+    {
+      "PIR_ns": 46095698925,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 123,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 46655384500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 124,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 46675096000,
+      "latency_ms": 19.7115
+    },
+    {
+      "PIR_ns": 47095677925,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 126,
+      "append_event_kind": 3,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 47655364500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 127,
+      "append_event_kind": 2,
+      "append_stored": 1,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 47675075250,
+      "latency_ms": 19.71075
+    },
+    {
+      "PIR_ns": 48113292275,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 129,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 48655342750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 130,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 48675054500,
+      "latency_ms": 19.71175
+    },
+    {
+      "PIR_ns": 49095636425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 132,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 49655322000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 133,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 49675033500,
+      "latency_ms": 19.7115
+    },
+    {
+      "PIR_ns": 50095615425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 135,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 50655301250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 136,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 50675012750,
+      "latency_ms": 19.7115
+    },
+    {
+      "PIR_ns": 51113229775,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 138,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 51655280250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 139,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 51674992050,
+      "latency_ms": 19.7118
+    },
+    {
+      "PIR_ns": 52095573925,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 141,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 52655259500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 142,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 52674971225,
+      "latency_ms": 19.711725
+    },
+    {
+      "PIR_ns": 53113244600,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 144,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 53655238750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 145,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 53674950400,
+      "latency_ms": 19.71165
+    },
+    {
+      "PIR_ns": 54095532175,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 147,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 54655217750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 148,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 54674929550,
+      "latency_ms": 19.7118
+    },
+    {
+      "PIR_ns": 55095511425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 150,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 55655197000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 151,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 55674908725,
+      "latency_ms": 19.711725
+    },
+    {
+      "PIR_ns": 56095490425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 153,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 56655176250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 154,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 56674887900,
+      "latency_ms": 19.71165
+    },
+    {
+      "PIR_ns": 57095469675,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 156,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 57655155250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 157,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 57674867050,
+      "latency_ms": 19.7118
+    },
+    {
+      "PIR_ns": 58095449675,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 159,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 58655135000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 160,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 58674846225,
+      "latency_ms": 19.711225
+    },
+    {
+      "PIR_ns": 59095427925,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 162,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 59655113750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 163,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 59674825400,
+      "latency_ms": 19.71165
+    },
+    {
+      "PIR_ns": 60195417925,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 165,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 60655092750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 166,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 60674804550,
+      "latency_ms": 19.7118
+    },
+    {
+      "PIR_ns": 61095386425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 168,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 61655072000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 169,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 61674783725,
+      "latency_ms": 19.711725
+    },
+    {
+      "PIR_ns": 62095365425,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 171,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 62655051250,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 172,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 62674762900,
+      "latency_ms": 19.71165
+    },
+    {
+      "PIR_ns": 63095344675,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 174,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 63655031000,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 175,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 63674742050,
+      "latency_ms": 19.71105
+    },
+    {
+      "PIR_ns": 64095323750,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 177,
+      "append_event_kind": 3,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": false,
+      "LED_ns": null,
+      "latency_ms": null
+    },
+    {
+      "PIR_ns": 64655009500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 178,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 64674721225,
+      "latency_ms": 19.711725
+    },
+    {
+      "PIR_ns": 79674604225,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 180,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 79694423550,
+      "latency_ms": 19.819325
+    },
+    {
+      "PIR_ns": 94694528500,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 182,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 94714095400,
+      "latency_ms": 19.5669
+    },
+    {
+      "PIR_ns": 109713978400,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 184,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 109733782475,
+      "latency_ms": 19.804075
+    },
+    {
+      "PIR_ns": 124733667225,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 186,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 124753560575,
+      "latency_ms": 19.89335
+    },
+    {
+      "PIR_ns": 139753443575,
+      "inside_actual_flash_call": true,
+      "append_ordinal": 188,
+      "append_event_kind": 2,
+      "append_stored": 0,
+      "WAIT_append_requires_LED": true,
+      "LED_ns": 139773156650,
+      "latency_ms": 19.713075
+    }
+  ],
+  "eligible_WAIT_appends": 65,
+  "latency_ms": {
+    "n": 65,
+    "min": 19.5669,
+    "mean": 19.737518846153847,
+    "median": 19.7116,
+    "max": 19.89335,
+    "p95": 19.892825
+  },
+  "missing_LED": 0,
+  "deadline_failures": 0,
+  "successful_WAIT_writes": 43,
+  "successful_write_latency_ms": {
+    "n": 43,
+    "min": 19.71075,
+    "mean": 19.745215697674418,
+    "median": 19.711575,
+    "max": 19.89285,
+    "p95": 19.892825
+  },
+  "successful_write_deadline_failures": 0,
+  "native_and_RFC_event_prefix_identical": true,
+  "flash_call_us": {
+    "n": 190,
+    "min": 7.5,
+    "mean": 454.00671052631577,
+    "median": 648.55,
+    "max": 2141.875,
+    "p95": 648.725
+  },
+  "captured_flash_calls": 200,
+  "UART_acknowledged_events": 190,
+  "method": "one append pulse per FIFO acknowledgement; select event2 WAIT writes; event3 MOVE echoes intentionally ignored; require physical PIR inside PA6 bracket; no artificial flash delay",
+  "hashes": {
+    "capture.vcd": "e3804e9507083a10a9eef7ea3606396fb534c1fcdfe192ebf44d2f9f1fc90e47",
+    "uart.raw": "c0b367b9bd29b32b9d34533635d64190704c58aad392bd6e7730b93ac3843453",
+    "firmware.elf": "e16ec9ef4054ab4dc941d3e020daba6292d0c3ee91132b67c89e3e949125f3ff"
+  },
+  "analyzer_sha256": "78dfbc9feac7e49b4544bf0c320193f515ce4b29216f292c52f8a8a5900c0ecc",
+  "log_active_marker": {
+    "intervals_ns": [
+      [
+        150272216400,
+        152313824325
+      ]
+    ],
+    "decoded_delimiters": [
+      [
+        150274470965,
+        "log begin last=256"
+      ],
+      [
+        152313893240,
+        "log end"
+      ]
+    ],
+    "all_delimiters_inside_marker": false,
+    "headers_inside_marker": true,
+    "end_tail_after_software_return_us": {
+      "n": 1,
+      "min": 68.915,
+      "mean": 68.915,
+      "median": 68.915,
+      "max": 68.915,
+      "p95": 68.915
+    },
+    "scope": "software log lifetime; compare measured final UART tail separately from API return"
+  }
+}

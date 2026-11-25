@@ -1,0 +1,133 @@
+{
+  "state": "verified",
+  "detail": "",
+  "scope": "intentional UART reset with retained model flash; not continuous S2",
+  "initial_status": "t_ms=141631 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0",
+  "post_reset_boot": "\u0000\u0000StageCue lab4 | ADC=ok | log_last=6 | FreeRTOS=11.1.0 tick=1000",
+  "before": {
+    "last": 6,
+    "records": [
+      [
+        1,
+        25063,
+        3
+      ],
+      [
+        2,
+        30123,
+        2
+      ],
+      [
+        3,
+        40083,
+        5
+      ],
+      [
+        4,
+        50083,
+        6
+      ],
+      [
+        5,
+        60083,
+        3
+      ],
+      [
+        6,
+        60143,
+        2
+      ]
+    ]
+  },
+  "after": {
+    "last": 6,
+    "records": [
+      [
+        1,
+        25063,
+        3
+      ],
+      [
+        2,
+        30123,
+        2
+      ],
+      [
+        3,
+        40083,
+        5
+      ],
+      [
+        4,
+        50083,
+        6
+      ],
+      [
+        5,
+        60083,
+        3
+      ],
+      [
+        6,
+        60143,
+        2
+      ]
+    ]
+  },
+  "commands": [
+    {
+      "command": "status",
+      "host_elapsed_s": 0.3897175
+    },
+    {
+      "command": "log",
+      "host_elapsed_s": 0.410758792
+    },
+    {
+      "command": "reset",
+      "host_elapsed_s": 0.476394834
+    },
+    {
+      "command": "status",
+      "host_elapsed_s": 0.520153875
+    },
+    {
+      "command": "log",
+      "host_elapsed_s": 0.541859125
+    }
+  ],
+  "phases": [
+    [
+      "t_ms=141631 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0"
+    ],
+    [
+      "log begin last=6",
+      "log n=1 t_ms=25063 event=3",
+      "log n=2 t_ms=30123 event=2",
+      "log n=3 t_ms=40083 event=5",
+      "log n=4 t_ms=50083 event=6",
+      "log n=5 t_ms=60083 event=3",
+      "log n=6 t_ms=60143 event=2",
+      "log end"
+    ],
+    [
+      "\u0000\u0000StageCue lab4 | ADC=ok | log_last=6 | FreeRTOS=11.1.0 tick=1000"
+    ],
+    [
+      "t_ms=33 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0"
+    ],
+    [
+      "t_ms=52 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0",
+      "log begin last=6",
+      "log n=1 t_ms=25063 event=3",
+      "log n=2 t_ms=30123 event=2",
+      "log n=3 t_ms=40083 event=5",
+      "log n=4 t_ms=50083 event=6",
+      "log n=5 t_ms=60083 event=3",
+      "log n=6 t_ms=60143 event=2",
+      "log end"
+    ]
+  ],
+  "elf_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+  "raw_sha256": "ebc0fbca0c9e8bf71fef768f82352dc28f0d2bcfbd427785e87517827473e63f"
+}

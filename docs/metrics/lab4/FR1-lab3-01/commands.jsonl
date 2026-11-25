@@ -1,0 +1,7 @@
+{"mcu_observed_ms": null, "host_elapsed_s": 0.38230866700000005, "command": "status", "repeats": 1}
+{"mcu_observed_ms": 19, "host_elapsed_s": 0.900337792, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 65008, "host_elapsed_s": 65.859925958, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 125008, "host_elapsed_s": 125.858545083, "command": "heap", "repeats": 1}
+{"mcu_observed_ms": 155008, "host_elapsed_s": 155.85347925, "command": "metrics", "repeats": 1}
+{"mcu_observed_ms": 155008, "host_elapsed_s": 155.853527625, "command": "tasks", "repeats": 1}
+{"mcu_observed_ms": 155008, "host_elapsed_s": 155.853546667, "command": "log", "repeats": 1}

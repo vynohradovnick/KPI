@@ -1,0 +1,61 @@
+{
+  "run": "POWER12-rtos-reset-state-01",
+  "ELF_sha256": "5414588ea6b9393f76292d72287add08431cb6d535fba2f8b54fc79921c1a445",
+  "artifacts": [
+    {
+      "source_run_file": "POWER12-rtos-reset-state-01/uart.raw",
+      "file": "metrics/lab4/POWER12-rtos-reset-state-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "e725d8e4170250b0f67dc4edd340e12df1b4f7d7239e80e41a6ba42981dd0c4a",
+      "export_sha256": "e725d8e4170250b0f67dc4edd340e12df1b4f7d7239e80e41a6ba42981dd0c4a",
+      "original_bytes": 7504,
+      "export_bytes": 7504
+    },
+    {
+      "source_run_file": "POWER12-rtos-reset-state-01/diagram.json",
+      "file": "metrics/lab4/POWER12-rtos-reset-state-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "export_sha256": "4967847a5b00c3db054565eefec0575035947584250e7691d6335559bcf5841a",
+      "original_bytes": 2230,
+      "export_bytes": 2230
+    },
+    {
+      "source_run_file": "POWER12-rtos-reset-state-01/firmware.elf",
+      "file": "metrics/lab4/POWER12-rtos-reset-state-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "5414588ea6b9393f76292d72287add08431cb6d535fba2f8b54fc79921c1a445",
+      "export_sha256": "5414588ea6b9393f76292d72287add08431cb6d535fba2f8b54fc79921c1a445",
+      "original_bytes": 426608,
+      "export_bytes": 426608
+    },
+    {
+      "source_run_file": "POWER12-rtos-reset-state-01/firmware-erased.hex",
+      "file": "metrics/lab4/POWER12-rtos-reset-state-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "7a2bc6fc5987fbc64ac0105270b9c14d208a4d98a8018e96a06f43717439ddf6",
+      "export_sha256": "7a2bc6fc5987fbc64ac0105270b9c14d208a4d98a8018e96a06f43717439ddf6",
+      "original_bytes": 82256,
+      "export_bytes": 82256
+    },
+    {
+      "source_run_file": "POWER12-rtos-reset-state-01/powercut.result.json",
+      "file": "metrics/lab4/POWER12-rtos-reset-state-01/powercut.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "ae6aba10c28febf73853b5690ee3982eecc6758c526ee2959b29e27b2d77aae6",
+      "export_sha256": "ae6aba10c28febf73853b5690ee3982eecc6758c526ee2959b29e27b2d77aae6",
+      "original_bytes": 5508,
+      "export_bytes": 5508
+    },
+    {
+      "source_run_file": "POWER12-rtos-reset-state-01/capture.vcd",
+      "file": "captures/lab4/POWER12-rtos-reset-state-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "6f2b3633036132f6d23cc392a14e4b999bc045dc186e39f5316f0e62e1809ebf",
+      "export_sha256": "c5b1a7cd1f86b3a8bcca3c9e20ae28c169315ae33c6806d32d89cc698665e447",
+      "original_bytes": 867305,
+      "export_bytes": 216588
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

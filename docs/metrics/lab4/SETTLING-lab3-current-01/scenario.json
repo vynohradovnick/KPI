@@ -1,0 +1,10 @@
+[
+  {
+    "at_ms": 9800,
+    "command": "move on"
+  },
+  {
+    "at_ms": 24800,
+    "command": "move off"
+  }
+]

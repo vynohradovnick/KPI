@@ -1,0 +1,26 @@
+{
+  "run": "FR3-rtos-current-01",
+  "files": [
+    {
+      "file": "stage-fixture.chip.c",
+      "sha256": "94d29690dfc6155cbc9950e932aec2b6b45801409c3f954ec67f097230caec0c",
+      "bytes": 4217
+    },
+    {
+      "file": "stage-fixture.chip.json",
+      "sha256": "19f88ebf0d63107a37458f5701516c7f3185d310ca5f0883dce3377aecf96ef4",
+      "bytes": 314
+    },
+    {
+      "file": "stage-fixture.chip.wasm",
+      "sha256": "44b7c990b96f5b92bce31efcaa4d2ff0936f157866cbe7f4d16b8093dd026d5f",
+      "bytes": 23136
+    },
+    {
+      "file": "wokwi.toml",
+      "sha256": "87acdb94c80e4dab7e2664a548e68d633e3fd67e5eb5b4716e03128640eed8fa",
+      "bytes": 192
+    }
+  ],
+  "scope": "Initial launch inputs. Copy to fresh scratch before Run; preserve archived HEX and saved native captures."
+}

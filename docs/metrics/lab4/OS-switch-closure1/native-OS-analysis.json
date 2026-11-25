@@ -1,0 +1,281 @@
+{
+  "state": "verified",
+  "checks": {
+    "thirty_anchors": true,
+    "thirty_internal_trials": true,
+    "native_intervals_within_TIM3_range": true
+  },
+  "mode": "switch",
+  "rows": [
+    {
+      "trial": 0,
+      "anchor_ns": 10627725,
+      "high_entry_ns": 10678975,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 1,
+      "anchor_ns": 163650225,
+      "high_entry_ns": 163701475,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 2,
+      "anchor_ns": 316647050,
+      "high_entry_ns": 316698300,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 3,
+      "anchor_ns": 469643875,
+      "high_entry_ns": 469695125,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 4,
+      "anchor_ns": 622640675,
+      "high_entry_ns": 622691925,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 5,
+      "anchor_ns": 775637475,
+      "high_entry_ns": 775688725,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 6,
+      "anchor_ns": 928634300,
+      "high_entry_ns": 928685550,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 7,
+      "anchor_ns": 1081631100,
+      "high_entry_ns": 1081682350,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 8,
+      "anchor_ns": 1234627925,
+      "high_entry_ns": 1234679175,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 9,
+      "anchor_ns": 1387624750,
+      "high_entry_ns": 1387676000,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 10,
+      "anchor_ns": 1540621550,
+      "high_entry_ns": 1540672800,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 11,
+      "anchor_ns": 1693618375,
+      "high_entry_ns": 1693669625,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 12,
+      "anchor_ns": 1846615175,
+      "high_entry_ns": 1846666425,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 13,
+      "anchor_ns": 1999612000,
+      "high_entry_ns": 1999663250,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 14,
+      "anchor_ns": 2152608800,
+      "high_entry_ns": 2152660050,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 15,
+      "anchor_ns": 2305605625,
+      "high_entry_ns": 2305656875,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 16,
+      "anchor_ns": 2458602425,
+      "high_entry_ns": 2458653675,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 17,
+      "anchor_ns": 2611599225,
+      "high_entry_ns": 2611650475,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 18,
+      "anchor_ns": 2764596050,
+      "high_entry_ns": 2764647300,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 19,
+      "anchor_ns": 2917592850,
+      "high_entry_ns": 2917644100,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 20,
+      "anchor_ns": 3070589675,
+      "high_entry_ns": 3070640925,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 21,
+      "anchor_ns": 3223586475,
+      "high_entry_ns": 3223637725,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 22,
+      "anchor_ns": 3376583300,
+      "high_entry_ns": 3376634550,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 23,
+      "anchor_ns": 3529580100,
+      "high_entry_ns": 3529631350,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 24,
+      "anchor_ns": 3682576925,
+      "high_entry_ns": 3682628175,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 25,
+      "anchor_ns": 3835573725,
+      "high_entry_ns": 3835624975,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 26,
+      "anchor_ns": 3988570550,
+      "high_entry_ns": 3988621800,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 27,
+      "anchor_ns": 4141567350,
+      "high_entry_ns": 4141618600,
+      "native_us": 51.25,
+      "internal_us": 66,
+      "difference_us": -14.75
+    },
+    {
+      "trial": 28,
+      "anchor_ns": 4294564175,
+      "high_entry_ns": 4294615425,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    },
+    {
+      "trial": 29,
+      "anchor_ns": 4447560975,
+      "high_entry_ns": 4447612225,
+      "native_us": 51.25,
+      "internal_us": 67,
+      "difference_us": -15.75
+    }
+  ],
+  "native_latency": {
+    "n": 30,
+    "min": 51.25,
+    "mean": 51.25,
+    "median": 51.25,
+    "max": 51.25,
+    "p95": 51.25
+  },
+  "method_differences": {
+    "n": 30,
+    "min": -15.75,
+    "mean": -15.516666666666667,
+    "median": -15.75,
+    "max": -14.75,
+    "p95": -14.75
+  },
+  "tick_width_us": {
+    "n": 62830,
+    "min": 3.0,
+    "mean": 14.007730781473818,
+    "median": 14.0,
+    "max": 32.75,
+    "p95": 14.0
+  },
+  "scope": "Task code bits grouped atomically at equal VCD timestamps; high=1, middle=3, report=4, low=5, idle=0. GPIO anchors include API/dispatch; internal timestamp is taken after GPIO, not at identical instruction. No invented accuracy threshold; both distributions and differences retained.",
+  "sha256": {
+    "capture.vcd": "78dceb30c7f7decff45a2a441d475ed4cb1c5b674a0a17ed834d818c04aedf96",
+    "firmware.elf": "e29a3c0dac43d7a7ec1f8807079a014e9c67159ca95b5bce85d36cdc55afcc5e"
+  },
+  "analyzer_sha256": "69c2f345def350bd40190b71484be6b9bf0eb71903135964683a7bc386b2b95c"
+}

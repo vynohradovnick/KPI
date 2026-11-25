@@ -1,0 +1,161 @@
+{
+  "mode": "switch",
+  "state": "completed",
+  "trials": [
+    {
+      "trial": 0,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 1,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 2,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 3,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 4,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 5,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 6,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 7,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 8,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 9,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 10,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 11,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 12,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 13,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 14,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 15,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 16,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 17,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 18,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 19,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 20,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 21,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 22,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 23,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 24,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 25,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 26,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 27,
+      "latency": 66,
+      "unit": "us"
+    },
+    {
+      "trial": 28,
+      "latency": 67,
+      "unit": "us"
+    },
+    {
+      "trial": 29,
+      "latency": 67,
+      "unit": "us"
+    }
+  ],
+  "host_elapsed_s": 5.257898625000962,
+  "commands": [],
+  "elf_sha256": "e29a3c0dac43d7a7ec1f8807079a014e9c67159ca95b5bce85d36cdc55afcc5e",
+  "uart_sha256": "ce2efb81ac3f47fa66b49507cdc94e5e1e7378ee46905d6dbc82eff36349e75b",
+  "fatal": []
+}

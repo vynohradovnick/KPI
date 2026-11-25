@@ -1,0 +1,877 @@
+{
+  "state": "failed",
+  "detail": " unexpected RX drops",
+  "mcu_start_ms": 24,
+  "mcu_end_ms": 605024,
+  "mcu_elapsed_ms": 605000,
+  "target_mcu_ms": 600000,
+  "status_count": 20978,
+  "boot_lines_observed": 1,
+  "input_mode": "host UART",
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 161,
+  "rx_drops": 8099,
+  "journal_records": 161,
+  "journal_records_matched": 161,
+  "journal_last": 161,
+  "initial_last": 0,
+  "journal_validation": true,
+  "events_acknowledged_at_log_header": 161,
+  "successful_events_after_log_snapshot": 0,
+  "memory_snapshots": [
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 288,
+      "switches": 52,
+      "idle_loops": 10445,
+      "elapsed_ms": 157
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 24408,
+      "idle_loops": 13293982,
+      "elapsed_ms": 60140
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 48713,
+      "idle_loops": 26574322,
+      "elapsed_ms": 120131
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 73020,
+      "idle_loops": 37124185,
+      "elapsed_ms": 180131
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 96613,
+      "idle_loops": 45003465,
+      "elapsed_ms": 240131
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 119259,
+      "idle_loops": 52898032,
+      "elapsed_ms": 300131
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 136521,
+      "idle_loops": 53315798,
+      "elapsed_ms": 360668
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 153600,
+      "idle_loops": 53759234,
+      "elapsed_ms": 420577
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 170637,
+      "idle_loops": 54127011,
+      "elapsed_ms": 480610
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 187712,
+      "idle_loops": 54571850,
+      "elapsed_ms": 540559
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 204719,
+      "idle_loops": 54944822,
+      "elapsed_ms": 600438
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 206765,
+      "idle_loops": 56310327,
+      "elapsed_ms": 605210
+    },
+    {
+      "free": 592,
+      "min_ever_free": 592,
+      "total": 8192,
+      "c_arena": 0,
+      "c_used": 0,
+      "msp_used": 296,
+      "switches": 206794,
+      "idle_loops": 56310327,
+      "elapsed_ms": 605313
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 60505,
+      "miss": 0,
+      "late_max_ms": 6,
+      "work_max_us": 255
+    },
+    {
+      "name": "ldr",
+      "n": 12101,
+      "miss": 0,
+      "late_max_ms": 5,
+      "work_max_us": 150
+    },
+    {
+      "name": "imu",
+      "n": 30253,
+      "miss": 0,
+      "late_max_ms": 6,
+      "work_max_us": 11684
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=44 avg_us=101 jitter_max_ms=4 invalid=0",
+    "detail=ldr min_us=128 avg_us=131 jitter_max_ms=3 invalid=0",
+    "detail=imu min_us=17 avg_us=7450 jitter_max_ms=4 invalid=0"
+  ],
+  "queue_snapshots": [
+    {
+      "inbox": 0,
+      "journal": 0,
+      "result": 0,
+      "ore": 0
+    }
+  ],
+  "os_snapshots": [
+    {
+      "name": "console",
+      "runtime_ms": 17,
+      "total_ms": 89,
+      "free_min_words": 269,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 26,
+      "total_ms": 89,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 35,
+      "total_ms": 89,
+      "free_min_words": 190,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 89,
+      "free_min_words": 199,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 89,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 0,
+      "total_ms": 89,
+      "free_min_words": 141,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 3237,
+      "total_ms": 60069,
+      "free_min_words": 269,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 32780,
+      "total_ms": 60069,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 24027,
+      "total_ms": 60069,
+      "free_min_words": 190,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 60069,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 60069,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 14,
+      "total_ms": 60069,
+      "free_min_words": 139,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 6471,
+      "total_ms": 120059,
+      "free_min_words": 268,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 65523,
+      "total_ms": 120059,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 120059,
+      "free_min_words": 111,
+      "prio": 3
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 120059,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 48027,
+      "total_ms": 120059,
+      "free_min_words": 187,
+      "prio": 2
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 27,
+      "total_ms": 120059,
+      "free_min_words": 139,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 16039,
+      "total_ms": 180059,
+      "free_min_words": 268,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 91941,
+      "total_ms": 180059,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 180059,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 180059,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 72027,
+      "total_ms": 180059,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 41,
+      "total_ms": 180059,
+      "free_min_words": 139,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 31528,
+      "total_ms": 240059,
+      "free_min_words": 268,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 112439,
+      "total_ms": 240059,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 240059,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 240059,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 96027,
+      "total_ms": 240059,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 54,
+      "total_ms": 240059,
+      "free_min_words": 139,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 47255,
+      "total_ms": 300059,
+      "free_min_words": 268,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 132698,
+      "total_ms": 300059,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 300059,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 300059,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 120027,
+      "total_ms": 300059,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 68,
+      "total_ms": 300059,
+      "free_min_words": 139,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 84207,
+      "total_ms": 360628,
+      "free_min_words": 268,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 133891,
+      "total_ms": 360628,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 142425,
+      "total_ms": 360628,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 6,
+      "total_ms": 360628,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 360628,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 87,
+      "total_ms": 360628,
+      "free_min_words": 137,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 120612,
+      "total_ms": 420537,
+      "free_min_words": 268,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 135156,
+      "total_ms": 420537,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 7,
+      "total_ms": 420537,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 164646,
+      "total_ms": 420537,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 420537,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 105,
+      "total_ms": 420537,
+      "free_min_words": 137,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 157328,
+      "total_ms": 480570,
+      "free_min_words": 259,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 136231,
+      "total_ms": 480570,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 186867,
+      "total_ms": 480570,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 7,
+      "total_ms": 480570,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 480570,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 123,
+      "total_ms": 480570,
+      "free_min_words": 137,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 193779,
+      "total_ms": 540518,
+      "free_min_words": 259,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 137493,
+      "total_ms": 540518,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 7,
+      "total_ms": 540518,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 209088,
+      "total_ms": 540518,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 540518,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 140,
+      "total_ms": 540518,
+      "free_min_words": 137,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 230760,
+      "total_ms": 600366,
+      "free_min_words": 259,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 138575,
+      "total_ms": 600366,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 230856,
+      "total_ms": 600366,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 8,
+      "total_ms": 600366,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 600366,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 157,
+      "total_ms": 600366,
+      "free_min_words": 137,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 230887,
+      "total_ms": 605130,
+      "free_min_words": 259,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 141898,
+      "total_ms": 605130,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 232163,
+      "total_ms": 605130,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 9,
+      "total_ms": 605130,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 605130,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 159,
+      "total_ms": 605130,
+      "free_min_words": 137,
+      "prio": 1
+    },
+    {
+      "name": "console",
+      "runtime_ms": 230957,
+      "total_ms": 605240,
+      "free_min_words": 259,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 141898,
+      "total_ms": 605240,
+      "free_min_words": 75,
+      "prio": 0
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 9,
+      "total_ms": 605240,
+      "free_min_words": 194,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 232211,
+      "total_ms": 605240,
+      "free_min_words": 186,
+      "prio": 2
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 605240,
+      "free_min_words": 106,
+      "prio": 3
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 159,
+      "total_ms": 605240,
+      "free_min_words": 137,
+      "prio": 1
+    }
+  ],
+  "log_complete": true,
+  "elf_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+  "control_pauses": [
+    {
+      "begin_host_elapsed_s": 301.4997682079993,
+      "begin_mcu_observed_ms": 300025,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 301.9000111249916,
+      "end_mcu_observed_ms": 300025
+    },
+    {
+      "begin_host_elapsed_s": 321.50394499998947,
+      "begin_mcu_observed_ms": 320034,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 321.9074547909986,
+      "end_mcu_observed_ms": 320418
+    },
+    {
+      "begin_host_elapsed_s": 341.5110085829947,
+      "begin_mcu_observed_ms": 340039,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 341.91212829099095,
+      "end_mcu_observed_ms": 340423
+    },
+    {
+      "begin_host_elapsed_s": 361.51819124999747,
+      "begin_mcu_observed_ms": 360042,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 361.9197765830031,
+      "end_mcu_observed_ms": 360437
+    },
+    {
+      "begin_host_elapsed_s": 381.5130452500016,
+      "begin_mcu_observed_ms": 380036,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 381.91750850000244,
+      "end_mcu_observed_ms": 380055
+    },
+    {
+      "begin_host_elapsed_s": 401.51005016599083,
+      "begin_mcu_observed_ms": 400037,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 401.91516249999404,
+      "end_mcu_observed_ms": 400423
+    },
+    {
+      "begin_host_elapsed_s": 421.49645933299325,
+      "begin_mcu_observed_ms": 420034,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 421.8968229579914,
+      "end_mcu_observed_ms": 420420
+    },
+    {
+      "begin_host_elapsed_s": 441.5065929580014,
+      "begin_mcu_observed_ms": 440039,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 441.9081120829942,
+      "end_mcu_observed_ms": 440434
+    },
+    {
+      "begin_host_elapsed_s": 461.5113794159988,
+      "begin_mcu_observed_ms": 460037,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 461.9127039159939,
+      "end_mcu_observed_ms": 460442
+    },
+    {
+      "begin_host_elapsed_s": 481.4945985410013,
+      "begin_mcu_observed_ms": 480025,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 481.89701191599306,
+      "end_mcu_observed_ms": 480419
+    },
+    {
+      "begin_host_elapsed_s": 501.49958224999136,
+      "begin_mcu_observed_ms": 500037,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 501.9020212500036,
+      "end_mcu_observed_ms": 500075
+    },
+    {
+      "begin_host_elapsed_s": 521.5126695829968,
+      "begin_mcu_observed_ms": 520040,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 521.9155961249926,
+      "end_mcu_observed_ms": 520445
+    },
+    {
+      "begin_host_elapsed_s": 541.5092513749987,
+      "begin_mcu_observed_ms": 540039,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 541.9138324999949,
+      "end_mcu_observed_ms": 540444
+    },
+    {
+      "begin_host_elapsed_s": 561.6396070409974,
+      "begin_mcu_observed_ms": 560040,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 562.0422764999967,
+      "end_mcu_observed_ms": 560445
+    },
+    {
+      "begin_host_elapsed_s": 581.6492895830015,
+      "begin_mcu_observed_ms": 580035,
+      "duration_host_ms": 400,
+      "command": "",
+      "end_host_elapsed_s": 582.051835708,
+      "end_mcu_observed_ms": 580440
+    }
+  ],
+  "raw_sha256": "1f422a731aaa9b9c27e3d19050d742383845422c0de7bab5db62adb874bac027",
+  "host_elapsed_s": 608.9364847909892
+}

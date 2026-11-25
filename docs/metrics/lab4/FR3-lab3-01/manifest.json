@@ -1,0 +1,88 @@
+{
+  "run": "FR3-lab3-01",
+  "ELF_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+  "artifacts": [
+    {
+      "source_run_file": "FR3-lab3-01/uart.raw",
+      "file": "metrics/lab4/FR3-lab3-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "7bf99dcbd96a78a9f68fd0f99c070ab627b9a08c52c0d0c74968ca8aa9339530",
+      "export_sha256": "7bf99dcbd96a78a9f68fd0f99c070ab627b9a08c52c0d0c74968ca8aa9339530",
+      "original_bytes": 10531,
+      "export_bytes": 10531
+    },
+    {
+      "source_run_file": "FR3-lab3-01/commands.jsonl",
+      "file": "metrics/lab4/FR3-lab3-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "6f3e85104cc5e12d46a80234b301aade2d1ce1fd2af72ab3ac02597513bca89b",
+      "export_sha256": "6f3e85104cc5e12d46a80234b301aade2d1ce1fd2af72ab3ac02597513bca89b",
+      "original_bytes": 1533,
+      "export_bytes": 1533
+    },
+    {
+      "source_run_file": "FR3-lab3-01/scenario.json",
+      "file": "metrics/lab4/FR3-lab3-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "7eb115951b93a9029a4089f7169faef96ac308b40293771e0d0e3cdd2a54475a",
+      "export_sha256": "7eb115951b93a9029a4089f7169faef96ac308b40293771e0d0e3cdd2a54475a",
+      "original_bytes": 334,
+      "export_bytes": 334
+    },
+    {
+      "source_run_file": "FR3-lab3-01/diagram.json",
+      "file": "metrics/lab4/FR3-lab3-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "46eaeb63f86eeb67c2609d1c2ed25f8713c09112f838ef3fc007a0597b8bf087",
+      "export_sha256": "46eaeb63f86eeb67c2609d1c2ed25f8713c09112f838ef3fc007a0597b8bf087",
+      "original_bytes": 2269,
+      "export_bytes": 2269
+    },
+    {
+      "source_run_file": "FR3-lab3-01/firmware.elf",
+      "file": "metrics/lab4/FR3-lab3-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+      "export_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+      "original_bytes": 340144,
+      "export_bytes": 340144
+    },
+    {
+      "source_run_file": "FR3-lab3-01/firmware-erased.hex",
+      "file": "metrics/lab4/FR3-lab3-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "54e55a97f3c6179cf0636b717e46c15d0f2b5f99d8561a329c48946904c320a2",
+      "export_sha256": "54e55a97f3c6179cf0636b717e46c15d0f2b5f99d8561a329c48946904c320a2",
+      "original_bytes": 62432,
+      "export_bytes": 62432
+    },
+    {
+      "source_run_file": "FR3-lab3-01/S2.result.json",
+      "file": "metrics/lab4/FR3-lab3-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "79688023082e9777b91967b67d151beea292323759a04bacd05429d4caad2fcc",
+      "export_sha256": "79688023082e9777b91967b67d151beea292323759a04bacd05429d4caad2fcc",
+      "original_bytes": 2236,
+      "export_bytes": 2236
+    },
+    {
+      "source_run_file": "FR3-lab3-01/input-analysis.json",
+      "file": "metrics/lab4/FR3-lab3-01/input-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "074ff6734750005efa91f5f403968554b08b5b4d7fcc4bcc03e9d9b7c3c2515c",
+      "export_sha256": "074ff6734750005efa91f5f403968554b08b5b4d7fcc4bcc03e9d9b7c3c2515c",
+      "original_bytes": 32773,
+      "export_bytes": 32773
+    },
+    {
+      "source_run_file": "FR3-lab3-01/capture.vcd",
+      "file": "captures/lab4/FR3-lab3-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "837f9c2f8da68d51bf52998aee83108d23b5bc499952ea754b4f3920176a0b07",
+      "export_sha256": "f88844aa531cfd667f282dc38c97319f92114949c94459e17064b24d35bb7e00",
+      "original_bytes": 3024765,
+      "export_bytes": 731688
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

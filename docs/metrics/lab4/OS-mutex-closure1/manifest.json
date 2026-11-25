@@ -1,0 +1,79 @@
+{
+  "run": "OS-mutex-closure1",
+  "ELF_sha256": "3bb4879a1b49efdf9d097fa4f2bb778a508bf5815b6be1240b8182cff7ade036",
+  "artifacts": [
+    {
+      "source_run_file": "OS-mutex-closure1/uart.raw",
+      "file": "metrics/lab4/OS-mutex-closure1/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "fdc0c414289a3d409c64cccb24d3c0b02f855b3c8a6d5f20c678882e816ae544",
+      "export_sha256": "fdc0c414289a3d409c64cccb24d3c0b02f855b3c8a6d5f20c678882e816ae544",
+      "original_bytes": 1082,
+      "export_bytes": 1082
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/diagram.json",
+      "file": "metrics/lab4/OS-mutex-closure1/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "export_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "original_bytes": 3038,
+      "export_bytes": 3038
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/firmware.elf",
+      "file": "metrics/lab4/OS-mutex-closure1/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "3bb4879a1b49efdf9d097fa4f2bb778a508bf5815b6be1240b8182cff7ade036",
+      "export_sha256": "3bb4879a1b49efdf9d097fa4f2bb778a508bf5815b6be1240b8182cff7ade036",
+      "original_bytes": 346388,
+      "export_bytes": 346388
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/firmware-erased.hex",
+      "file": "metrics/lab4/OS-mutex-closure1/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "9883a7ce38f18cb49918eda705f87ce673ee0ffb8a9f25b0bd2e8eec59cd4719",
+      "export_sha256": "9883a7ce38f18cb49918eda705f87ce673ee0ffb8a9f25b0bd2e8eec59cd4719",
+      "original_bytes": 59420,
+      "export_bytes": 59420
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/bench.result.json",
+      "file": "metrics/lab4/OS-mutex-closure1/bench.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "87cf95e18d780ca78ec1f4f3e1688772b578008b2400c07e78ecf80cf26bd9bd",
+      "export_sha256": "87cf95e18d780ca78ec1f4f3e1688772b578008b2400c07e78ecf80cf26bd9bd",
+      "original_bytes": 2456,
+      "export_bytes": 2456
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/analysis.json",
+      "file": "metrics/lab4/OS-mutex-closure1/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "1bf27ae6baf99a3a89f899523081bae0b7547c421d118b878656c1d51a9f43e4",
+      "export_sha256": "1bf27ae6baf99a3a89f899523081bae0b7547c421d118b878656c1d51a9f43e4",
+      "original_bytes": 4577,
+      "export_bytes": 4577
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/native-OS-analysis.json",
+      "file": "metrics/lab4/OS-mutex-closure1/native-OS-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "ecb2069d680dce87331a3188c2d7b5f7e5717bfd77bb47b3bcdf96976541d30a",
+      "export_sha256": "ecb2069d680dce87331a3188c2d7b5f7e5717bfd77bb47b3bcdf96976541d30a",
+      "original_bytes": 9931,
+      "export_bytes": 9931
+    },
+    {
+      "source_run_file": "OS-mutex-closure1/capture.vcd",
+      "file": "captures/lab4/OS-mutex-closure1-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "cdb8e5960f54264fad75f4b343d92a62ffd13dc8f1bbc9bc617b5e44ddc7ef56",
+      "export_sha256": "5c52d13ccb3ba240fce3b39502d06997ff907047967ffbb1326fd8e91631c130",
+      "original_bytes": 1040835,
+      "export_bytes": 285123
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

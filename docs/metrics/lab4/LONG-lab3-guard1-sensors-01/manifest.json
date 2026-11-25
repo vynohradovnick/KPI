@@ -1,0 +1,106 @@
+{
+  "run": "LONG-lab3-guard1-sensors-01",
+  "ELF_sha256": "c7b617ef04ca504104be5fff4b388e77946c16d0aa15b10082911fcf2afa5af6",
+  "artifacts": [
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/uart.raw",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "a45bae444a1cf2d4af0e0cf7dca206e0b73c1c9b97c4caa7f1bb53dad56b10f6",
+      "export_sha256": "a45bae444a1cf2d4af0e0cf7dca206e0b73c1c9b97c4caa7f1bb53dad56b10f6",
+      "original_bytes": 18084,
+      "export_bytes": 18084
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/commands.jsonl",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "b375a88e2e8abe669cec6d1fe26718489e9e13f492bc2b21df39718c0661cf98",
+      "export_sha256": "b375a88e2e8abe669cec6d1fe26718489e9e13f492bc2b21df39718c0661cf98",
+      "original_bytes": 12786,
+      "export_bytes": 12786
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/scenario.json",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "a167fa9a5262c8b8c5686a8263fd0b37a65f4a6c86e3bc1c049858d4156ccaf2",
+      "export_sha256": "a167fa9a5262c8b8c5686a8263fd0b37a65f4a6c86e3bc1c049858d4156ccaf2",
+      "original_bytes": 133,
+      "export_bytes": 133
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/diagram.json",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "acea8fe47f6f4b3c92cb4c4ec04434a28a1ed39f2fb6dd1902ff2063ca4e4843",
+      "export_sha256": "acea8fe47f6f4b3c92cb4c4ec04434a28a1ed39f2fb6dd1902ff2063ca4e4843",
+      "original_bytes": 2348,
+      "export_bytes": 2348
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/firmware.elf",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "c7b617ef04ca504104be5fff4b388e77946c16d0aa15b10082911fcf2afa5af6",
+      "export_sha256": "c7b617ef04ca504104be5fff4b388e77946c16d0aa15b10082911fcf2afa5af6",
+      "original_bytes": 342440,
+      "export_bytes": 342440
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/firmware-erased.hex",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "d94ed1ae12b7e4f65b932988bf2c08e23f98693e1f4f63215f59aa9412f8b9b3",
+      "export_sha256": "d94ed1ae12b7e4f65b932988bf2c08e23f98693e1f4f63215f59aa9412f8b9b3",
+      "original_bytes": 63780,
+      "export_bytes": 63780
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/S2.result.json",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "c76dc837aa2032c0af6dcfa1fbd7c042c1d936b9cb7461a0de0e89eb390d7877",
+      "export_sha256": "c76dc837aa2032c0af6dcfa1fbd7c042c1d936b9cb7461a0de0e89eb390d7877",
+      "original_bytes": 1927,
+      "export_bytes": 1927
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/LONG-analysis.json",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/LONG-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "a388e50b0cb453c6393780153eee45455cd7260650bedaa3fd486bd92af99e1e",
+      "export_sha256": "a388e50b0cb453c6393780153eee45455cd7260650bedaa3fd486bd92af99e1e",
+      "original_bytes": 34816,
+      "export_bytes": 34816
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/capture.vcd",
+      "file": "captures/lab4/LONG-lab3-guard1-sensors-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "ccc3c2777b65b2f2f960d82b69316b367bef3aae199fb88f16543ad468383458",
+      "export_sha256": "3c3d7ea176c39fdb1bd91d0367279736032341662538fef9e5b39051666a66a8",
+      "original_bytes": 3495799,
+      "export_bytes": 852559
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/reset-check/reset.result.json",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/reset-check/reset.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "626033887bc80fc99f122e8a3b4ec90398f19738e8e28bd90351b811947d5e53",
+      "export_sha256": "626033887bc80fc99f122e8a3b4ec90398f19738e8e28bd90351b811947d5e53",
+      "original_bytes": 48278,
+      "export_bytes": 48278
+    },
+    {
+      "source_run_file": "LONG-lab3-guard1-sensors-01/reset-check/uart.raw",
+      "file": "metrics/lab4/LONG-lab3-guard1-sensors-01/reset-check/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "08f96e8fe4bb8da9e655ecfc6ace8953c5289383b3931ffcbb8fb023cc13942f",
+      "export_sha256": "08f96e8fe4bb8da9e655ecfc6ace8953c5289383b3931ffcbb8fb023cc13942f",
+      "original_bytes": 15297,
+      "export_bytes": 15297
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

@@ -1,0 +1,73 @@
+StageCue lab3 | ADC=ok | log_last=0
+t_ms=19 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+ERR command
+HEAP c_arena=1032 c_used=1032 msp_used=920 elapsed_ms=75 ore=0
+LOOP n=675 min_us=30 avg_us=110 max_us=22260 busy_us=46711 invalid=0
+t_ms=5008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=10008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+ERR command
+task=pir n=1001 miss=2 late_max_ms=19 work_max_us=12
+detail=pir min_us=11 avg_us=11 jitter_max_ms=19
+task=ldr n=201 miss=0 late_max_ms=7 work_max_us=101
+detail=ldr min_us=72 avg_us=100 jitter_max_ms=7
+task=imu n=502 miss=0 late_max_ms=9 work_max_us=11043
+detail=imu min_us=7569 avg_us=7577 jitter_max_ms=9
+t_ms=15008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+ERR line
+task=pir n=1498 miss=6 late_max_ms=32 work_max_us=12
+detail=pir min_us=10 avg_us=11 jitter_max_ms=23
+task=ldr n=301 miss=0 late_max_ms=12 work_max_us=102
+detail=ldr min_us=72 avg_us=100 jitter_max_ms=12
+task=imu n=751 miss=1 late_max_ms=23 work_max_us=11043
+detail=imu min_us=7569 avg_us=7574 jitter_max_ms=23
+t_ms=20001 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+ERR line
+task=pir n=1993 miss=10 late_max_ms=33 work_max_us=12
+detail=pir min_us=10 avg_us=11 jitter_max_ms=33
+task=ldr n=401 miss=0 late_max_ms=23 work_max_us=102
+detail=ldr min_us=72 avg_us=100 jitter_max_ms=23
+task=imu n=1000 miss=2 late_max_ms=33 work_max_us=11043
+detail=imu min_us=7568 avg_us=7573 jitter_max_ms=33
+t_ms=25008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=25028 stored=1
+t_ms=30008 mode=move pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=30033 mode=move pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OK settling
+event=2 t_ms=30101 stored=1
+t_ms=35008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=40008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=40028 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OK fixture 0x69
+event=5 t_ms=40061 stored=1
+t_ms=45001 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=stale mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=50001 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=stale mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=50025 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=stale mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+OK fixture 0x68
+event=6 t_ms=50061 stored=1
+t_ms=55008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=60008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=60034 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=3 t_ms=60059 stored=1
+OK settling
+ERR command
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=60076 ore=0
+LOOP n=1293726 min_us=29 avg_us=46 max_us=34423 busy_us=19678339 invalid=0
+event=2 t_ms=60121 stored=1
+t_ms=65008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=70008 mode=wait pir=0 adc=1410 med=1410 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+task=pir n=6980 miss=23 late_max_ms=33 work_max_us=12
+detail=pir min_us=10 avg_us=11 jitter_max_ms=33
+task=ldr n=1401 miss=0 late_max_ms=23 work_max_us=102
+detail=ldr min_us=72 avg_us=100 jitter_max_ms=23
+task=imu n=3499 miss=3 late_max_ms=33 work_max_us=11044
+detail=imu min_us=606 avg_us=6493 jitter_max_ms=33
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=70070 ore=0
+LOOP n=1488073 min_us=29 avg_us=47 max_us=42099 busy_us=23600153 invalid=0
+log begin last=6
+log n=1 t_ms=25028 event=3
+log n=2 t_ms=30101 event=2
+log n=3 t_ms=40061 event=5
+log n=4 t_ms=50061 event=6
+log n=5 t_ms=60059 event=3
+log n=6 t_ms=60121 event=2
+log end

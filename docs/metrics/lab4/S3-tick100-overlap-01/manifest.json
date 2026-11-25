@@ -1,0 +1,106 @@
+{
+  "run": "S3-tick100-overlap-01",
+  "ELF_sha256": "f1ba44ac076268744943f7e7418c3269982b6a06f7452c4451e140ae51e33b7e",
+  "artifacts": [
+    {
+      "source_run_file": "S3-tick100-overlap-01/uart.raw",
+      "file": "metrics/lab4/S3-tick100-overlap-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "bb9fa7855cc9c6eab490d02e7da71f23ba918d29a6707920e84f55cefaf4a6c2",
+      "export_sha256": "bb9fa7855cc9c6eab490d02e7da71f23ba918d29a6707920e84f55cefaf4a6c2",
+      "original_bytes": 2145762,
+      "export_bytes": 2145762
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/commands.jsonl",
+      "file": "metrics/lab4/S3-tick100-overlap-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "80f8a5b9b602836e34199af80ce01680b16347fa9ec4bc3b276f7d409e61089a",
+      "export_sha256": "80f8a5b9b602836e34199af80ce01680b16347fa9ec4bc3b276f7d409e61089a",
+      "original_bytes": 3399221,
+      "export_bytes": 3399221
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/scenario.json",
+      "file": "metrics/lab4/S3-tick100-overlap-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "36de576e94ee697c487e79a4088aa60d3e7844d3b7f65003e101c5c14283f61f",
+      "export_sha256": "36de576e94ee697c487e79a4088aa60d3e7844d3b7f65003e101c5c14283f61f",
+      "original_bytes": 2185,
+      "export_bytes": 2185
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/diagram.json",
+      "file": "metrics/lab4/S3-tick100-overlap-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "export_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "original_bytes": 3351,
+      "export_bytes": 3351
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/firmware.elf",
+      "file": "metrics/lab4/S3-tick100-overlap-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "f1ba44ac076268744943f7e7418c3269982b6a06f7452c4451e140ae51e33b7e",
+      "export_sha256": "f1ba44ac076268744943f7e7418c3269982b6a06f7452c4451e140ae51e33b7e",
+      "original_bytes": 430352,
+      "export_bytes": 430352
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/firmware-erased.hex",
+      "file": "metrics/lab4/S3-tick100-overlap-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "61400b64319feb28dcc151afff9b08b704472847dcc49b0196181b07dfd09e8c",
+      "export_sha256": "61400b64319feb28dcc151afff9b08b704472847dcc49b0196181b07dfd09e8c",
+      "original_bytes": 82680,
+      "export_bytes": 82680
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/S2.result.json",
+      "file": "metrics/lab4/S3-tick100-overlap-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "7fec80d3928b12f3f234d6b1e67b2a6bd00f169872201a814858e4879bec9dfa",
+      "export_sha256": "7fec80d3928b12f3f234d6b1e67b2a6bd00f169872201a814858e4879bec9dfa",
+      "original_bytes": 18307,
+      "export_bytes": 18307
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/S3-analysis.json",
+      "file": "metrics/lab4/S3-tick100-overlap-01/S3-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "73cd724648585a07aca5120d259e08735f797148721b179ead896ca119b70f2f",
+      "export_sha256": "73cd724648585a07aca5120d259e08735f797148721b179ead896ca119b70f2f",
+      "original_bytes": 28251,
+      "export_bytes": 28251
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/analysis.json",
+      "file": "metrics/lab4/S3-tick100-overlap-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "c779f29807bfc5baa79df0bbdceeffd3d3b9d2583952e8a3e90e636f8f384f21",
+      "export_sha256": "c779f29807bfc5baa79df0bbdceeffd3d3b9d2583952e8a3e90e636f8f384f21",
+      "original_bytes": 23027,
+      "export_bytes": 23027
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/capture-os.vcd",
+      "file": "captures/lab4/S3-tick100-overlap-01-capture-os.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "d8e9a00ee4eca7ad41d651e58794be8fd2d3b1d67ced70ed8b63eaae7117e26a",
+      "export_sha256": "f6bea01b375f4f9b60961a716865bbc44149bcbb97bff657d55b2c4bbf788d1d",
+      "original_bytes": 12931570,
+      "export_bytes": 3543982
+    },
+    {
+      "source_run_file": "S3-tick100-overlap-01/capture.vcd",
+      "file": "captures/lab4/S3-tick100-overlap-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "822370385c2618e4cea40c9b10a3c85a2e3e4224411a61796f22085c38e9c5e9",
+      "export_sha256": "ca1a24e5d0ce533827078b4e8b1d55f91eee3795df090d45a24b1c4808fdb7d1",
+      "original_bytes": 8638092,
+      "export_bytes": 2156142
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

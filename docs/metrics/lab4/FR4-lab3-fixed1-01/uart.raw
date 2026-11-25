@@ -1,0 +1,270 @@
+StageCue lab3 | ADC=ok | log_last=0
+t_ms=19 mode=wait pir=0 adc=2500 med=2500 dim=0 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=920 elapsed_ms=73 ore=0
+LOOP n=670 min_us=30 avg_us=108 max_us=22281 busy_us=45332 invalid=0
+event=1 t_ms=1261 stored=1
+t_ms=5001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=10008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=15008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=16261 stored=1
+t_ms=20008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=21261 stored=1
+t_ms=25008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=30008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=35008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=36268 stored=1
+t_ms=40008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=41261 stored=1
+t_ms=45001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=50001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=55008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=56268 stored=1
+t_ms=60008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=61261 stored=1
+t_ms=65001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=65027 ore=0
+LOOP n=1270546 min_us=30 avg_us=51 max_us=22281 busy_us=25327645 invalid=0
+t_ms=70008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=75008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=76268 stored=1
+t_ms=80008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=81261 stored=1
+t_ms=85001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=90001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=95008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=96268 stored=1
+t_ms=100001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=101271 stored=1
+t_ms=105008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=110001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=115008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=116271 stored=1
+t_ms=120008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=121271 stored=1
+t_ms=125008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=125034 ore=0
+LOOP n=2443431 min_us=30 avg_us=51 max_us=23427 busy_us=48692050 invalid=0
+t_ms=130008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=135008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=136271 stored=1
+t_ms=140008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=141271 stored=1
+t_ms=145008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=150008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=155008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=156271 stored=1
+t_ms=160001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=161271 stored=1
+t_ms=165001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=170008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=175008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=176271 stored=1
+t_ms=180008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=181271 stored=1
+t_ms=185008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=185036 ore=0
+LOOP n=3615817 min_us=29 avg_us=51 max_us=23427 busy_us=72066857 invalid=0
+t_ms=190008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=195008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=196271 stored=1
+t_ms=200001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=201271 stored=1
+t_ms=205001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=210001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=215008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=216271 stored=1
+t_ms=220008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=221271 stored=1
+t_ms=225001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=230008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=235008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=236271 stored=1
+t_ms=240001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=241271 stored=1
+t_ms=245001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=245020 ore=0
+LOOP n=4787552 min_us=29 avg_us=51 max_us=23427 busy_us=95444153 invalid=0
+t_ms=250008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=255001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=256271 stored=1
+t_ms=260008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=261271 stored=1
+t_ms=265008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=270008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=275008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=276271 stored=1
+t_ms=280008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=281271 stored=1
+t_ms=285008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=290008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=295008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=296271 stored=1
+t_ms=300008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=301271 stored=1
+t_ms=305008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=305030 ore=0
+LOOP n=5959331 min_us=29 avg_us=51 max_us=23427 busy_us=118847201 invalid=0
+t_ms=310008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=315001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=316271 stored=1
+t_ms=320008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=321271 stored=1
+t_ms=325001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=330001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=335008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=336271 stored=1
+t_ms=340001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=341271 stored=1
+t_ms=345008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=350001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=355001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=356271 stored=1
+t_ms=360001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=361271 stored=1
+t_ms=365008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=365031 ore=0
+LOOP n=7130711 min_us=29 avg_us=51 max_us=23942 busy_us=142252431 invalid=0
+t_ms=370008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=375008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=376271 stored=1
+t_ms=380008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=381271 stored=1
+t_ms=385008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=390008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=395008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=396271 stored=1
+t_ms=400008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=401271 stored=1
+t_ms=405008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=410008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=415008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=416271 stored=1
+t_ms=420008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=421271 stored=1
+t_ms=425008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=425033 ore=0
+LOOP n=8301814 min_us=29 avg_us=51 max_us=25607 busy_us=165667348 invalid=0
+t_ms=430008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=435008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=436271 stored=1
+t_ms=440001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=441271 stored=1
+t_ms=445008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=450008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=455008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=456271 stored=1
+t_ms=460008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=461271 stored=1
+t_ms=465001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=470008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=475008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=476271 stored=1
+t_ms=480008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=481271 stored=1
+t_ms=485001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=485027 ore=0
+LOOP n=9472356 min_us=29 avg_us=51 max_us=27270 busy_us=189092466 invalid=0
+t_ms=490008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=495008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=496271 stored=1
+t_ms=500008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=501271 stored=1
+t_ms=505008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=510008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=515008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=516271 stored=1
+t_ms=520001 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=521271 stored=1
+t_ms=525001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=530008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=535008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=536271 stored=1
+t_ms=540008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=541271 stored=1
+t_ms=545008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=545027 ore=0
+LOOP n=10642751 min_us=29 avg_us=51 max_us=28926 busy_us=212528094 invalid=0
+t_ms=550008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=555008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=556271 stored=1
+t_ms=560008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=561271 stored=1
+t_ms=565008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=570008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=575001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=2 t_ms=576271 stored=1
+t_ms=580008 mode=wait pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+event=1 t_ms=581271 stored=1
+t_ms=585008 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=590001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+t_ms=595001 mode=show pir=0 adc=2500 med=2500 dim=1 imu=ok mount=0 a_mg=0,0,1000 log_err=0 rx_drop=0
+task=pir n=59373 miss=130 late_max_ms=23 work_max_us=33
+detail=pir min_us=10 avg_us=22 jitter_max_ms=22
+task=ldr n=11901 miss=0 late_max_ms=19 work_max_us=102
+detail=ldr min_us=73 avg_us=100 jitter_max_ms=19
+task=imu n=29752 miss=0 late_max_ms=15 work_max_us=11042
+detail=imu min_us=7568 avg_us=7570 jitter_max_ms=12
+HEAP c_arena=1032 c_used=1032 msp_used=936 elapsed_ms=595070 ore=0
+LOOP n=11618316 min_us=29 avg_us=51 max_us=42687 busy_us=232093129 invalid=0
+log begin last=59
+log n=1 t_ms=1261 event=1
+log n=2 t_ms=16261 event=2
+log n=3 t_ms=21261 event=1
+log n=4 t_ms=36268 event=2
+log n=5 t_ms=41261 event=1
+log n=6 t_ms=56268 event=2
+log n=7 t_ms=61261 event=1
+log n=8 t_ms=76268 event=2
+log n=9 t_ms=81261 event=1
+log n=10 t_ms=96268 event=2
+log n=11 t_ms=101271 event=1
+log n=12 t_ms=116271 event=2
+log n=13 t_ms=121271 event=1
+log n=14 t_ms=136271 event=2
+log n=15 t_ms=141271 event=1
+log n=16 t_ms=156271 event=2
+log n=17 t_ms=161271 event=1
+log n=18 t_ms=176271 event=2
+log n=19 t_ms=181271 event=1
+log n=20 t_ms=196271 event=2
+log n=21 t_ms=201271 event=1
+log n=22 t_ms=216271 event=2
+log n=23 t_ms=221271 event=1
+log n=24 t_ms=236271 event=2
+log n=25 t_ms=241271 event=1
+log n=26 t_ms=256271 event=2
+log n=27 t_ms=261271 event=1
+log n=28 t_ms=276271 event=2
+log n=29 t_ms=281271 event=1
+log n=30 t_ms=296271 event=2
+log n=31 t_ms=301271 event=1
+log n=32 t_ms=316271 event=2
+log n=33 t_ms=321271 event=1
+log n=34 t_ms=336271 event=2
+log n=35 t_ms=341271 event=1
+log n=36 t_ms=356271 event=2
+log n=37 t_ms=361271 event=1
+log n=38 t_ms=376271 event=2
+log n=39 t_ms=381271 event=1
+log n=40 t_ms=396271 event=2
+log n=41 t_ms=401271 event=1
+log n=42 t_ms=416271 event=2
+log n=43 t_ms=421271 event=1
+log n=44 t_ms=436271 event=2
+log n=45 t_ms=441271 event=1
+log n=46 t_ms=456271 event=2
+log n=47 t_ms=461271 event=1
+log n=48 t_ms=476271 event=2
+log n=49 t_ms=481271 event=1
+log n=50 t_ms=496271 event=2
+log n=51 t_ms=501271 event=1
+log n=52 t_ms=516271 event=2
+log n=53 t_ms=521271 event=1
+log n=54 t_ms=536271 event=2
+log n=55 t_ms=541271 event=1
+log n=56 t_ms=556271 event=2
+log n=57 t_ms=561271 event=1
+log n=58 t_ms=576271 event=2
+log n=59 t_ms=581271 event=1
+log end
+event=2 t_ms=596271 stored=1

@@ -1,0 +1,79 @@
+{
+  "run": "S1-rtos-uartpoll-01",
+  "ELF_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+  "artifacts": [
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/uart.raw",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "fa8be961364cca200669916f6cee5ab5a2151c635293ba55562afe6e5ada6edd",
+      "export_sha256": "fa8be961364cca200669916f6cee5ab5a2151c635293ba55562afe6e5ada6edd",
+      "original_bytes": 6430,
+      "export_bytes": 6430
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/commands.jsonl",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "be36956dfcd96ef16ce245f114491deca8ee86cc3c2e494913a4331752de3659",
+      "export_sha256": "be36956dfcd96ef16ce245f114491deca8ee86cc3c2e494913a4331752de3659",
+      "original_bytes": 788,
+      "export_bytes": 788
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/diagram.json",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "export_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "original_bytes": 2623,
+      "export_bytes": 2623
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/firmware.elf",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "export_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "original_bytes": 423040,
+      "export_bytes": 423040
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/firmware-erased.hex",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "export_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "original_bytes": 80804,
+      "export_bytes": 80804
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/S2.result.json",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "c82bc7103d28c3d8c3ed8890393ba5a9f03172e4409afa3f8bf2eff11cb1f9cb",
+      "export_sha256": "c82bc7103d28c3d8c3ed8890393ba5a9f03172e4409afa3f8bf2eff11cb1f9cb",
+      "original_bytes": 6557,
+      "export_bytes": 6557
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/analysis.json",
+      "file": "metrics/lab4/S1-rtos-uartpoll-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "d133896b9990b56f49a0c57a40240e6ef0181d647ce7fd63d83a871762730ccb",
+      "export_sha256": "d133896b9990b56f49a0c57a40240e6ef0181d647ce7fd63d83a871762730ccb",
+      "original_bytes": 18895,
+      "export_bytes": 18895
+    },
+    {
+      "source_run_file": "S1-rtos-uartpoll-01/capture.vcd",
+      "file": "captures/lab4/S1-rtos-uartpoll-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "9576b09522c06db8d21c7505ded3bd69ec2f1c93520d17d5d22f21fed35798bd",
+      "export_sha256": "e1f91814d67bc8f030f1259f821cf576efd405870f70c6c931e34b44bf815006",
+      "original_bytes": 2240398,
+      "export_bytes": 619279
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

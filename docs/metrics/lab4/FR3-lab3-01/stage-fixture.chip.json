@@ -1,0 +1,23 @@
+{
+  "name": "StageCue controlled inputs",
+  "author": "StageCue",
+  "pins": [
+    "PIR",
+    "ADC",
+    "TILT",
+    "SCL",
+    "SDA",
+    "GND",
+    "FLASH"
+  ],
+  "controls": [
+    {
+      "id": "mode",
+      "label": "Scenario",
+      "type": "range",
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  ]
+}

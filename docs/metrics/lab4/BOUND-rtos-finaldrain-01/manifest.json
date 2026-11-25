@@ -1,0 +1,133 @@
+{
+  "run": "BOUND-rtos-finaldrain-01",
+  "ELF_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+  "artifacts": [
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/uart.raw",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "a90cadd3809d64189ca8ae61b903330a1ab10669178f8799c5d281576921d5e0",
+      "export_sha256": "a90cadd3809d64189ca8ae61b903330a1ab10669178f8799c5d281576921d5e0",
+      "original_bytes": 1323006,
+      "export_bytes": 1323006
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/commands.jsonl",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "fb71578cefe58adce8f8b15b897cc608b2a3ab4b548c613fe0eaad2b5abd9b18",
+      "export_sha256": "fb71578cefe58adce8f8b15b897cc608b2a3ab4b548c613fe0eaad2b5abd9b18",
+      "original_bytes": 2988288,
+      "export_bytes": 2988288
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/scenario.json",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "90dcb5a92e2b74d9a859578a34538814b12c686ec251a087d10fe062cffb9eb0",
+      "export_sha256": "90dcb5a92e2b74d9a859578a34538814b12c686ec251a087d10fe062cffb9eb0",
+      "original_bytes": 514,
+      "export_bytes": 514
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/diagram.json",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "export_sha256": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+      "original_bytes": 3351,
+      "export_bytes": 3351
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/firmware.elf",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "export_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "original_bytes": 423040,
+      "export_bytes": 423040
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/firmware-erased.hex",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "export_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "original_bytes": 80804,
+      "export_bytes": 80804
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/S2.result.json",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "1b56b97e6010bf01024f8a2b3e46a4a43f59f179f72132bd8af922ec3b3f9af8",
+      "export_sha256": "1b56b97e6010bf01024f8a2b3e46a4a43f59f179f72132bd8af922ec3b3f9af8",
+      "original_bytes": 7618,
+      "export_bytes": 7618
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/BOUND-analysis.json",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/BOUND-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "6d284d3bf2aa62a1aa481d24592b9a37f48473d57d79a97d070a9f9d026642a5",
+      "export_sha256": "6d284d3bf2aa62a1aa481d24592b9a37f48473d57d79a97d070a9f9d026642a5",
+      "original_bytes": 3870,
+      "export_bytes": 3870
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/analysis.json",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "42dd2415a377fc82792d4bee2aada95fc46f5f7b16b75828df1a4b2cfbdf00ca",
+      "export_sha256": "42dd2415a377fc82792d4bee2aada95fc46f5f7b16b75828df1a4b2cfbdf00ca",
+      "original_bytes": 21083,
+      "export_bytes": 21083
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/capture-os.vcd",
+      "file": "captures/lab4/BOUND-rtos-finaldrain-01-capture-os.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "7e3c814d5271c98a26bb6a902148b7c2810f2db148568023d197f04dddbedd2c",
+      "export_sha256": "9658d3ea7f9fe301259db5c78b24c712e8d22212cedaca8b15f04b15c1bd71f1",
+      "original_bytes": 19518596,
+      "export_bytes": 5313304
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/capture.vcd",
+      "file": "captures/lab4/BOUND-rtos-finaldrain-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "a58b75d0b1393776ab2e9d11799b7e4024ab9f78aa27eb7d933d53b7ca936aa8",
+      "export_sha256": "e89f2a4434c0b589a17224a1092c53f1ce22c0418c0f9ef9b97ac44b188dae9f",
+      "original_bytes": 4463029,
+      "export_bytes": 1181373
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/postload-latency/latency.result.json",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/postload-latency/latency.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "1d061d85df2a4bdc8703e5d5b4ffbb20e5ffd5db056a60fbc27108fd5b98232f",
+      "export_sha256": "1d061d85df2a4bdc8703e5d5b4ffbb20e5ffd5db056a60fbc27108fd5b98232f",
+      "original_bytes": 10954,
+      "export_bytes": 10954
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/postload-latency/lines.jsonl",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/postload-latency/lines.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "a9d07ad9ed141195497d0c44858ae9db9525152d870d3407327a42e7f4712a4c",
+      "export_sha256": "a9d07ad9ed141195497d0c44858ae9db9525152d870d3407327a42e7f4712a4c",
+      "original_bytes": 165192,
+      "export_bytes": 165192
+    },
+    {
+      "source_run_file": "BOUND-rtos-finaldrain-01/postload-latency/uart.raw",
+      "file": "metrics/lab4/BOUND-rtos-finaldrain-01/postload-latency/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "d631db5ad32bbf6c563470e657ee3396646494b771244ce07aed84ae7a638166",
+      "export_sha256": "d631db5ad32bbf6c563470e657ee3396646494b771244ce07aed84ae7a638166",
+      "original_bytes": 67227,
+      "export_bytes": 67227
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

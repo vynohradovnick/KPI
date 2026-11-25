@@ -1,0 +1,97 @@
+{
+  "run": "S2-rtos-frozen-20261125",
+  "ELF_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+  "artifacts": [
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/uart.raw",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "97fbadcffc07ec100e619f24bd36636d43ce75a246ffeb9a0bb5832fc77580fd",
+      "export_sha256": "97fbadcffc07ec100e619f24bd36636d43ce75a246ffeb9a0bb5832fc77580fd",
+      "original_bytes": 121767,
+      "export_bytes": 121767
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/commands.jsonl",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "301215d14d4ee0c458cc6a46c1cffae6a34accb27ed305ab81c312785ed87b37",
+      "export_sha256": "301215d14d4ee0c458cc6a46c1cffae6a34accb27ed305ab81c312785ed87b37",
+      "original_bytes": 6541,
+      "export_bytes": 6541
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/scenario.json",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "export_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "original_bytes": 3,
+      "export_bytes": 3
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/diagram.json",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+      "export_sha256": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+      "original_bytes": 2911,
+      "export_bytes": 2911
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/firmware.elf",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "export_sha256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+      "original_bytes": 423040,
+      "export_bytes": 423040
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/firmware-erased.hex",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "export_sha256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+      "original_bytes": 80804,
+      "export_bytes": 80804
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/S2.result.json",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "3af01d5945fae80faacb493213eb879745c96d021275ae44a5c231c244c1ff9f",
+      "export_sha256": "3af01d5945fae80faacb493213eb879745c96d021275ae44a5c231c244c1ff9f",
+      "original_bytes": 66122,
+      "export_bytes": 66122
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/clock-validation.json",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/clock-validation.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "361a5f2741f0fe33c21334a6f01eace513aacbfcb3a53d5b3bbab46dd9fc905d",
+      "export_sha256": "361a5f2741f0fe33c21334a6f01eace513aacbfcb3a53d5b3bbab46dd9fc905d",
+      "original_bytes": 1070,
+      "export_bytes": 1070
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/analysis.json",
+      "file": "metrics/lab4/S2-rtos-frozen-20261125/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "5a4d26cc71af5c21d8a0889a0621d688156aed3e7f0eecda4fe1c1308c1bff47",
+      "export_sha256": "5a4d26cc71af5c21d8a0889a0621d688156aed3e7f0eecda4fe1c1308c1bff47",
+      "original_bytes": 31172,
+      "export_bytes": 31172
+    },
+    {
+      "source_run_file": "S2-rtos-frozen-20261125/capture.vcd",
+      "file": "captures/lab4/S2-rtos-frozen-20261125-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "0273b788c572850c6fc27f02c470982f9d567ad4913e167395ec4196a370ac55",
+      "export_sha256": "94554f9c8e97843e2c56747d7a5fda0305e3e920a6ba40e97ca83e4c37aace1b",
+      "original_bytes": 50765336,
+      "export_bytes": 13468008
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

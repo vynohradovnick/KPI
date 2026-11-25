@@ -1,0 +1,79 @@
+{
+  "run": "FR2-rtos-SDAfix1-01",
+  "ELF_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+  "artifacts": [
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/uart.raw",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "66846ac4273aae4623c1f5edf268a8c66029668f1951b8137186022c8a41c7df",
+      "export_sha256": "66846ac4273aae4623c1f5edf268a8c66029668f1951b8137186022c8a41c7df",
+      "original_bytes": 6303,
+      "export_bytes": 6303
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/commands.jsonl",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "7d1624ea2c56e2e2fb786f7e18bdd12bb4f156ea20491262f359494b07e3f79f",
+      "export_sha256": "7d1624ea2c56e2e2fb786f7e18bdd12bb4f156ea20491262f359494b07e3f79f",
+      "original_bytes": 689,
+      "export_bytes": 689
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/diagram.json",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "89d41ea2df931e4f9d033d3220bf3798569c413ecc9ca3da6c6acc87bfe89bd4",
+      "export_sha256": "89d41ea2df931e4f9d033d3220bf3798569c413ecc9ca3da6c6acc87bfe89bd4",
+      "original_bytes": 2499,
+      "export_bytes": 2499
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/firmware.elf",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+      "export_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+      "original_bytes": 422024,
+      "export_bytes": 422024
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/firmware-erased.hex",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "96acff248a7b187c80be5f5934feef2efa3de82521819c063aea43aa40916268",
+      "export_sha256": "96acff248a7b187c80be5f5934feef2efa3de82521819c063aea43aa40916268",
+      "original_bytes": 80532,
+      "export_bytes": 80532
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/S2.result.json",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4cbb1c05728366fcb0af9833394b6b1aa23db34191cb25a0ccc0df57dcfde666",
+      "export_sha256": "4cbb1c05728366fcb0af9833394b6b1aa23db34191cb25a0ccc0df57dcfde666",
+      "original_bytes": 5515,
+      "export_bytes": 5515
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/fault-analysis.json",
+      "file": "metrics/lab4/FR2-rtos-SDAfix1-01/fault-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "ba2b292be47106b5c355811cd884537a62ce67adef7998fc6b7bf1d5afd39d7f",
+      "export_sha256": "ba2b292be47106b5c355811cd884537a62ce67adef7998fc6b7bf1d5afd39d7f",
+      "original_bytes": 13239,
+      "export_bytes": 13239
+    },
+    {
+      "source_run_file": "FR2-rtos-SDAfix1-01/capture.vcd",
+      "file": "captures/lab4/FR2-rtos-SDAfix1-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "fa5908d3eeaafa0660ae5345e92887e6df0a5582291817608cd4bf8e6e358244",
+      "export_sha256": "41a4f649d044a94b933435122050e1d8f4deadc691e5e05122fb318edb6a7de2",
+      "original_bytes": 66110551,
+      "export_bytes": 13513048
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

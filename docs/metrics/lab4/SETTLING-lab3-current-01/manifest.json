@@ -1,0 +1,88 @@
+{
+  "run": "SETTLING-lab3-current-01",
+  "ELF_sha256": "d545729a4e54ff8e71f46e20868dfdd1cb85aae7c563c5b5300fe0250f5746b4",
+  "artifacts": [
+    {
+      "source_run_file": "SETTLING-lab3-current-01/uart.raw",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "3e635ae28b3583eb15161d76611b62e00b94b142add164b344381114e7f8894c",
+      "export_sha256": "3e635ae28b3583eb15161d76611b62e00b94b142add164b344381114e7f8894c",
+      "original_bytes": 2288,
+      "export_bytes": 2288
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/commands.jsonl",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "bbbe5103f215ff4172f0369ce8ecc87424da66b9741315e7e431db0b03928c3c",
+      "export_sha256": "bbbe5103f215ff4172f0369ce8ecc87424da66b9741315e7e431db0b03928c3c",
+      "original_bytes": 692,
+      "export_bytes": 692
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/scenario.json",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "586c4bca4c36c05690f7328dcccbc2eaadb4dadef1e41469d9c1d7bdf10c89e1",
+      "export_sha256": "586c4bca4c36c05690f7328dcccbc2eaadb4dadef1e41469d9c1d7bdf10c89e1",
+      "original_bytes": 111,
+      "export_bytes": 111
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/diagram.json",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "46eaeb63f86eeb67c2609d1c2ed25f8713c09112f838ef3fc007a0597b8bf087",
+      "export_sha256": "46eaeb63f86eeb67c2609d1c2ed25f8713c09112f838ef3fc007a0597b8bf087",
+      "original_bytes": 2269,
+      "export_bytes": 2269
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/firmware.elf",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "d545729a4e54ff8e71f46e20868dfdd1cb85aae7c563c5b5300fe0250f5746b4",
+      "export_sha256": "d545729a4e54ff8e71f46e20868dfdd1cb85aae7c563c5b5300fe0250f5746b4",
+      "original_bytes": 340520,
+      "export_bytes": 340520
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/firmware-erased.hex",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "6ed7e2082e837b854cee3971508fbafe1f0fc25209425a1b5c7c29a4a3d2522f",
+      "export_sha256": "6ed7e2082e837b854cee3971508fbafe1f0fc25209425a1b5c7c29a4a3d2522f",
+      "original_bytes": 62544,
+      "export_bytes": 62544
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/S2.result.json",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "73f1eb83438efc33ebf37499a58281cab362fd702aff110c560491c3a4a71b47",
+      "export_sha256": "73f1eb83438efc33ebf37499a58281cab362fd702aff110c560491c3a4a71b47",
+      "original_bytes": 1634,
+      "export_bytes": 1634
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/input-analysis.json",
+      "file": "metrics/lab4/SETTLING-lab3-current-01/input-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "acc1463e5a526ecc040416a616f8aca9adf1e170e065a8b33e1857ac8b06ed6b",
+      "export_sha256": "acc1463e5a526ecc040416a616f8aca9adf1e170e065a8b33e1857ac8b06ed6b",
+      "original_bytes": 12800,
+      "export_bytes": 12800
+    },
+    {
+      "source_run_file": "SETTLING-lab3-current-01/capture.vcd",
+      "file": "captures/lab4/SETTLING-lab3-current-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "0a2ce2eda3425cdb379777aa46164b05866d9cbc83edaea5cd9e4543dc202cd0",
+      "export_sha256": "a58982589a8c468c4cc044d7f08914d237f8ccc180a9f5feee8a3e775a1ff207",
+      "original_bytes": 1887754,
+      "export_bytes": 462625
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

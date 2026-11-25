@@ -1,0 +1,88 @@
+{
+  "run": "RESET256-rtos-closure2",
+  "ELF_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+  "artifacts": [
+    {
+      "source_run_file": "RESET256-rtos-closure2/uart.raw",
+      "file": "metrics/lab4/RESET256-rtos-closure2/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "731d2346eb0c44011ba7c06c5c4294502f3662286f1363a2f2f373f5a460d30e",
+      "export_sha256": "731d2346eb0c44011ba7c06c5c4294502f3662286f1363a2f2f373f5a460d30e",
+      "original_bytes": 9387,
+      "export_bytes": 9387
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/commands.jsonl",
+      "file": "metrics/lab4/RESET256-rtos-closure2/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "982b62438fc6bbe2db88ad12264f2108594d914f371c20cfb1ed0d1544825472",
+      "export_sha256": "982b62438fc6bbe2db88ad12264f2108594d914f371c20cfb1ed0d1544825472",
+      "original_bytes": 492,
+      "export_bytes": 492
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/diagram.json",
+      "file": "metrics/lab4/RESET256-rtos-closure2/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "export_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "original_bytes": 2623,
+      "export_bytes": 2623
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/firmware.elf",
+      "file": "metrics/lab4/RESET256-rtos-closure2/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+      "export_sha256": "936355257b2b297db72c86992cc7a61e654816f01406cd4da86d2abfc9e335bc",
+      "original_bytes": 424024,
+      "export_bytes": 424024
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/firmware-erased.hex",
+      "file": "metrics/lab4/RESET256-rtos-closure2/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "be80a0cdfc62c51375a2f5a5fbff30ca03d20d57bb1c11f06244ffa8d457eef6",
+      "export_sha256": "be80a0cdfc62c51375a2f5a5fbff30ca03d20d57bb1c11f06244ffa8d457eef6",
+      "original_bytes": 81420,
+      "export_bytes": 81420
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/S2.result.json",
+      "file": "metrics/lab4/RESET256-rtos-closure2/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "20108e60f144236a24ee975638ed19355580f84567eaf1ea722e26eceea98ba6",
+      "export_sha256": "20108e60f144236a24ee975638ed19355580f84567eaf1ea722e26eceea98ba6",
+      "original_bytes": 3519,
+      "export_bytes": 3519
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/capture.vcd",
+      "file": "captures/lab4/RESET256-rtos-closure2-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "e84dff6e7c07ac7e89745d310768126d5e4a344b8d5a40e6c958f371b36768c5",
+      "export_sha256": "1ba0e46285768eb4e55940740d456aae7fa8b68aeda94ba3b44d4ed3248d1290",
+      "original_bytes": 3389450,
+      "export_bytes": 903707
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/reset-check/reset.result.json",
+      "file": "metrics/lab4/RESET256-rtos-closure2/reset-check/reset.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "4ca862445db3cee4ba5d16bdef96a84f9019f75dbc2a1eecbd4042f5e6dea3e2",
+      "export_sha256": "4ca862445db3cee4ba5d16bdef96a84f9019f75dbc2a1eecbd4042f5e6dea3e2",
+      "original_bytes": 48388,
+      "export_bytes": 48388
+    },
+    {
+      "source_run_file": "RESET256-rtos-closure2/reset-check/uart.raw",
+      "file": "metrics/lab4/RESET256-rtos-closure2/reset-check/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "508236402a1b3f8de0f3bb2ae173c103f87ca30bfaf4bc26e19ce652cfb4fd42",
+      "export_sha256": "508236402a1b3f8de0f3bb2ae173c103f87ca30bfaf4bc26e19ce652cfb4fd42",
+      "original_bytes": 15353,
+      "export_bytes": 15353
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

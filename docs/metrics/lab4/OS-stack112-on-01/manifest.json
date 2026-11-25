@@ -1,0 +1,70 @@
+{
+  "run": "OS-stack112-on-01",
+  "ELF_sha256": "5bda856a356096fd2f782cac11aef64c75c4f9541e97e5c50cb0b6227f80d668",
+  "artifacts": [
+    {
+      "source_run_file": "OS-stack112-on-01/uart.raw",
+      "file": "metrics/lab4/OS-stack112-on-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "703a872587e351635e27f48d446eee2391f702654b60503b1ca6da298c7af9f0",
+      "export_sha256": "703a872587e351635e27f48d446eee2391f702654b60503b1ca6da298c7af9f0",
+      "original_bytes": 82,
+      "export_bytes": 82
+    },
+    {
+      "source_run_file": "OS-stack112-on-01/diagram.json",
+      "file": "metrics/lab4/OS-stack112-on-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "export_sha256": "49cdf95f2ca8170a397c9f927868a6a844ae6fd3c49afde79fb1d7baaf5f373d",
+      "original_bytes": 3038,
+      "export_bytes": 3038
+    },
+    {
+      "source_run_file": "OS-stack112-on-01/firmware.elf",
+      "file": "metrics/lab4/OS-stack112-on-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "5bda856a356096fd2f782cac11aef64c75c4f9541e97e5c50cb0b6227f80d668",
+      "export_sha256": "5bda856a356096fd2f782cac11aef64c75c4f9541e97e5c50cb0b6227f80d668",
+      "original_bytes": 320780,
+      "export_bytes": 320780
+    },
+    {
+      "source_run_file": "OS-stack112-on-01/firmware-erased.hex",
+      "file": "metrics/lab4/OS-stack112-on-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "d8b288b79cfd4b77fdd0739e62d1b3cb53489a2ce4ea4f50f0767fef0f28fe27",
+      "export_sha256": "d8b288b79cfd4b77fdd0739e62d1b3cb53489a2ce4ea4f50f0767fef0f28fe27",
+      "original_bytes": 54156,
+      "export_bytes": 54156
+    },
+    {
+      "source_run_file": "OS-stack112-on-01/bench.result.json",
+      "file": "metrics/lab4/OS-stack112-on-01/bench.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "fb3016f3a22f2f13c1f7033173a68d63d0901421ec7e828702b85d35cb422a7f",
+      "export_sha256": "fb3016f3a22f2f13c1f7033173a68d63d0901421ec7e828702b85d35cb422a7f",
+      "original_bytes": 336,
+      "export_bytes": 336
+    },
+    {
+      "source_run_file": "OS-stack112-on-01/analysis.json",
+      "file": "metrics/lab4/OS-stack112-on-01/analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "71bbdb8f808db24b2956e36a028c05d9bdb747774b592704541e513046208e15",
+      "export_sha256": "71bbdb8f808db24b2956e36a028c05d9bdb747774b592704541e513046208e15",
+      "original_bytes": 992,
+      "export_bytes": 992
+    },
+    {
+      "source_run_file": "OS-stack112-on-01/capture.vcd",
+      "file": "captures/lab4/OS-stack112-on-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "7b9bb719074f4dd455d33cf696b99f700a3b389662733ef5febd1d5018d245a6",
+      "export_sha256": "80f5c80062b377043ba53208932be4e4c6a79610890189b5fbf4a5bf85e3ad9e",
+      "original_bytes": 6889,
+      "export_bytes": 2300
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

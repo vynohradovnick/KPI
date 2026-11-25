@@ -1,0 +1,414 @@
+{
+  "method": "GPIO code3 segments wholly inside known fixture-mode6 NACK windows; width separates failed bus probes from skipped20ms polls",
+  "scope": "Task-code bracket includes interrupt/kernel time. Classification is tied to the saved IMU retry branch and known input contract; this is not a direct SCL waveform or pure bus duration.",
+  "threshold_us": 400,
+  "trials": [
+    {
+      "NACK_window_ms": [
+        300500,
+        302000
+      ],
+      "classified_probes_ms_us": [
+        [
+          300504.599,
+          786.975
+        ],
+        [
+          301004.590225,
+          789.825
+        ],
+        [
+          301504.581925,
+          780.475
+        ]
+      ],
+      "spacing_ms": [
+        499.991225,
+        499.9917
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        320500,
+        322000
+      ],
+      "classified_probes_ms_us": [
+        [
+          320504.182475,
+          777.925
+        ],
+        [
+          321004.172375,
+          781.775
+        ],
+        [
+          321504.168625,
+          780.6
+        ]
+      ],
+      "spacing_ms": [
+        499.9899,
+        499.99625
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        340500,
+        342000
+      ],
+      "classified_probes_ms_us": [
+        [
+          340503.765675,
+          779.475
+        ],
+        [
+          341003.75755,
+          781.925
+        ],
+        [
+          341503.74675,
+          781.05
+        ]
+      ],
+      "spacing_ms": [
+        499.991875,
+        499.9892
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        360500,
+        362000
+      ],
+      "classified_probes_ms_us": [
+        [
+          360503.417425,
+          779.3
+        ],
+        [
+          361003.338975,
+          781.825
+        ],
+        [
+          361503.331,
+          781.15
+        ]
+      ],
+      "spacing_ms": [
+        499.92155,
+        499.992025
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        380500,
+        382000
+      ],
+      "classified_probes_ms_us": [
+        [
+          380502.933575,
+          779.475
+        ],
+        [
+          381002.9227,
+          781.95
+        ],
+        [
+          381502.919875,
+          780.6
+        ]
+      ],
+      "spacing_ms": [
+        499.989125,
+        499.997175
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        400500,
+        402000
+      ],
+      "classified_probes_ms_us": [
+        [
+          400502.5179,
+          779.5
+        ],
+        [
+          401002.505975,
+          782.0
+        ],
+        [
+          401502.4969,
+          781.15
+        ]
+      ],
+      "spacing_ms": [
+        499.988075,
+        499.990925
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        420500,
+        422000
+      ],
+      "classified_probes_ms_us": [
+        [
+          420516.868175,
+          762.0
+        ],
+        [
+          421016.9118,
+          780.7
+        ],
+        [
+          421516.847275,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.043625,
+        499.935475
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        440500,
+        442000
+      ],
+      "classified_probes_ms_us": [
+        [
+          440516.45055,
+          762.0
+        ],
+        [
+          441016.5031,
+          786.475
+        ],
+        [
+          441516.43885,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.05255,
+        499.93575
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        460500,
+        462000
+      ],
+      "classified_probes_ms_us": [
+        [
+          460516.03295,
+          762.0
+        ],
+        [
+          461016.07885,
+          780.575
+        ],
+        [
+          461516.013575,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.0459,
+        499.934725
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        480500,
+        482000
+      ],
+      "classified_probes_ms_us": [
+        [
+          480515.61625,
+          761.825
+        ],
+        [
+          481015.679775,
+          785.975
+        ],
+        [
+          481515.597425,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.063525,
+        499.91765
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        500500,
+        502000
+      ],
+      "classified_probes_ms_us": [
+        [
+          500515.20075,
+          762.0
+        ],
+        [
+          501015.25225,
+          786.325
+        ],
+        [
+          501515.1887,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.0515,
+        499.93645
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        520500,
+        522000
+      ],
+      "classified_probes_ms_us": [
+        [
+          520514.784225,
+          761.775
+        ],
+        [
+          521014.831425,
+          780.5
+        ],
+        [
+          521514.7653,
+          763.7
+        ]
+      ],
+      "spacing_ms": [
+        500.0472,
+        499.933875
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        540500,
+        542000
+      ],
+      "classified_probes_ms_us": [
+        [
+          540514.365875,
+          761.875
+        ],
+        [
+          541014.4131,
+          780.65
+        ],
+        [
+          541514.348675,
+          763.575
+        ]
+      ],
+      "spacing_ms": [
+        500.047225,
+        499.935575
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        560500,
+        562000
+      ],
+      "classified_probes_ms_us": [
+        [
+          560513.951525,
+          762.0
+        ],
+        [
+          561013.9997,
+          786.375
+        ],
+        [
+          561513.9397,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.048175,
+        499.94
+      ],
+      "short_segment_count": 72
+    },
+    {
+      "NACK_window_ms": [
+        580500,
+        582000
+      ],
+      "classified_probes_ms_us": [
+        [
+          580513.53455,
+          762.0
+        ],
+        [
+          581013.578775,
+          780.65
+        ],
+        [
+          581513.51565,
+          763.75
+        ]
+      ],
+      "spacing_ms": [
+        500.044225,
+        499.936875
+      ],
+      "short_segment_count": 72
+    }
+  ],
+  "spacing_ms": {
+    "n": 30,
+    "min": 499.91765,
+    "mean": 499.9893108333333,
+    "median": 499.991075,
+    "max": 500.063525,
+    "p95": 500.0520775
+  },
+  "classified_probe_width_us": {
+    "n": 45,
+    "min": 761.775,
+    "mean": 774.36,
+    "median": 779.5,
+    "max": 789.825,
+    "p95": 786.455
+  },
+  "short_segment_width_us": {
+    "n": 1080,
+    "min": 106.7,
+    "mean": 110.75331018518519,
+    "median": 109.5,
+    "max": 128.225,
+    "p95": 116.3
+  },
+  "hashes": {
+    "capture.vcd": "f04948b3da308e3665f025120ad97ee1185840bfd4c3b6914c90b285c4ea4bac",
+    "diagram.json": "6b8ad3046cbc0a2a860f37b1e61b9bbef2cf2e458fbec09f96f58de9786d1bef",
+    "firmware.elf": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+    "stage-fixture.chip.c": "3ff41f509a0f92edfcbfd6aa66dda5aedef119c0cdaa3f11d9e00eef2a658f4e",
+    "stage-fixture.chip.wasm": "74c409fb868d863fb476bb12166f66436a549117f0e22e4b3a522f921c122ebd"
+  },
+  "analyzer_sha256": "cbf0864840cfbeaf964ab2f328740ecfbcc39f46768ac7068701d2b8b9939d6f"
+}

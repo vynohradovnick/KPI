@@ -1,0 +1,85 @@
+{
+  "state": "verified",
+  "detail": "",
+  "mcu_start_ms": 19,
+  "mcu_end_ms": 155008,
+  "mcu_elapsed_ms": 154989,
+  "target_mcu_ms": 150000,
+  "status_count": 32,
+  "boot_lines_observed": 1,
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 41,
+  "rx_drops": 0,
+  "journal_records": 41,
+  "journal_records_matched": 41,
+  "journal_last": 41,
+  "initial_last": 0,
+  "journal_validation": true,
+  "events_acknowledged_at_log_header": 41,
+  "successful_events_after_log_snapshot": 0,
+  "memory_snapshots": [
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 920,
+      "elapsed_ms": 87,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 65033,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 125034,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 155070,
+      "ore": 0
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 15435,
+      "miss": 67,
+      "late_max_ms": 24,
+      "work_max_us": 30
+    },
+    {
+      "name": "ldr",
+      "n": 3101,
+      "miss": 0,
+      "late_max_ms": 19,
+      "work_max_us": 115
+    },
+    {
+      "name": "imu",
+      "n": 7752,
+      "miss": 0,
+      "late_max_ms": 13,
+      "work_max_us": 11042
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=10 avg_us=11 jitter_max_ms=24",
+    "detail=ldr min_us=73 avg_us=101 jitter_max_ms=19",
+    "detail=imu min_us=7568 avg_us=7570 jitter_max_ms=12"
+  ],
+  "queue_snapshots": [],
+  "os_snapshots": [],
+  "log_complete": true,
+  "elf_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+  "raw_sha256": "16670de78e52c76850e21e3a49878c81de76a793aa642feddb42b8aa9a567172",
+  "host_elapsed_s": 158.162414125
+}

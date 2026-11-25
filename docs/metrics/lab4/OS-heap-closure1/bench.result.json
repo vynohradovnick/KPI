@@ -1,0 +1,12 @@
+{
+  "mode": "heap",
+  "state": "fatal_observed",
+  "trials": [],
+  "host_elapsed_s": 1.045197667001048,
+  "commands": [],
+  "elf_sha256": "96caa3cc4d044b0dfd356c0f5344055a589e5bc29e01cad8ca29f4d0652e80dc",
+  "uart_sha256": "f2174b7dedc4fdf103a4c961979de173a32c4567dea9ba0a118fb3d49c340251",
+  "fatal": [
+    "heap exhausted"
+  ]
+}

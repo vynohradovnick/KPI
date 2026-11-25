@@ -1,0 +1,10 @@
+{
+  "mode": "starvation",
+  "state": "completed",
+  "trials": [],
+  "host_elapsed_s": 10.03388920800353,
+  "commands": [],
+  "elf_sha256": "44ecd45514feb4d040f41ab468d2d77a86b97ea8e955e8f1f7d187ba676cd97a",
+  "uart_sha256": "d27f32f26e98457f30b040781f6ce03e1d892d4fc4fdd3742e5c7a262462614e",
+  "fatal": []
+}

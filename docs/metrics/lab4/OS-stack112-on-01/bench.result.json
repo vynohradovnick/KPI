@@ -1,0 +1,12 @@
+{
+  "mode": "stack-on",
+  "state": "fatal_observed",
+  "trials": [],
+  "host_elapsed_s": 0.7883289579913253,
+  "commands": [],
+  "elf_sha256": "5bda856a356096fd2f782cac11aef64c75c4f9541e97e5c50cb0b6227f80d668",
+  "uart_sha256": "703a872587e351635e27f48d446eee2391f702654b60503b1ca6da298c7af9f0",
+  "fatal": [
+    "stack overflow"
+  ]
+}

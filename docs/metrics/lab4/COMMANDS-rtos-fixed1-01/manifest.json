@@ -1,0 +1,106 @@
+{
+  "run": "COMMANDS-rtos-fixed1-01",
+  "ELF_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+  "artifacts": [
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/uart.raw",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "a2faf06792febc7193a2be1376aa7dbf0fd07dcd252c739bd6cf80ccdba768b3",
+      "export_sha256": "a2faf06792febc7193a2be1376aa7dbf0fd07dcd252c739bd6cf80ccdba768b3",
+      "original_bytes": 5624,
+      "export_bytes": 5624
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/commands.jsonl",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/commands.jsonl",
+      "kind": "exact original bytes",
+      "original_sha256": "377daf1b55a15387e3a815838d103f98b00914a5ddae4b67ef71bbed7a9fca24",
+      "export_sha256": "377daf1b55a15387e3a815838d103f98b00914a5ddae4b67ef71bbed7a9fca24",
+      "original_bytes": 1940,
+      "export_bytes": 1940
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/scenario.json",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/scenario.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "5058d964a64f62b5f813a2f02d18594117afe408349771f323a0f6357bff93ed",
+      "export_sha256": "5058d964a64f62b5f813a2f02d18594117afe408349771f323a0f6357bff93ed",
+      "original_bytes": 830,
+      "export_bytes": 830
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/diagram.json",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/diagram.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "export_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "original_bytes": 2623,
+      "export_bytes": 2623
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/firmware.elf",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/firmware.elf",
+      "kind": "exact original bytes",
+      "original_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+      "export_sha256": "e1fd74253812424a34deb717d654cd4e0f500a1b73f21f9526cf75e4fa011015",
+      "original_bytes": 422024,
+      "export_bytes": 422024
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/firmware-erased.hex",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/firmware-erased.hex",
+      "kind": "exact original bytes",
+      "original_sha256": "96acff248a7b187c80be5f5934feef2efa3de82521819c063aea43aa40916268",
+      "export_sha256": "96acff248a7b187c80be5f5934feef2efa3de82521819c063aea43aa40916268",
+      "original_bytes": 80532,
+      "export_bytes": 80532
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/S2.result.json",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/S2.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "f6ef46574cd923de12f4b36d4f0a5679d644ff78e6a6ce65fdec23cec78434a8",
+      "export_sha256": "f6ef46574cd923de12f4b36d4f0a5679d644ff78e6a6ce65fdec23cec78434a8",
+      "original_bytes": 6387,
+      "export_bytes": 6387
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/commands-analysis.json",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/commands-analysis.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "de397ab52683c2417ef2c56f39b6e43ff8fcbd80862233c29c0e181b2d6f775f",
+      "export_sha256": "de397ab52683c2417ef2c56f39b6e43ff8fcbd80862233c29c0e181b2d6f775f",
+      "original_bytes": 770,
+      "export_bytes": 770
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/capture.vcd",
+      "file": "captures/lab4/COMMANDS-rtos-fixed1-01-capture.vcd.gz",
+      "kind": "gzip of exact original bytes",
+      "original_sha256": "7980e621eec3fc32b31b3d44ba5c3832ed36bf2eb546b35bb93be3d2bfa308f6",
+      "export_sha256": "f39b1b6b1be7c9cebe549b2c7eacf3fe0731ec7865c11abc35e090a60929c0a6",
+      "original_bytes": 2880248,
+      "export_bytes": 789894
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/reset-check/reset.result.json",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/reset-check/reset.result.json",
+      "kind": "measurement metadata; local absolute paths replaced with portable roots",
+      "original_sha256": "3efae905d9881335cb8cca58408466230ad9ef3ed93aaf8995105707f0e68774",
+      "export_sha256": "3efae905d9881335cb8cca58408466230ad9ef3ed93aaf8995105707f0e68774",
+      "original_bytes": 2657,
+      "export_bytes": 2657
+    },
+    {
+      "source_run_file": "COMMANDS-rtos-fixed1-01/reset-check/uart.raw",
+      "file": "metrics/lab4/COMMANDS-rtos-fixed1-01/reset-check/uart.raw",
+      "kind": "exact original bytes",
+      "original_sha256": "ebc0fbca0c9e8bf71fef768f82352dc28f0d2bcfbd427785e87517827473e63f",
+      "export_sha256": "ebc0fbca0c9e8bf71fef768f82352dc28f0d2bcfbd427785e87517827473e63f",
+      "original_bytes": 755,
+      "export_bytes": 755
+    }
+  ],
+  "scope": "Own StageCue run; original and exported SHA-256 retained. No claim transfers between binaries."
+}

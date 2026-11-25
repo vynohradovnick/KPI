@@ -1,0 +1,10 @@
+[wokwi]
+version = 1
+firmware = "firmware-erased.hex"
+elf = "firmware.elf"
+rfc2217ServerPort = 48504
+vcdFile = "capture.vcd"
+
+[[chip]]
+name = "stage-fixture"
+binary = "stage-fixture.chip.wasm"

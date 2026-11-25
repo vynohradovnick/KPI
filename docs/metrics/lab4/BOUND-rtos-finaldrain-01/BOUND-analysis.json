@@ -1,0 +1,129 @@
+{
+  "utc": "2026-11-25T13:21:11.966729+00:00",
+  "phases": [
+    {
+      "phase": 0,
+      "requested_host_rate_hz": 50,
+      "MCU_window_ms": [
+        24,
+        60024
+      ],
+      "observed_statuses": 3009,
+      "commands_sent": 2999,
+      "registered_RX_drop_start": 0,
+      "registered_RX_drop_end": 0,
+      "registered_RX_drop_increase": 0,
+      "first_status_ms": 24,
+      "last_status_ms": 60015
+    },
+    {
+      "phase": 1,
+      "requested_host_rate_hz": 100,
+      "MCU_window_ms": [
+        60024,
+        120024
+      ],
+      "observed_statuses": 3166,
+      "commands_sent": 6000,
+      "registered_RX_drop_start": 0,
+      "registered_RX_drop_end": 1435,
+      "registered_RX_drop_increase": 1435,
+      "first_status_ms": 60025,
+      "last_status_ms": 120018
+    },
+    {
+      "phase": 2,
+      "requested_host_rate_hz": 200,
+      "MCU_window_ms": [
+        120024,
+        180024
+      ],
+      "observed_statuses": 3052,
+      "commands_sent": 10272,
+      "registered_RX_drop_start": 1435,
+      "registered_RX_drop_end": 6113,
+      "registered_RX_drop_increase": 4678,
+      "first_status_ms": 120037,
+      "last_status_ms": 180019
+    },
+    {
+      "phase": 3,
+      "requested_host_rate_hz": 400,
+      "MCU_window_ms": [
+        180024,
+        240024
+      ],
+      "observed_statuses": 3050,
+      "commands_sent": 10209,
+      "registered_RX_drop_start": 6113,
+      "registered_RX_drop_end": 10378,
+      "registered_RX_drop_increase": 4265,
+      "first_status_ms": 180038,
+      "last_status_ms": 240020
+    },
+    {
+      "phase": 4,
+      "requested_host_rate_hz": 5,
+      "MCU_window_ms": [
+        240024,
+        300024
+      ],
+      "observed_statuses": 342,
+      "commands_sent": 300,
+      "registered_RX_drop_start": 10378,
+      "registered_RX_drop_end": 10378,
+      "registered_RX_drop_increase": 0,
+      "first_status_ms": 240039,
+      "last_status_ms": 299874
+    }
+  ],
+  "first_registered_overflow_status": {
+    "t_ms": 60723,
+    "mode": "wait",
+    "pir": "0",
+    "adc": 1000,
+    "med": "1000",
+    "dim": "0",
+    "imu": "ok",
+    "mount": "0",
+    "a_mg": "0,0,1000",
+    "log_err": 0,
+    "rx_drop": 4
+  },
+  "collector_verdict_preserved": "failed",
+  "registered_RX_drops": 10378,
+  "ORE_snapshots": [
+    0
+  ],
+  "journal_records_matched": 72,
+  "native_coverage_ms": 335102.2742,
+  "startup": {
+    "first_status": {
+      "t_ms": 24,
+      "mode": "wait",
+      "pir": "0",
+      "adc": 1000,
+      "med": "1000",
+      "dim": "0",
+      "imu": "stale",
+      "mount": "0",
+      "a_mg": "0,0,0",
+      "log_err": 0,
+      "rx_drop": 0
+    },
+    "first_published_IMU_ok_ms": 181,
+    "first_published_ADC_ms": 24,
+    "first_completed_ADC_pulse_native_ms": 10.617575,
+    "first_completed_PIR_work_pulse_native_ms": 10.45815,
+    "scope": "Published status and completed driver-bracket bounds from reset, not exact first conversion time. No new startup acceptance deadline."
+  },
+  "method": "Rate is the host send schedule, stage boundaries use latest received MCU status; transmission/service delay prevents treating it as an exact MCU arrival rate. Registered rx_drop excludes unread bytes flushed during resynchronization and is a lower bound on total loss. Phase counter increments can include delayed service from the preceding phase.",
+  "hashes": {
+    "uart.raw": "a90cadd3809d64189ca8ae61b903330a1ab10669178f8799c5d281576921d5e0",
+    "commands.jsonl": "fb71578cefe58adce8f8b15b897cc608b2a3ab4b548c613fe0eaad2b5abd9b18",
+    "capture.vcd": "a58b75d0b1393776ab2e9d11799b7e4024ab9f78aa27eb7d933d53b7ca936aa8",
+    "firmware.elf": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+    "scenario.json": "90dcb5a92e2b74d9a859578a34538814b12c686ec251a087d10fe062cffb9eb0"
+  },
+  "script_sha256": "640756170c922b3f7000409ef7758623f72355ed4c142d448a8e0a2c8045ca95"
+}

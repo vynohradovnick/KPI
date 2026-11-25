@@ -1,0 +1,10 @@
+{
+  "mode": "queue",
+  "state": "completed",
+  "trials": [],
+  "host_elapsed_s": 5.856660500008729,
+  "commands": [],
+  "elf_sha256": "5f87644be4c54563bba1815b6eb8f28b1109482a672481066ffee7d9b09dbec4",
+  "uart_sha256": "86190de104d193ef7847e6d363be913535ac8952da4235b65fb306a70b985a43",
+  "fatal": []
+}

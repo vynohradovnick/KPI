@@ -1,0 +1,51 @@
+{
+  "status": "verified",
+  "checks": {
+    "accounted": true,
+    "bounded_timeout": true,
+    "completed": true,
+    "no_fatal": true
+  },
+  "observations": {
+    "trials": [],
+    "fatal": [],
+    "queue": [
+      [
+        100,
+        4,
+        96,
+        1,
+        20
+      ]
+    ]
+  },
+  "mode": "queue",
+  "hashes": {
+    "uart": "86190de104d193ef7847e6d363be913535ac8952da4235b65fb306a70b985a43",
+    "analyzer": "fceb34a3426ef0ef6c968418427716cbcdac7f111e6b2e16dc5d65fd5817ee01",
+    "vcd": "7139b805df42e67e3b2069a6daf7190e338e8443f1e8d0a5d9d4f71f0a66a781"
+  },
+  "method": "native UART decode",
+  "RFC_validation": {
+    "status": "verified",
+    "checks": {
+      "accounted": true,
+      "bounded_timeout": true,
+      "completed": true,
+      "no_fatal": true
+    },
+    "observations": {
+      "trials": [],
+      "fatal": [],
+      "queue": [
+        [
+          100,
+          4,
+          96,
+          1,
+          20
+        ]
+      ]
+    }
+  }
+}

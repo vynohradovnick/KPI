@@ -1,0 +1,106 @@
+{
+  "state": "verified",
+  "detail": "",
+  "mcu_start_ms": 19,
+  "mcu_end_ms": 315008,
+  "mcu_elapsed_ms": 314989,
+  "target_mcu_ms": 310000,
+  "status_count": 64,
+  "boot_lines_observed": 1,
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 44,
+  "rx_drops": 0,
+  "journal_records": 44,
+  "journal_records_matched": 44,
+  "journal_last": 44,
+  "initial_last": 0,
+  "journal_validation": true,
+  "events_acknowledged_at_log_header": 44,
+  "successful_events_after_log_snapshot": 0,
+  "memory_snapshots": [
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 920,
+      "elapsed_ms": 74,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 65033,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 125037,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 185028,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 245029,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 305030,
+      "ore": 0
+    },
+    {
+      "c_arena": 1032,
+      "c_used": 1032,
+      "msp_used": 936,
+      "elapsed_ms": 315073,
+      "ore": 0
+    }
+  ],
+  "task_snapshots": [
+    {
+      "name": "pir",
+      "n": 31416,
+      "miss": 88,
+      "late_max_ms": 25,
+      "work_max_us": 16
+    },
+    {
+      "name": "ldr",
+      "n": 6301,
+      "miss": 0,
+      "late_max_ms": 19,
+      "work_max_us": 103
+    },
+    {
+      "name": "imu",
+      "n": 15752,
+      "miss": 0,
+      "late_max_ms": 12,
+      "work_max_us": 11042
+    }
+  ],
+  "task_details": [
+    "detail=pir min_us=11 avg_us=12 jitter_max_ms=25",
+    "detail=ldr min_us=73 avg_us=101 jitter_max_ms=19",
+    "detail=imu min_us=7568 avg_us=7573 jitter_max_ms=12"
+  ],
+  "queue_snapshots": [],
+  "os_snapshots": [],
+  "log_complete": true,
+  "elf_sha256": "03748fe349700cf9e085b2a4b590999fd20db39382fb899f10e19416df398e4c",
+  "raw_sha256": "7bf99dcbd96a78a9f68fd0f99c070ab627b9a08c52c0d0c74968ca8aa9339530",
+  "host_elapsed_s": 321.234614625
+}

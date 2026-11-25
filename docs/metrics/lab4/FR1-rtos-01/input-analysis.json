@@ -1,0 +1,1385 @@
+{
+  "capture_sha256": "16aec406385c96dff3b5913f8f21abce258e3db0cf57cec739be94fe0136641c",
+  "capture_end_ns": 633592538800,
+  "analysis_end_ns": 150000000000,
+  "kind": "basic",
+  "mount_pairs": [
+    {
+      "stim_ns": 1000000000,
+      "mount_ns": 1058314850,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 58.31485
+    },
+    {
+      "stim_ns": 5000000000,
+      "mount_ns": 5058233775,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": true,
+      "latency_ms": 58.233775
+    },
+    {
+      "stim_ns": 9000000000,
+      "mount_ns": 9058163700,
+      "suppressed_mode": false,
+      "mode_at_onset": "show",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 58.1637
+    },
+    {
+      "stim_ns": 13000000000,
+      "mount_ns": 13058067100,
+      "suppressed_mode": false,
+      "mode_at_onset": "show",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 58.0671
+    },
+    {
+      "stim_ns": 17000000000,
+      "mount_ns": 17057983775,
+      "suppressed_mode": false,
+      "mode_at_onset": "show",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.983775
+    },
+    {
+      "stim_ns": 21000000000,
+      "mount_ns": 21057900450,
+      "suppressed_mode": false,
+      "mode_at_onset": "show",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.90045
+    },
+    {
+      "stim_ns": 25000000000,
+      "mount_ns": 25057817125,
+      "suppressed_mode": false,
+      "mode_at_onset": "show",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.817125
+    },
+    {
+      "stim_ns": 29000000000,
+      "mount_ns": 29057731525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.731525
+    },
+    {
+      "stim_ns": 33000000000,
+      "mount_ns": 33057648200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.6482
+    },
+    {
+      "stim_ns": 37000000000,
+      "mount_ns": 37057564875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.564875
+    },
+    {
+      "stim_ns": 41000000000,
+      "mount_ns": 41057481525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.481525
+    },
+    {
+      "stim_ns": 45000000000,
+      "mount_ns": 45057398200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.3982
+    },
+    {
+      "stim_ns": 49000000000,
+      "mount_ns": 49057314850,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.31485
+    },
+    {
+      "stim_ns": 53000000000,
+      "mount_ns": 53057232275,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.232275
+    },
+    {
+      "stim_ns": 57000000000,
+      "mount_ns": 57057148200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.1482
+    },
+    {
+      "stim_ns": 61000000000,
+      "mount_ns": 61057064850,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 57.06485
+    },
+    {
+      "stim_ns": 65000000000,
+      "mount_ns": 65060437250,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 60.43725
+    },
+    {
+      "stim_ns": 69000000000,
+      "mount_ns": 69056898200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.8982
+    },
+    {
+      "stim_ns": 73000000000,
+      "mount_ns": 73056814850,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.81485
+    },
+    {
+      "stim_ns": 77000000000,
+      "mount_ns": 77056731525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.731525
+    },
+    {
+      "stim_ns": 81000000000,
+      "mount_ns": 81056648200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.6482
+    },
+    {
+      "stim_ns": 85000000000,
+      "mount_ns": 85056564875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.564875
+    },
+    {
+      "stim_ns": 89000000000,
+      "mount_ns": 89056481525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.481525
+    },
+    {
+      "stim_ns": 93000000000,
+      "mount_ns": 93056398200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.3982
+    },
+    {
+      "stim_ns": 97000000000,
+      "mount_ns": 97056314875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.314875
+    },
+    {
+      "stim_ns": 101000000000,
+      "mount_ns": 101056231525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.231525
+    },
+    {
+      "stim_ns": 105000000000,
+      "mount_ns": 105056148200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.1482
+    },
+    {
+      "stim_ns": 109000000000,
+      "mount_ns": 109056064875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 56.064875
+    },
+    {
+      "stim_ns": 113000000000,
+      "mount_ns": 113055981525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.981525
+    },
+    {
+      "stim_ns": 117000000000,
+      "mount_ns": 117055898950,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.89895
+    },
+    {
+      "stim_ns": 121000000000,
+      "mount_ns": 121055814875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.814875
+    },
+    {
+      "stim_ns": 125000000000,
+      "mount_ns": 125055731525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.731525
+    },
+    {
+      "stim_ns": 129000000000,
+      "mount_ns": 129055648200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.6482
+    },
+    {
+      "stim_ns": 133000000000,
+      "mount_ns": 133055564875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.564875
+    },
+    {
+      "stim_ns": 137000000000,
+      "mount_ns": 137055481525,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.481525
+    },
+    {
+      "stim_ns": 141000000000,
+      "mount_ns": 141055398200,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.3982
+    },
+    {
+      "stim_ns": 145000000000,
+      "mount_ns": 145055314875,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.314875
+    },
+    {
+      "stim_ns": 149000000000,
+      "mount_ns": 149055231500,
+      "suppressed_mode": false,
+      "mode_at_onset": "wait",
+      "IMU_unavailable": false,
+      "near_mode_transition_exclude_mode_count": false,
+      "latency_ms": 55.2315
+    }
+  ],
+  "mount_latency_ms": {
+    "n": 38,
+    "min": 55.2315,
+    "mean": 56.864879605263155,
+    "median": 56.7731875,
+    "max": 60.43725,
+    "p95": 58.24593625000001
+  },
+  "missing_eligible_mount": 0,
+  "unexpected_mount_during_suppressed_stimulus": 0,
+  "MCU_to_VCD_offset_ns": 5259600,
+  "offset_observations_ns": [
+    5259600
+  ],
+  "offset_scope": "mode eligibility only; latency uses independent stimulus/output pins; state timestamps may precede application by IMU read time",
+  "events": [
+    {
+      "kind": 4,
+      "mcu_ms": 1043,
+      "stored": 1,
+      "UART_end_ns": 1064728315
+    },
+    {
+      "kind": 1,
+      "mcu_ms": 5013,
+      "stored": 1,
+      "UART_end_ns": 5024814040
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 5043,
+      "stored": 1,
+      "UART_end_ns": 5065263040
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 9043,
+      "stored": 1,
+      "UART_end_ns": 9065453140
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 13043,
+      "stored": 1,
+      "UART_end_ns": 13065726915
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 17043,
+      "stored": 1,
+      "UART_end_ns": 17065942090
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 21043,
+      "stored": 1,
+      "UART_end_ns": 21066123265
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 25043,
+      "stored": 1,
+      "UART_end_ns": 25066329415
+    },
+    {
+      "kind": 2,
+      "mcu_ms": 27013,
+      "stored": 1,
+      "UART_end_ns": 27026435565
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 29043,
+      "stored": 1,
+      "UART_end_ns": 29066836815
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 33043,
+      "stored": 1,
+      "UART_end_ns": 33067016740
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 37043,
+      "stored": 1,
+      "UART_end_ns": 37067221390
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 41043,
+      "stored": 1,
+      "UART_end_ns": 41075567015
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 45043,
+      "stored": 1,
+      "UART_end_ns": 45075730490
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 49043,
+      "stored": 1,
+      "UART_end_ns": 49075926590
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 53043,
+      "stored": 1,
+      "UART_end_ns": 53076136815
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 57043,
+      "stored": 1,
+      "UART_end_ns": 57076508065
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 61043,
+      "stored": 1,
+      "UART_end_ns": 61076696340
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 65043,
+      "stored": 1,
+      "UART_end_ns": 65176575465
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 69043,
+      "stored": 1,
+      "UART_end_ns": 69077204290
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 73043,
+      "stored": 1,
+      "UART_end_ns": 73077556265
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 77043,
+      "stored": 1,
+      "UART_end_ns": 77077778115
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 81043,
+      "stored": 1,
+      "UART_end_ns": 81078096990
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 85043,
+      "stored": 1,
+      "UART_end_ns": 85078306415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 89043,
+      "stored": 1,
+      "UART_end_ns": 89078509340
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 93043,
+      "stored": 1,
+      "UART_end_ns": 93078731965
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 97043,
+      "stored": 1,
+      "UART_end_ns": 97078882390
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 101043,
+      "stored": 1,
+      "UART_end_ns": 101079173315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 105043,
+      "stored": 1,
+      "UART_end_ns": 105079271665
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 109043,
+      "stored": 1,
+      "UART_end_ns": 109079610015
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 113043,
+      "stored": 1,
+      "UART_end_ns": 113079802665
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 117043,
+      "stored": 1,
+      "UART_end_ns": 117080014065
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 121043,
+      "stored": 1,
+      "UART_end_ns": 121080197240
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 125043,
+      "stored": 1,
+      "UART_end_ns": 125182667940
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 129043,
+      "stored": 1,
+      "UART_end_ns": 129080588315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 133043,
+      "stored": 1,
+      "UART_end_ns": 133080790715
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 137043,
+      "stored": 1,
+      "UART_end_ns": 137080982140
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 141043,
+      "stored": 1,
+      "UART_end_ns": 141081175790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 145043,
+      "stored": 1,
+      "UART_end_ns": 145081403090
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 149043,
+      "stored": 1,
+      "UART_end_ns": 149081590865
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 153043,
+      "stored": 1,
+      "UART_end_ns": 153081774540
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 157043,
+      "stored": 1,
+      "UART_end_ns": 157081969940
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 161043,
+      "stored": 1,
+      "UART_end_ns": 161082176340
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 165043,
+      "stored": 1,
+      "UART_end_ns": 165082368015
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 169043,
+      "stored": 1,
+      "UART_end_ns": 169082570415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 173043,
+      "stored": 1,
+      "UART_end_ns": 173082783215
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 177043,
+      "stored": 1,
+      "UART_end_ns": 177082947590
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 181043,
+      "stored": 1,
+      "UART_end_ns": 181083144940
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 185043,
+      "stored": 1,
+      "UART_end_ns": 185083366540
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 189043,
+      "stored": 1,
+      "UART_end_ns": 189083603965
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 193043,
+      "stored": 1,
+      "UART_end_ns": 193083763140
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 197043,
+      "stored": 1,
+      "UART_end_ns": 197083947290
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 201043,
+      "stored": 1,
+      "UART_end_ns": 201092199265
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 205043,
+      "stored": 1,
+      "UART_end_ns": 205092388640
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 209043,
+      "stored": 1,
+      "UART_end_ns": 209092582990
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 213043,
+      "stored": 1,
+      "UART_end_ns": 213092814115
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 217043,
+      "stored": 1,
+      "UART_end_ns": 217093146290
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 221043,
+      "stored": 1,
+      "UART_end_ns": 221093375740
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 225043,
+      "stored": 1,
+      "UART_end_ns": 225093805365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 229043,
+      "stored": 1,
+      "UART_end_ns": 229094026240
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 233043,
+      "stored": 1,
+      "UART_end_ns": 233094203590
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 237043,
+      "stored": 1,
+      "UART_end_ns": 237094383315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 241043,
+      "stored": 1,
+      "UART_end_ns": 241094651140
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 245043,
+      "stored": 1,
+      "UART_end_ns": 245094969565
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 249043,
+      "stored": 1,
+      "UART_end_ns": 249095191340
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 253043,
+      "stored": 1,
+      "UART_end_ns": 253095363865
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 257043,
+      "stored": 1,
+      "UART_end_ns": 257095551790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 261043,
+      "stored": 1,
+      "UART_end_ns": 261095747440
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 265043,
+      "stored": 1,
+      "UART_end_ns": 265095990915
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 269043,
+      "stored": 1,
+      "UART_end_ns": 269096160765
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 273043,
+      "stored": 1,
+      "UART_end_ns": 273096338415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 277043,
+      "stored": 1,
+      "UART_end_ns": 277096633465
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 281043,
+      "stored": 1,
+      "UART_end_ns": 281096759465
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 285043,
+      "stored": 1,
+      "UART_end_ns": 285096959415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 289043,
+      "stored": 1,
+      "UART_end_ns": 289097164540
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 293043,
+      "stored": 1,
+      "UART_end_ns": 293097361965
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 297043,
+      "stored": 1,
+      "UART_end_ns": 297097544390
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 301043,
+      "stored": 1,
+      "UART_end_ns": 301097723290
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 305043,
+      "stored": 1,
+      "UART_end_ns": 305097942190
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 309043,
+      "stored": 1,
+      "UART_end_ns": 309098147590
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 313043,
+      "stored": 1,
+      "UART_end_ns": 313098333840
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 317043,
+      "stored": 1,
+      "UART_end_ns": 317098539165
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 321043,
+      "stored": 1,
+      "UART_end_ns": 321098742090
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 325043,
+      "stored": 1,
+      "UART_end_ns": 325098927765
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 329043,
+      "stored": 1,
+      "UART_end_ns": 329099112665
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 333043,
+      "stored": 1,
+      "UART_end_ns": 333099315815
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 337043,
+      "stored": 1,
+      "UART_end_ns": 337099520740
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 341043,
+      "stored": 1,
+      "UART_end_ns": 341099714415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 345043,
+      "stored": 1,
+      "UART_end_ns": 345099916565
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 349043,
+      "stored": 1,
+      "UART_end_ns": 349100124365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 353043,
+      "stored": 1,
+      "UART_end_ns": 353100292765
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 357043,
+      "stored": 1,
+      "UART_end_ns": 357100492315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 361043,
+      "stored": 1,
+      "UART_end_ns": 361108982115
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 365043,
+      "stored": 1,
+      "UART_end_ns": 365109197740
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 369043,
+      "stored": 1,
+      "UART_end_ns": 369109381865
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 373043,
+      "stored": 1,
+      "UART_end_ns": 373109571715
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 377043,
+      "stored": 1,
+      "UART_end_ns": 377109843490
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 381043,
+      "stored": 1,
+      "UART_end_ns": 381110157365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 385043,
+      "stored": 1,
+      "UART_end_ns": 385110707890
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 389043,
+      "stored": 1,
+      "UART_end_ns": 389110912415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 393043,
+      "stored": 1,
+      "UART_end_ns": 393111086265
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 397043,
+      "stored": 1,
+      "UART_end_ns": 397111289215
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 401043,
+      "stored": 1,
+      "UART_end_ns": 401111497315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 405043,
+      "stored": 1,
+      "UART_end_ns": 405111842865
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 409043,
+      "stored": 1,
+      "UART_end_ns": 409112030190
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 413043,
+      "stored": 1,
+      "UART_end_ns": 413112268940
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 417043,
+      "stored": 1,
+      "UART_end_ns": 417112418165
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 421043,
+      "stored": 1,
+      "UART_end_ns": 421112627815
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 425043,
+      "stored": 1,
+      "UART_end_ns": 425112895615
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 429043,
+      "stored": 1,
+      "UART_end_ns": 429113024315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 433043,
+      "stored": 1,
+      "UART_end_ns": 433113233165
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 437043,
+      "stored": 1,
+      "UART_end_ns": 437113438065
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 441043,
+      "stored": 1,
+      "UART_end_ns": 441113630490
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 445043,
+      "stored": 1,
+      "UART_end_ns": 445113838640
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 449043,
+      "stored": 1,
+      "UART_end_ns": 449114040440
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 453043,
+      "stored": 1,
+      "UART_end_ns": 453114208715
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 457043,
+      "stored": 1,
+      "UART_end_ns": 457114408390
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 461043,
+      "stored": 1,
+      "UART_end_ns": 461114624790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 465043,
+      "stored": 1,
+      "UART_end_ns": 465114828790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 469043,
+      "stored": 1,
+      "UART_end_ns": 469115012865
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 473043,
+      "stored": 1,
+      "UART_end_ns": 473115196790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 477043,
+      "stored": 1,
+      "UART_end_ns": 477115401190
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 481043,
+      "stored": 1,
+      "UART_end_ns": 481115597840
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 485063,
+      "stored": 1,
+      "UART_end_ns": 485135479840
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 489063,
+      "stored": 1,
+      "UART_end_ns": 489135684765
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 493063,
+      "stored": 1,
+      "UART_end_ns": 493135872915
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 497063,
+      "stored": 1,
+      "UART_end_ns": 497136084065
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 501063,
+      "stored": 1,
+      "UART_end_ns": 501136267490
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 505063,
+      "stored": 1,
+      "UART_end_ns": 505136465915
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 509063,
+      "stored": 1,
+      "UART_end_ns": 509136669365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 513063,
+      "stored": 1,
+      "UART_end_ns": 513136855715
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 517063,
+      "stored": 1,
+      "UART_end_ns": 517137055140
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 521063,
+      "stored": 1,
+      "UART_end_ns": 521137256790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 525063,
+      "stored": 1,
+      "UART_end_ns": 525145526915
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 529063,
+      "stored": 1,
+      "UART_end_ns": 529145671140
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 533063,
+      "stored": 1,
+      "UART_end_ns": 533145865515
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 537063,
+      "stored": 1,
+      "UART_end_ns": 537146104765
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 541063,
+      "stored": 1,
+      "UART_end_ns": 541146478690
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 545063,
+      "stored": 1,
+      "UART_end_ns": 545146636365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 549063,
+      "stored": 1,
+      "UART_end_ns": 549147334290
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 553063,
+      "stored": 1,
+      "UART_end_ns": 553147582165
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 557063,
+      "stored": 1,
+      "UART_end_ns": 557147781940
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 561063,
+      "stored": 1,
+      "UART_end_ns": 561147972390
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 565063,
+      "stored": 1,
+      "UART_end_ns": 565148311315
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 569063,
+      "stored": 1,
+      "UART_end_ns": 569148516415
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 573063,
+      "stored": 1,
+      "UART_end_ns": 573148680365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 577063,
+      "stored": 1,
+      "UART_end_ns": 577148906540
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 581063,
+      "stored": 1,
+      "UART_end_ns": 581149079740
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 585063,
+      "stored": 1,
+      "UART_end_ns": 585149323515
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 589063,
+      "stored": 1,
+      "UART_end_ns": 589149454365
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 593063,
+      "stored": 1,
+      "UART_end_ns": 593149694440
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 597063,
+      "stored": 1,
+      "UART_end_ns": 597149985040
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 601063,
+      "stored": 1,
+      "UART_end_ns": 601150096065
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 605063,
+      "stored": 1,
+      "UART_end_ns": 605150299265
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 609063,
+      "stored": 1,
+      "UART_end_ns": 609150496640
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 613063,
+      "stored": 1,
+      "UART_end_ns": 613150701565
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 617063,
+      "stored": 1,
+      "UART_end_ns": 617150879490
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 621063,
+      "stored": 1,
+      "UART_end_ns": 621151058640
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 625063,
+      "stored": 1,
+      "UART_end_ns": 625151276790
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 629063,
+      "stored": 1,
+      "UART_end_ns": 629151479190
+    },
+    {
+      "kind": 4,
+      "mcu_ms": 633063,
+      "stored": 1,
+      "UART_end_ns": 633151684365
+    }
+  ],
+  "mount_latency_by_mode_ms": {
+    "wait": {
+      "n": 32,
+      "min": 55.2315,
+      "mean": 56.646859375,
+      "median": 56.5232,
+      "max": 60.43725,
+      "p95": 57.99402125
+    },
+    "show": {
+      "n": 5,
+      "min": 57.817125,
+      "mean": 57.98643,
+      "median": 57.983775,
+      "max": 58.1637,
+      "p95": 58.14438
+    }
+  },
+  "basic": {
+    "short_PIR_ignored": true,
+    "qualified_PIR_sample2_ns": [
+      5018076600,
+      10017972450,
+      12017930775
+    ],
+    "expected_end_from_last_sample_ns": 27017930775,
+    "observed_LED_end_ns": 27017805025,
+    "end_minus_last_qualification_ms": 14999.87425,
+    "held_high_does_not_extend": true,
+    "spike_ADC_reads_ns": [
+      14008060575
+    ],
+    "spike_LED_remains_on": true,
+    "hysteresis_dim_halfperiod_ms": {
+      "n": 3,
+      "min": 249.94405,
+      "mean": 249.944375,
+      "median": 249.944525,
+      "max": 249.94455,
+      "p95": 249.9445475
+    },
+    "bright_recovery_steady": true,
+    "bright_recovery_and_mount_overlap": true,
+    "ADC_period_ms": {
+      "n": 2999,
+      "min": 46.44285,
+      "mean": 49.99900710236746,
+      "median": 50.0367,
+      "max": 53.551425,
+      "p95": 50.05145
+    }
+  }
+}

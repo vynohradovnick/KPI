@@ -1,0 +1,241 @@
+{
+  "capture_end_ns": 2089061028725,
+  "analysis_window_ns": [
+    0,
+    590000000000
+  ],
+  "capture_sha256": "fa7850813355eba11007f0cd5d97c7d27ad357a4fdba5c545f045071c391c2ff",
+  "rising_edges": {
+    "D0": 3137,
+    "D1": 169946,
+    "D2": 0,
+    "D3": 0,
+    "D4": 105,
+    "D6": 209
+  },
+  "pir_led_ms": {
+    "n": 30,
+    "min": 10.381325,
+    "mean": 15.575585,
+    "median": 16.193550000000002,
+    "max": 19.92245,
+    "p95": 19.3182825
+  },
+  "missing_eligible_led": 0,
+  "pairs": [
+    {
+      "pir_ns": 1250000000,
+      "led_ns": 1268297975,
+      "latency_ms": 18.297975,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 21250000000,
+      "led_ns": 21267881325,
+      "latency_ms": 17.881325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 41250000000,
+      "led_ns": 41267464650,
+      "latency_ms": 17.46465,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 61250000000,
+      "led_ns": 61267047975,
+      "latency_ms": 17.047975,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 81250000000,
+      "led_ns": 81266631325,
+      "latency_ms": 16.631325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 101250000000,
+      "led_ns": 101266214650,
+      "latency_ms": 16.21465,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 121250000000,
+      "led_ns": 121265798000,
+      "latency_ms": 15.798,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 141250000000,
+      "led_ns": 141265381325,
+      "latency_ms": 15.381325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 161250000000,
+      "led_ns": 161264964650,
+      "latency_ms": 14.96465,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 181250000000,
+      "led_ns": 181264547975,
+      "latency_ms": 14.547975,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 201250000000,
+      "led_ns": 201264131325,
+      "latency_ms": 14.131325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 221250000000,
+      "led_ns": 221263714650,
+      "latency_ms": 13.71465,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 241250000000,
+      "led_ns": 241263297975,
+      "latency_ms": 13.297975,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 261250000000,
+      "led_ns": 261262881325,
+      "latency_ms": 12.881325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 281250000000,
+      "led_ns": 281262464650,
+      "latency_ms": 12.46465,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 301250000000,
+      "led_ns": 301262047975,
+      "latency_ms": 12.047975,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 321250000000,
+      "led_ns": 321261631325,
+      "latency_ms": 11.631325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 341250000000,
+      "led_ns": 341261214650,
+      "latency_ms": 11.21465,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 361250000000,
+      "led_ns": 361260798000,
+      "latency_ms": 10.798,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 381250000000,
+      "led_ns": 381260381325,
+      "latency_ms": 10.381325,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 401250000000,
+      "led_ns": 401269922450,
+      "latency_ms": 19.92245,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 421250000000,
+      "led_ns": 421269505775,
+      "latency_ms": 19.505775,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 441250000000,
+      "led_ns": 441269089125,
+      "latency_ms": 19.089125,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 461250000000,
+      "led_ns": 461268672450,
+      "latency_ms": 18.67245,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 481250000000,
+      "led_ns": 481268255775,
+      "latency_ms": 18.255775,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 501250000000,
+      "led_ns": 501267839125,
+      "latency_ms": 17.839125,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 521250000000,
+      "led_ns": 521267422450,
+      "latency_ms": 17.42245,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 541250000000,
+      "led_ns": 541267005775,
+      "latency_ms": 17.005775,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 561250000000,
+      "led_ns": 561266589125,
+      "latency_ms": 16.589125,
+      "during_flash": false
+    },
+    {
+      "pir_ns": 581250000000,
+      "led_ns": 581266172450,
+      "latency_ms": 16.17245,
+      "during_flash": false
+    }
+  ],
+  "flash_us": {
+    "n": 59,
+    "min": 3439.925,
+    "mean": 15804.34533898305,
+    "median": 19809.75,
+    "max": 28117.425,
+    "p95": 27108.6225
+  },
+  "task_metrics": [
+    {
+      "name": "pir",
+      "n": "59505",
+      "miss": "0",
+      "late_max_ms": "5",
+      "work_max_us": "222"
+    },
+    {
+      "name": "ldr",
+      "n": "11901",
+      "miss": "0",
+      "late_max_ms": "5",
+      "work_max_us": "131"
+    },
+    {
+      "name": "imu",
+      "n": "29753",
+      "miss": "0",
+      "late_max_ms": "1",
+      "work_max_us": "11523"
+    }
+  ],
+  "decoded_uart_lines": 773,
+  "adc_period_ms": null,
+  "categories": null
+}
