@@ -29,7 +29,7 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-RTOS ?= 1
+RTOS ?= 0
 BUILD_DIR = $(if $(filter 1,$(RTOS)),build-rtos,build-lab3)
 
 ######################################

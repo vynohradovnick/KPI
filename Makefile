@@ -1,4 +1,4 @@
-RTOS ?= 1
+RTOS ?= 0
 IMAGE ?= stagecue-stm32-build:local
 PYTHON ?= python3
 
