@@ -1,0 +1,611 @@
+{
+  "run": "runs/QP1-inversion-02",
+  "sha256": {
+    "diagram.json": "0b1860552d2a14f5b556b0381b8c142346d0827b69b2c5b036a4af70183576b0",
+    "firmware-seeded.hex": "1624695191a1ac13a1300af00573f8b4e629406a83f87ab8bd4ea5b11885a351",
+    "firmware.elf": "9ddd4fe66900c7155613e67153248793a97c529902ed2181e5ef52bfa7ca96fb",
+    "wokwi.toml": "338d72313bd4d29692c9b229757529085a6463cb8152a38e46fe67ac621020a2",
+    "uart.raw": "0be5ee3416ea95b24e64256f211c9d1df91b0148d9247e42951b22e8bd6bdd66",
+    "capture.vcd": "81e59ecd713c06783e9ac9263b6500c3547c8e9b3f97bded773a1da2613dc202"
+  },
+  "capture_end_ns": 10058337350,
+  "native_boots": 1,
+  "uart_rows_identical": true,
+  "rfc_rows": 20,
+  "native_rows": 20,
+  "native_fatal": [
+    [
+      9625840590,
+      "FATAL QP module=qf_port id=630"
+    ]
+  ],
+  "native_fatal_queue_snapshot": null,
+  "collector_failure": null,
+  "configured_iterations": {
+    "Logger_iterations": null,
+    "middle_iterations": null
+  },
+  "release_spacing_ms_in_complete_rounds": {
+    "n": 18,
+    "min": 19.999575,
+    "mean": 19.999583333333334,
+    "median": 19.999575,
+    "max": 19.9996,
+    "p95": 19.9996
+  },
+  "target_rounds_per_mode": 30,
+  "inversion_collection_complete": false,
+  "scope": "Flash priority-inversion diagnostic. Closed D6/D7 pulses measure task selection, including interrupt time while selected. A pin held high at the fatal stop does not establish continued execution. Full S3 has separate inputs.",
+  "modes": {
+    "A": {
+      "complete_rounds": 1,
+      "dispatch_delay_ms": {
+        "n": 10,
+        "min": 0.18875,
+        "mean": 0.212425,
+        "median": 0.189,
+        "max": 0.251,
+        "p95": 0.25066249999999995
+      },
+      "dispatch_to_reply_ms": {
+        "n": 10,
+        "min": 0.673,
+        "mean": 0.673325,
+        "median": 0.67325,
+        "max": 0.67375,
+        "p95": 0.67375
+      },
+      "release_to_reply_ms": {
+        "n": 10,
+        "min": 0.86175,
+        "mean": 0.88575,
+        "median": 0.862375,
+        "max": 0.92475,
+        "p95": 0.9244125
+      },
+      "reply_interval_absolute_jitter_ms": {
+        "n": 9,
+        "min": 7.499999999893703e-05,
+        "mean": 0.01313888888888886,
+        "median": 0.0006750000000010914,
+        "max": 0.06184999999999974,
+        "p95": 0.057869999999999776
+      },
+      "issued": 20,
+      "replies": 11,
+      "completed_after_next_period": 0,
+      "sensor_queue_peak": 1,
+      "cue_selected_ms_in_window": {
+        "n": 1,
+        "min": 206.08685,
+        "mean": 206.08685,
+        "median": 206.08685,
+        "max": 206.08685,
+        "p95": 206.08685
+      },
+      "logger_selected_ms_in_window": {
+        "n": 1,
+        "min": 1.77545,
+        "mean": 1.77545,
+        "median": 1.77545,
+        "max": 1.77545,
+        "p95": 1.77545
+      }
+    },
+    "M": {
+      "complete_rounds": 1,
+      "dispatch_delay_ms": {
+        "n": 10,
+        "min": 0.24525,
+        "mean": 17.3910825,
+        "median": 10.1980375,
+        "max": 60.518175,
+        "p95": 51.798615
+      },
+      "dispatch_to_reply_ms": {
+        "n": 10,
+        "min": 0.33625,
+        "mean": 8.3092825,
+        "median": 0.33625,
+        "max": 79.969575,
+        "p95": 44.17789125
+      },
+      "release_to_reply_ms": {
+        "n": 10,
+        "min": 1.534475,
+        "mean": 25.700365,
+        "median": 18.833625,
+        "max": 80.214825,
+        "p95": 71.502645
+      },
+      "reply_interval_absolute_jitter_ms": {
+        "n": 9,
+        "min": 2.901,
+        "mean": 15.166955555555555,
+        "median": 19.345,
+        "max": 24.018324999999997,
+        "p95": 22.211194999999996
+      },
+      "issued": 10,
+      "replies": 10,
+      "completed_after_next_period": 5,
+      "sensor_queue_peak": 6,
+      "cue_selected_ms_in_window": {
+        "n": 1,
+        "min": 197.63025,
+        "mean": 197.63025,
+        "median": 197.63025,
+        "max": 197.63025,
+        "p95": 197.63025
+      },
+      "logger_selected_ms_in_window": {
+        "n": 1,
+        "min": 80.66105,
+        "mean": 80.66105,
+        "median": 80.66105,
+        "max": 80.66105,
+        "p95": 80.66105
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "mode": "A",
+      "native_rows": 10,
+      "complete": true,
+      "release_count": 10,
+      "dispatch_count": 10,
+      "reply_count": 10,
+      "release_attempts_ns": [
+        1006475675,
+        1026475275,
+        1046474850,
+        1066474425,
+        1086474025,
+        1106473600,
+        1126473175,
+        1146472775,
+        1166472350,
+        1186471925
+      ],
+      "releases_ns": [
+        1006475675,
+        1026475275,
+        1046474850,
+        1066474425,
+        1086474025,
+        1106473600,
+        1126473175,
+        1146472775,
+        1166472350,
+        1186471925
+      ],
+      "dispatches_ns": [
+        1006715925,
+        1026664025,
+        1046663600,
+        1066663675,
+        1086662775,
+        1106662350,
+        1126661925,
+        1146723025,
+        1166723350,
+        1186721675
+      ],
+      "replies_ns": [
+        1007388925,
+        1027337025,
+        1047336600,
+        1067336675,
+        1087336525,
+        1107335850,
+        1127334925,
+        1147396775,
+        1167397100,
+        1187395175
+      ],
+      "first_release_ns": 1006475675,
+      "last_release_ns": 1186471925,
+      "last_dispatch_ns": 1186721675,
+      "release_periods_ms": [
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575
+      ],
+      "reply_periods_ms": [
+        19.9481,
+        19.999575,
+        20.000075,
+        19.99985,
+        19.999325,
+        19.999075,
+        20.06185,
+        20.000325,
+        19.998075
+      ],
+      "adc_starts_in_window": 80,
+      "window_ns": [
+        1001475675,
+        5001475675
+      ],
+      "flash_spans_ns": [
+        [
+          1004736975,
+          1130234125
+        ]
+      ],
+      "cue_selected_ms_in_window": 206.08685,
+      "logger_selected_ms_in_window": 1.77545,
+      "records": [
+        {
+          "sample": 1,
+          "release_ns": 1006475675,
+          "dispatch_ns": 1006715925,
+          "reply_ns": 1007388925,
+          "dispatch_delay_ms": 0.24025,
+          "dispatch_to_reply_ms": 0.673,
+          "release_to_reply_ms": 0.91325,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 2,
+          "release_ns": 1026475275,
+          "dispatch_ns": 1026664025,
+          "reply_ns": 1027337025,
+          "dispatch_delay_ms": 0.18875,
+          "dispatch_to_reply_ms": 0.673,
+          "release_to_reply_ms": 0.86175,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 3,
+          "release_ns": 1046474850,
+          "dispatch_ns": 1046663600,
+          "reply_ns": 1047336600,
+          "dispatch_delay_ms": 0.18875,
+          "dispatch_to_reply_ms": 0.673,
+          "release_to_reply_ms": 0.86175,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 4,
+          "release_ns": 1066474425,
+          "dispatch_ns": 1066663675,
+          "reply_ns": 1067336675,
+          "dispatch_delay_ms": 0.18925,
+          "dispatch_to_reply_ms": 0.673,
+          "release_to_reply_ms": 0.86225,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 5,
+          "release_ns": 1086474025,
+          "dispatch_ns": 1086662775,
+          "reply_ns": 1087336525,
+          "dispatch_delay_ms": 0.18875,
+          "dispatch_to_reply_ms": 0.67375,
+          "release_to_reply_ms": 0.8625,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 6,
+          "release_ns": 1106473600,
+          "dispatch_ns": 1106662350,
+          "reply_ns": 1107335850,
+          "dispatch_delay_ms": 0.18875,
+          "dispatch_to_reply_ms": 0.6735,
+          "release_to_reply_ms": 0.86225,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 7,
+          "release_ns": 1126473175,
+          "dispatch_ns": 1126661925,
+          "reply_ns": 1127334925,
+          "dispatch_delay_ms": 0.18875,
+          "dispatch_to_reply_ms": 0.673,
+          "release_to_reply_ms": 0.86175,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 8,
+          "release_ns": 1146472775,
+          "dispatch_ns": 1146723025,
+          "reply_ns": 1147396775,
+          "dispatch_delay_ms": 0.25025,
+          "dispatch_to_reply_ms": 0.67375,
+          "release_to_reply_ms": 0.924,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 9,
+          "release_ns": 1166472350,
+          "dispatch_ns": 1166723350,
+          "reply_ns": 1167397100,
+          "dispatch_delay_ms": 0.251,
+          "dispatch_to_reply_ms": 0.67375,
+          "release_to_reply_ms": 0.92475,
+          "sensor_queue_peak_so_far": 1
+        },
+        {
+          "sample": 10,
+          "release_ns": 1186471925,
+          "dispatch_ns": 1186721675,
+          "reply_ns": 1187395175,
+          "dispatch_delay_ms": 0.24975,
+          "dispatch_to_reply_ms": 0.6735,
+          "release_to_reply_ms": 0.92325,
+          "sensor_queue_peak_so_far": 1
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "mode": "M",
+      "native_rows": 10,
+      "complete": true,
+      "release_count": 10,
+      "dispatch_count": 10,
+      "reply_count": 10,
+      "release_attempts_ns": [
+        5006392100,
+        5026391675,
+        5046391275,
+        5066390850,
+        5086390425,
+        5106390025,
+        5126389600,
+        5146389175,
+        5166388775,
+        5186388350
+      ],
+      "releases_ns": [
+        5006392100,
+        5026391675,
+        5046391275,
+        5066390850,
+        5086390425,
+        5106390025,
+        5126389600,
+        5146389175,
+        5166388775,
+        5186388350
+      ],
+      "dispatches_ns": [
+        5006637350,
+        5086909850,
+        5087532650,
+        5088091400,
+        5088687150,
+        5111588150,
+        5127587825,
+        5161587125,
+        5167587000,
+        5211604575
+      ],
+      "replies_ns": [
+        5086606925,
+        5087246100,
+        5087868900,
+        5088523900,
+        5089023400,
+        5111924400,
+        5127924075,
+        5161923375,
+        5167923250,
+        5211941575
+      ],
+      "first_release_ns": 5006392100,
+      "last_release_ns": 5186388350,
+      "last_dispatch_ns": 5211604575,
+      "release_periods_ms": [
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575
+      ],
+      "reply_periods_ms": [
+        0.639175,
+        0.6228,
+        0.655,
+        0.4995,
+        22.901,
+        15.999675,
+        33.9993,
+        5.999875,
+        44.018325
+      ],
+      "adc_starts_in_window": 41,
+      "window_ns": [
+        5001392100,
+        9001392100
+      ],
+      "flash_spans_ns": [
+        [
+          5004560150,
+          5086076950
+        ]
+      ],
+      "cue_selected_ms_in_window": 197.63025,
+      "logger_selected_ms_in_window": 80.66105,
+      "records": [
+        {
+          "sample": 1,
+          "release_ns": 5006392100,
+          "dispatch_ns": 5006637350,
+          "reply_ns": 5086606925,
+          "dispatch_delay_ms": 0.24525,
+          "dispatch_to_reply_ms": 79.969575,
+          "release_to_reply_ms": 80.214825,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 2,
+          "release_ns": 5026391675,
+          "dispatch_ns": 5086909850,
+          "reply_ns": 5087246100,
+          "dispatch_delay_ms": 60.518175,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 60.854425,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 3,
+          "release_ns": 5046391275,
+          "dispatch_ns": 5087532650,
+          "reply_ns": 5087868900,
+          "dispatch_delay_ms": 41.141375,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 41.477625,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 4,
+          "release_ns": 5066390850,
+          "dispatch_ns": 5088091400,
+          "reply_ns": 5088523900,
+          "dispatch_delay_ms": 21.70055,
+          "dispatch_to_reply_ms": 0.4325,
+          "release_to_reply_ms": 22.13305,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 5,
+          "release_ns": 5086390425,
+          "dispatch_ns": 5088687150,
+          "reply_ns": 5089023400,
+          "dispatch_delay_ms": 2.296725,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 2.632975,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 6,
+          "release_ns": 5106390025,
+          "dispatch_ns": 5111588150,
+          "reply_ns": 5111924400,
+          "dispatch_delay_ms": 5.198125,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 5.534375,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 7,
+          "release_ns": 5126389600,
+          "dispatch_ns": 5127587825,
+          "reply_ns": 5127924075,
+          "dispatch_delay_ms": 1.198225,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 1.534475,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 8,
+          "release_ns": 5146389175,
+          "dispatch_ns": 5161587125,
+          "reply_ns": 5161923375,
+          "dispatch_delay_ms": 15.19795,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 15.5342,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 9,
+          "release_ns": 5166388775,
+          "dispatch_ns": 5167587000,
+          "reply_ns": 5167923250,
+          "dispatch_delay_ms": 1.198225,
+          "dispatch_to_reply_ms": 0.33625,
+          "release_to_reply_ms": 1.534475,
+          "sensor_queue_peak_so_far": 6
+        },
+        {
+          "sample": 10,
+          "release_ns": 5186388350,
+          "dispatch_ns": 5211604575,
+          "reply_ns": 5211941575,
+          "dispatch_delay_ms": 25.216225,
+          "dispatch_to_reply_ms": 0.337,
+          "release_to_reply_ms": 25.553225,
+          "sensor_queue_peak_so_far": 6
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "mode": "A",
+      "native_rows": 0,
+      "complete": false,
+      "release_count": 10,
+      "dispatch_count": 2,
+      "reply_count": 1,
+      "release_attempts_ns": [
+        9006313275,
+        9026312850,
+        9046312425,
+        9066312025,
+        9086311600,
+        9106311175,
+        9126310775,
+        9146310350,
+        9166309925,
+        9186309525
+      ],
+      "releases_ns": [
+        9006313275,
+        9026312850,
+        9046312425,
+        9066312025,
+        9086311600,
+        9106311175,
+        9126310775,
+        9146310350,
+        9166309925,
+        9186309525
+      ],
+      "dispatches_ns": [
+        9011512175,
+        9046506175
+      ],
+      "replies_ns": [
+        9012516400
+      ],
+      "first_release_ns": 9006313275,
+      "last_release_ns": 9186309525,
+      "last_dispatch_ns": 9046506175,
+      "release_periods_ms": [
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996
+      ],
+      "reply_periods_ms": [],
+      "adc_starts_in_window": 1,
+      "window_ns": [
+        9001313275,
+        10058337350
+      ],
+      "flash_spans_ns": [],
+      "cue_selected_ms_in_window": 37.953675,
+      "logger_selected_ms_in_window": 1.541225,
+      "records": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "elf_sha256": "912f3315437b336980aaa124a045a64f637228c0e890134b308db54eda333d27",
+  "files": {
+    "capture.vcd.gz": "df1cce83decdfc8f5000e92c7e6a571f275d59031c31625e4378884fd8f9ac8c",
+    "capture-os.vcd.gz": "6d053cbd24bcd189a9a16f8bcce98057c9011449cdc947b953e7259038d34589",
+    "preemption-window.json": "fd4d866a2c4004170f43a3c838270ebd34a34e98aaa8b2b8a1f7d29e5f47c82c"
+  }
+}

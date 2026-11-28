@@ -1,0 +1,7 @@
+{
+  "elf_sha256": "cbd698284d359ef4310d784f262dd4c7a4bd57e9e82b1f4fbc705950c5ec63cf",
+  "files": {
+    "uart.raw.gz": "b1e5e5739bbf71fc38ededb5a20f3d6e54e8d3bcad8fb022d21555dfd0631590",
+    "wire-readback.json": "d3e41ea4a14e18d641596c6991f68d4f2a532308bad87b1c1bf98d3d9dc6c2b7"
+  }
+}

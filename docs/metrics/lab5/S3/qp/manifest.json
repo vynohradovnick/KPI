@@ -1,0 +1,53 @@
+{
+  "scenario": "S3",
+  "firmware": "qp",
+  "ELF_SHA256": "cbd698284d359ef4310d784f262dd4c7a4bd57e9e82b1f4fbc705950c5ec63cf",
+  "HEX_SHA256": "516ab62058e95936b39faa9a00b331b3dbc47974b49208e95a2a663cb24e8ef1",
+  "files": {
+    "uart.raw": {
+      "file": "metrics/lab5/S3/qp/uart.raw.gz",
+      "uncompressed_sha256": "24d13699fa34c24e3e0f2a300c2c9a46c34d902dcfb4e3d26f456965964b94c2",
+      "bytes": 3183
+    },
+    "capture.vcd": {
+      "file": "captures/lab5/S3/qp/capture.vcd.gz",
+      "uncompressed_sha256": "af8adab84a691a77f3323b7be3838b4e01ecdb73438e09a6c7e9b9d91867657d",
+      "bytes": 2727956
+    },
+    "diagram.json": {
+      "file": "metrics/lab5/S3/qp/diagram.json",
+      "uncompressed_sha256": "ca1578384ce0dc0174898b7c10ec26e116d42fc06c4ecbea8f55fe571867947f",
+      "bytes": 2413
+    },
+    "scenario.json": {
+      "file": "metrics/lab5/S3/qp/scenario.json",
+      "uncompressed_sha256": "d6f1e07b88a63dcfe92600959bfa618fba5a900481916df4f3582ea8a46880f2",
+      "bytes": 2185
+    },
+    "commands.jsonl": {
+      "file": "metrics/lab5/S3/qp/commands.jsonl",
+      "uncompressed_sha256": "d7576996ed9e7292d9e8c305d6a511be2a7688abe147b6732c5a23cb9f32ec5d",
+      "bytes": 109263
+    },
+    "stage-fixture.chip.wasm": {
+      "file": "metrics/lab5/S3/qp/stage-fixture.chip.wasm",
+      "uncompressed_sha256": "74c409fb868d863fb476bb12166f66436a549117f0e22e4b3a522f921c122ebd",
+      "bytes": 23171
+    },
+    "stage-fixture.chip.json": {
+      "file": "metrics/lab5/S3/qp/stage-fixture.chip.json",
+      "uncompressed_sha256": "819b94a3e87743269e84b47462004d19c1152c8f3e1d20e19374f6490f00c7f5",
+      "bytes": 331
+    },
+    "stage-fixture.chip.c": {
+      "file": "metrics/lab5/S3/qp/stage-fixture.chip.c",
+      "uncompressed_sha256": "3ff41f509a0f92edfcbfd6aa66dda5aedef119c0cdaa3f11d9e00eef2a658f4e",
+      "bytes": 4289
+    },
+    "collector.result.json": {
+      "file": "metrics/lab5/S3/qp/collector.result.json",
+      "uncompressed_sha256": "d7562891aff72f5b5946c961603a06fcdb899ef45c0ce99e87b0bffa6a32f0b6",
+      "bytes": 2824
+    }
+  }
+}

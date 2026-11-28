@@ -1,0 +1,3958 @@
+{
+  "verified": true,
+  "issues": [],
+  "Journal": {
+    "events": {
+      "count": 30,
+      "queue_peak": {
+        "n": 30,
+        "min": 2,
+        "mean": 2,
+        "median": 2.0,
+        "max": 2,
+        "p95": 2.0
+      },
+      "LOG_to_DONE_ms": {
+        "n": 30,
+        "min": 17.78365,
+        "mean": 17.78859,
+        "median": 17.78865,
+        "max": 17.78915,
+        "p95": 17.78915
+      },
+      "ALARM_delivery_ms": {
+        "n": 120,
+        "min": 0.13375,
+        "mean": 0.5015643750000001,
+        "median": 0.4675875,
+        "max": 0.89575,
+        "p95": 0.89575
+      },
+      "ALARM_dispatched_before_DONE": 120
+    },
+    "blocking": {
+      "count": 30,
+      "queue_peak": {
+        "n": 30,
+        "min": 4,
+        "mean": 4,
+        "median": 4.0,
+        "max": 4,
+        "p95": 4.0
+      },
+      "LOG_to_DONE_ms": {
+        "n": 30,
+        "min": 16.9534,
+        "mean": 16.953424166666665,
+        "median": 16.953425,
+        "max": 16.95365,
+        "p95": 16.953425
+      },
+      "ALARM_delivery_ms": {
+        "n": 120,
+        "min": 10.230525,
+        "mean": 11.645128541666667,
+        "median": 11.6421375,
+        "max": 13.054225,
+        "p95": 13.053725
+      },
+      "ALARM_dispatched_before_DONE": 0
+    }
+  },
+  "Bus": {
+    "events": {
+      "count": 30,
+      "Sensor_request_to_reply_ms": {
+        "n": 30,
+        "min": 3.238925,
+        "mean": 3.2391525,
+        "median": 3.23895,
+        "max": 3.2397,
+        "p95": 3.2397000000000005
+      },
+      "Sensor_request_to_Bus_dispatch_ms": {
+        "n": 30,
+        "min": 0.11795,
+        "mean": 0.11820666666666665,
+        "median": 0.118,
+        "max": 0.11875,
+        "p95": 0.11875
+      },
+      "Bus_service_ms": {
+        "n": 30,
+        "min": 4.99565,
+        "mean": 4.996395833333334,
+        "median": 4.9964,
+        "max": 4.99715,
+        "p95": 4.99715
+      },
+      "Bus_dispatched_before_ready": 30,
+      "ADC_starts_during_service": 0,
+      "ADC_windows_with_start": 0,
+      "ADC_periods_near_service_ms": {
+        "n": 30,
+        "min": 50.0597,
+        "mean": 50.060205833333335,
+        "median": 50.060175,
+        "max": 50.060725,
+        "p95": 50.060725000000005
+      },
+      "stop_to_next_ADC_ms": {
+        "n": 30,
+        "min": 3.295925,
+        "mean": 3.2967275000000003,
+        "median": 3.2967,
+        "max": 3.2972,
+        "p95": 3.2972
+      },
+      "ADC_periods_near_service_over_75ms": 0
+    },
+    "blocking": {
+      "count": 30,
+      "Sensor_request_to_reply_ms": {
+        "n": 30,
+        "min": 3.217375,
+        "mean": 3.2175208333333334,
+        "median": 3.2174375,
+        "max": 3.21795,
+        "p95": 3.21795
+      },
+      "Sensor_request_to_Bus_dispatch_ms": {
+        "n": 30,
+        "min": 2.980175,
+        "mean": 2.9802725,
+        "median": 2.9801875,
+        "max": 2.9807,
+        "p95": 2.9807000000000006
+      },
+      "Bus_service_ms": {
+        "n": 30,
+        "min": 4.91765,
+        "mean": 4.918190833333333,
+        "median": 4.9184,
+        "max": 4.9185,
+        "p95": 4.9184
+      },
+      "Bus_dispatched_before_ready": 0,
+      "ADC_starts_during_service": 0,
+      "ADC_windows_with_start": 0,
+      "ADC_periods_near_service_ms": {
+        "n": 30,
+        "min": 50.0602,
+        "mean": 50.060233333333336,
+        "median": 50.0602,
+        "max": 50.060975,
+        "p95": 50.060225
+      },
+      "stop_to_next_ADC_ms": {
+        "n": 30,
+        "min": 3.374175,
+        "mean": 3.3742125,
+        "median": 3.3741875,
+        "max": 3.37495,
+        "p95": 3.3742
+      },
+      "ADC_periods_near_service_over_75ms": 0
+    }
+  },
+  "operations": [
+    {
+      "kind": "J",
+      "n": 1,
+      "mode": "E",
+      "request_ms": 1000,
+      "done_ms": 1017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 1004257975,
+        "operation_stop": 1022041625,
+        "posted": [
+          1009259875,
+          1010259850,
+          1011259825,
+          1012259800
+        ],
+        "dispatched": [
+          1009458125,
+          1010991025,
+          1012147825,
+          1012393550
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78365,
+      "alarm_latency_ms": [
+        0.19825,
+        0.731175,
+        0.888,
+        0.13375
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 1,
+      "mode": "E",
+      "request_ms": 3000,
+      "done_ms": 3003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 3002382850,
+        "operation_stop": 3007378750,
+        "posted": [
+          3004378050
+        ],
+        "dispatched": [
+          3004496050
+        ],
+        "replied": [
+          3007617000
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9959,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.297175
+    },
+    {
+      "kind": "J",
+      "n": 2,
+      "mode": "B",
+      "request_ms": 5000,
+      "done_ms": 5016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 5004174400,
+        "operation_stop": 5021127800,
+        "posted": [
+          5008194300,
+          5009194275,
+          5010194275,
+          5011194250
+        ],
+        "dispatched": [
+          5021237525,
+          5021299775,
+          5021362525,
+          5021424775
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.043225,
+        12.1055,
+        11.16825,
+        10.230525
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 2,
+      "mode": "B",
+      "request_ms": 7000,
+      "done_ms": 7003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 7002298775,
+        "operation_stop": 7007217175,
+        "posted": [
+          7004289975
+        ],
+        "dispatched": [
+          7007270175
+        ],
+        "replied": [
+          7007507425
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 3,
+      "mode": "E",
+      "request_ms": 9000,
+      "done_ms": 9017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 9004095550,
+        "operation_stop": 9021884200,
+        "posted": [
+          9009097450,
+          9010097425,
+          9011106175,
+          9012097400
+        ],
+        "dispatched": [
+          9009301450,
+          9010837850,
+          9012001175,
+          9012256150
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.15875
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 3,
+      "mode": "E",
+      "request_ms": 11000,
+      "done_ms": 11003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 11002220675,
+        "operation_stop": 11007216325,
+        "posted": [
+          11004215650
+        ],
+        "dispatched": [
+          11004334150
+        ],
+        "replied": [
+          11007454575
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.1185,
+      "service_ms": 4.99565,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.059725
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 4,
+      "mode": "B",
+      "request_ms": 13000,
+      "done_ms": 13016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 13004011975,
+        "operation_stop": 13020965400,
+        "posted": [
+          13008031900,
+          13009031875,
+          13010031850,
+          13011031825
+        ],
+        "dispatched": [
+          13021079875,
+          13021142125,
+          13021204375,
+          13021266625
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.047975,
+        12.11025,
+        11.172525,
+        10.2348
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 4,
+      "mode": "B",
+      "request_ms": 15000,
+      "done_ms": 15003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 15002136350,
+        "operation_stop": 15007054750,
+        "posted": [
+          15004127550
+        ],
+        "dispatched": [
+          15007107750
+        ],
+        "replied": [
+          15007345000
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 5,
+      "mode": "E",
+      "request_ms": 17000,
+      "done_ms": 17017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 17003928900,
+        "operation_stop": 17021718025,
+        "posted": [
+          17008930775,
+          17009930775,
+          17010939500,
+          17011930725
+        ],
+        "dispatched": [
+          17009134025,
+          17010671200,
+          17011835250,
+          17012090975
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.789125,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.16025
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 5,
+      "mode": "E",
+      "request_ms": 19000,
+      "done_ms": 19003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 19002053275,
+        "operation_stop": 19007050150,
+        "posted": [
+          19004048975
+        ],
+        "dispatched": [
+          19004167725
+        ],
+        "replied": [
+          19007288400
+        ]
+      },
+      "sensor_round_trip_ms": 3.239425,
+      "bus_dispatch_ms": 0.11875,
+      "service_ms": 4.996875,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060625
+      ],
+      "stop_to_next_ADC_ms": 3.296625
+    },
+    {
+      "kind": "J",
+      "n": 6,
+      "mode": "B",
+      "request_ms": 21000,
+      "done_ms": 21016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 21003845300,
+        "operation_stop": 21020798725,
+        "posted": [
+          21007865225,
+          21008865200,
+          21009865175,
+          21010865175
+        ],
+        "dispatched": [
+          21020912700,
+          21020974950,
+          21021037200,
+          21021099450
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.047475,
+        12.10975,
+        11.172025,
+        10.234275
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 6,
+      "mode": "B",
+      "request_ms": 23000,
+      "done_ms": 23003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 23001969675,
+        "operation_stop": 23006888075,
+        "posted": [
+          23003960900
+        ],
+        "dispatched": [
+          23006941075
+        ],
+        "replied": [
+          23007178325
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 7,
+      "mode": "E",
+      "request_ms": 25000,
+      "done_ms": 25017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 25003762725,
+        "operation_stop": 25021551375,
+        "posted": [
+          25008764625,
+          25009764600,
+          25010773825,
+          25011764550
+        ],
+        "dispatched": [
+          25008967875,
+          25010505025,
+          25011669575,
+          25011925550
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.161
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 7,
+      "mode": "E",
+      "request_ms": 27000,
+      "done_ms": 27003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 27001887100,
+        "operation_stop": 27006884250,
+        "posted": [
+          27003882800
+        ],
+        "dispatched": [
+          27004000800
+        ],
+        "replied": [
+          27007122500
+        ]
+      },
+      "sensor_round_trip_ms": 3.2397,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.99715,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.295925
+    },
+    {
+      "kind": "J",
+      "n": 8,
+      "mode": "B",
+      "request_ms": 29000,
+      "done_ms": 29016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 29003679150,
+        "operation_stop": 29020632550,
+        "posted": [
+          29007699050,
+          29008699050,
+          29009699025,
+          29010699000
+        ],
+        "dispatched": [
+          29020747050,
+          29020809300,
+          29020871550,
+          29020933800
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.048,
+        12.11025,
+        11.172525,
+        10.2348
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 8,
+      "mode": "B",
+      "request_ms": 31000,
+      "done_ms": 31003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 31001804025,
+        "operation_stop": 31006721925,
+        "posted": [
+          31003794725
+        ],
+        "dispatched": [
+          31006774925
+        ],
+        "replied": [
+          31007012175
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9179,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 9,
+      "mode": "E",
+      "request_ms": 33000,
+      "done_ms": 33017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 33003595550,
+        "operation_stop": 33021384200,
+        "posted": [
+          33008597450,
+          33009597425,
+          33010607425,
+          33011597400
+        ],
+        "dispatched": [
+          33008800700,
+          33010338600,
+          33011503175,
+          33011758150
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.16075
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 9,
+      "mode": "E",
+      "request_ms": 35000,
+      "done_ms": 35003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 35001719925,
+        "operation_stop": 35006716325,
+        "posted": [
+          35003715650
+        ],
+        "dispatched": [
+          35003833650
+        ],
+        "replied": [
+          35006954575
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060725
+      ],
+      "stop_to_next_ADC_ms": 3.2972
+    },
+    {
+      "kind": "J",
+      "n": 10,
+      "mode": "B",
+      "request_ms": 37000,
+      "done_ms": 37016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 37003511975,
+        "operation_stop": 37020465400,
+        "posted": [
+          37007531900,
+          37008531875,
+          37009531850,
+          37010531825
+        ],
+        "dispatched": [
+          37020579375,
+          37020641625,
+          37020704375,
+          37020766625
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.047475,
+        12.10975,
+        11.172525,
+        10.2348
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 10,
+      "mode": "B",
+      "request_ms": 39000,
+      "done_ms": 39003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 39001637100,
+        "operation_stop": 39006554750,
+        "posted": [
+          39003627550
+        ],
+        "dispatched": [
+          39006608250
+        ],
+        "replied": [
+          39006845500
+        ]
+      },
+      "sensor_round_trip_ms": 3.21795,
+      "bus_dispatch_ms": 2.9807,
+      "service_ms": 4.91765,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 11,
+      "mode": "E",
+      "request_ms": 41000,
+      "done_ms": 41017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 41003429400,
+        "operation_stop": 41021218050,
+        "posted": [
+          41008431300,
+          41009431275,
+          41010440500,
+          41011431225
+        ],
+        "dispatched": [
+          41008635300,
+          41010171700,
+          41011335500,
+          41011590975
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.15975
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 11,
+      "mode": "E",
+      "request_ms": 43000,
+      "done_ms": 43003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 43001553775,
+        "operation_stop": 43006550150,
+        "posted": [
+          43003549475
+        ],
+        "dispatched": [
+          43003667475
+        ],
+        "replied": [
+          43006788400
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.996375,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 12,
+      "mode": "B",
+      "request_ms": 45000,
+      "done_ms": 45016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 45003345800,
+        "operation_stop": 45020299225,
+        "posted": [
+          45007365725,
+          45008365700,
+          45009365675,
+          45010365650
+        ],
+        "dispatched": [
+          45020414200,
+          45020476450,
+          45020538700,
+          45020600950
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.048475,
+        12.11075,
+        11.173025,
+        10.2353
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 12,
+      "mode": "B",
+      "request_ms": 47000,
+      "done_ms": 47003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 47001470175,
+        "operation_stop": 47006388575,
+        "posted": [
+          47003461400
+        ],
+        "dispatched": [
+          47006441575
+        ],
+        "replied": [
+          47006678825
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 13,
+      "mode": "E",
+      "request_ms": 49000,
+      "done_ms": 49017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 49003262725,
+        "operation_stop": 49021051875,
+        "posted": [
+          49008264625,
+          49009264600,
+          49010273825,
+          49011264550
+        ],
+        "dispatched": [
+          49008467875,
+          49010005025,
+          49011169575,
+          49011425800
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78915,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.16125
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 13,
+      "mode": "E",
+      "request_ms": 51000,
+      "done_ms": 51003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 51001387600,
+        "operation_stop": 51006383500,
+        "posted": [
+          51003382800
+        ],
+        "dispatched": [
+          51003500800
+        ],
+        "replied": [
+          51006621750
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9959,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.297175
+    },
+    {
+      "kind": "J",
+      "n": 14,
+      "mode": "B",
+      "request_ms": 53000,
+      "done_ms": 53016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 53003179150,
+        "operation_stop": 53020132550,
+        "posted": [
+          53007199050,
+          53008199025,
+          53009199025,
+          53010199000
+        ],
+        "dispatched": [
+          53020247025,
+          53020309275,
+          53020371525,
+          53020433775
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.047975,
+        12.11025,
+        11.1725,
+        10.234775
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 14,
+      "mode": "B",
+      "request_ms": 55000,
+      "done_ms": 55003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 55001303525,
+        "operation_stop": 55006221900,
+        "posted": [
+          55003294725
+        ],
+        "dispatched": [
+          55006274900
+        ],
+        "replied": [
+          55006512150
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.918375,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 15,
+      "mode": "E",
+      "request_ms": 57000,
+      "done_ms": 57017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 57003096550,
+        "operation_stop": 57020885200,
+        "posted": [
+          57008098450,
+          57009098425,
+          57010108150,
+          57011098400
+        ],
+        "dispatched": [
+          57008301700,
+          57009838850,
+          57011003900,
+          57011260400
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.162
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 15,
+      "mode": "E",
+      "request_ms": 59000,
+      "done_ms": 59003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 59001221675,
+        "operation_stop": 59006217325,
+        "posted": [
+          59003216650
+        ],
+        "dispatched": [
+          59003335150
+        ],
+        "replied": [
+          59006455575
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.1185,
+      "service_ms": 4.99565,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.059725
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 16,
+      "mode": "B",
+      "request_ms": 61000,
+      "done_ms": 61016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 61003012975,
+        "operation_stop": 61019966400,
+        "posted": [
+          61007032900,
+          61008032875,
+          61009032850,
+          61010032825
+        ],
+        "dispatched": [
+          61020081375,
+          61020143625,
+          61020205875,
+          61020268125
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.048475,
+        12.11075,
+        11.173025,
+        10.2353
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 16,
+      "mode": "B",
+      "request_ms": 63000,
+      "done_ms": 63003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 63001137350,
+        "operation_stop": 63006055750,
+        "posted": [
+          63003128550
+        ],
+        "dispatched": [
+          63006108750
+        ],
+        "replied": [
+          63006346000
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 17,
+      "mode": "E",
+      "request_ms": 65000,
+      "done_ms": 65017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 65002933650,
+        "operation_stop": 65020722275,
+        "posted": [
+          65007935525,
+          65008935525,
+          65009950250,
+          65010935475
+        ],
+        "dispatched": [
+          65008138775,
+          65009676700,
+          65010846000,
+          65011105725
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.788625,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.17025
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 17,
+      "mode": "E",
+      "request_ms": 67000,
+      "done_ms": 67003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 67001058025,
+        "operation_stop": 67006054900,
+        "posted": [
+          67003053725
+        ],
+        "dispatched": [
+          67003172475
+        ],
+        "replied": [
+          67006293150
+        ]
+      },
+      "sensor_round_trip_ms": 3.239425,
+      "bus_dispatch_ms": 0.11875,
+      "service_ms": 4.996875,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 18,
+      "mode": "B",
+      "request_ms": 69000,
+      "done_ms": 69016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 69002850050,
+        "operation_stop": 69019803475,
+        "posted": [
+          69006869975,
+          69007869950,
+          69008869925,
+          69009869900
+        ],
+        "dispatched": [
+          69019922200,
+          69019984450,
+          69020047200,
+          69020109450
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.052225,
+        12.1145,
+        11.177275,
+        10.23955
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 18,
+      "mode": "B",
+      "request_ms": 71000,
+      "done_ms": 71003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 71000974425,
+        "operation_stop": 71005892825,
+        "posted": [
+          71002965650
+        ],
+        "dispatched": [
+          71005945825
+        ],
+        "replied": [
+          71006183075
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060975
+      ],
+      "stop_to_next_ADC_ms": 3.37495
+    },
+    {
+      "kind": "J",
+      "n": 19,
+      "mode": "E",
+      "request_ms": 73000,
+      "done_ms": 73017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 73002767475,
+        "operation_stop": 73020556125,
+        "posted": [
+          73007769375,
+          73008769350,
+          73009783325,
+          73010769300
+        ],
+        "dispatched": [
+          73007973375,
+          73009509775,
+          73010678325,
+          73010938550
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.16925
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 19,
+      "mode": "E",
+      "request_ms": 75000,
+      "done_ms": 75003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 75000891850,
+        "operation_stop": 75005889000,
+        "posted": [
+          75002887550
+        ],
+        "dispatched": [
+          75003005550
+        ],
+        "replied": [
+          75006127250
+        ]
+      },
+      "sensor_round_trip_ms": 3.2397,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.99715,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.295925
+    },
+    {
+      "kind": "J",
+      "n": 20,
+      "mode": "B",
+      "request_ms": 77000,
+      "done_ms": 77016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 77002683900,
+        "operation_stop": 77019637300,
+        "posted": [
+          77006703800,
+          77007703775,
+          77008703775,
+          77009703525
+        ],
+        "dispatched": [
+          77019757025,
+          77019819275,
+          77019881525,
+          77019943775
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.17775,
+        10.24025
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 20,
+      "mode": "B",
+      "request_ms": 79000,
+      "done_ms": 79003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 79000808775,
+        "operation_stop": 79005726650,
+        "posted": [
+          79002799475
+        ],
+        "dispatched": [
+          79005779650
+        ],
+        "replied": [
+          79006016900
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.917875,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 21,
+      "mode": "E",
+      "request_ms": 81000,
+      "done_ms": 81017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 81002600800,
+        "operation_stop": 81020389950,
+        "posted": [
+          81007602700,
+          81008602675,
+          81009616650,
+          81010602650
+        ],
+        "dispatched": [
+          81007805950,
+          81009343100,
+          81010512400,
+          81010773400
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78915,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.17075
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 21,
+      "mode": "E",
+      "request_ms": 83000,
+      "done_ms": 83003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 83000725175,
+        "operation_stop": 83005721575,
+        "posted": [
+          83002720900
+        ],
+        "dispatched": [
+          83002838900
+        ],
+        "replied": [
+          83005959825
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060725
+      ],
+      "stop_to_next_ADC_ms": 3.2972
+    },
+    {
+      "kind": "J",
+      "n": 22,
+      "mode": "B",
+      "request_ms": 85000,
+      "done_ms": 85016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 85002517225,
+        "operation_stop": 85019470650,
+        "posted": [
+          85006537150,
+          85007537125,
+          85008537100,
+          85009537075
+        ],
+        "dispatched": [
+          85019589875,
+          85019652125,
+          85019714375,
+          85019776625
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.052725,
+        12.115,
+        11.177275,
+        10.23955
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 22,
+      "mode": "B",
+      "request_ms": 87000,
+      "done_ms": 87003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 87000642350,
+        "operation_stop": 87005560000,
+        "posted": [
+          87002632800
+        ],
+        "dispatched": [
+          87005613500
+        ],
+        "replied": [
+          87005850750
+        ]
+      },
+      "sensor_round_trip_ms": 3.21795,
+      "bus_dispatch_ms": 2.9807,
+      "service_ms": 4.91765,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 23,
+      "mode": "E",
+      "request_ms": 89000,
+      "done_ms": 89017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 89002434650,
+        "operation_stop": 89020223300,
+        "posted": [
+          89007436550,
+          89008436525,
+          89009451000,
+          89010436475
+        ],
+        "dispatched": [
+          89007639800,
+          89009176950,
+          89010346750,
+          89010607975
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.1715
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 23,
+      "mode": "E",
+      "request_ms": 91000,
+      "done_ms": 91003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 91000559025,
+        "operation_stop": 91005555425,
+        "posted": [
+          91002554725
+        ],
+        "dispatched": [
+          91002672725
+        ],
+        "replied": [
+          91005793675
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.296675
+    },
+    {
+      "kind": "J",
+      "n": 24,
+      "mode": "B",
+      "request_ms": 93000,
+      "done_ms": 93016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 93002351050,
+        "operation_stop": 93019304475,
+        "posted": [
+          93006370975,
+          93007370950,
+          93008370925,
+          93009370925
+        ],
+        "dispatched": [
+          93019424200,
+          93019486450,
+          93019548700,
+          93019610950
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.177775,
+        10.240025
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 24,
+      "mode": "B",
+      "request_ms": 95000,
+      "done_ms": 95003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 95000475425,
+        "operation_stop": 95005393825,
+        "posted": [
+          95002466650
+        ],
+        "dispatched": [
+          95005446825
+        ],
+        "replied": [
+          95005684075
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 25,
+      "mode": "E",
+      "request_ms": 97000,
+      "done_ms": 97017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 97002267475,
+        "operation_stop": 97020056125,
+        "posted": [
+          97007269375,
+          97008269350,
+          97009284575,
+          97010269300
+        ],
+        "dispatched": [
+          97007472625,
+          97009010525,
+          97010180325,
+          97010440550
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.17125
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 25,
+      "mode": "E",
+      "request_ms": 99000,
+      "done_ms": 99003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 99000392350,
+        "operation_stop": 99005388250,
+        "posted": [
+          99002387550
+        ],
+        "dispatched": [
+          99002505550
+        ],
+        "replied": [
+          99005626500
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9959,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.297175
+    },
+    {
+      "kind": "J",
+      "n": 26,
+      "mode": "B",
+      "request_ms": 101000,
+      "done_ms": 101016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 101002183900,
+        "operation_stop": 101019137300,
+        "posted": [
+          101006203800,
+          101007203800,
+          101008203775,
+          101009203750
+        ],
+        "dispatched": [
+          101019256550,
+          101019318800,
+          101019381550,
+          101019443800
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.05275,
+        12.115,
+        11.177775,
+        10.24005
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 26,
+      "mode": "B",
+      "request_ms": 103000,
+      "done_ms": 103003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 103000308275,
+        "operation_stop": 103005226675,
+        "posted": [
+          103002299475
+        ],
+        "dispatched": [
+          103005279675
+        ],
+        "replied": [
+          103005516925
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 27,
+      "mode": "E",
+      "request_ms": 105000,
+      "done_ms": 105017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 105002101300,
+        "operation_stop": 105019889950,
+        "posted": [
+          105007103200,
+          105008103175,
+          105009117675,
+          105010103150
+        ],
+        "dispatched": [
+          105007307200,
+          105008843600,
+          105010012675,
+          105010273400
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.17025
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 27,
+      "mode": "E",
+      "request_ms": 107000,
+      "done_ms": 107003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 107000226425,
+        "operation_stop": 107005222075,
+        "posted": [
+          107002221400
+        ],
+        "dispatched": [
+          107002339900
+        ],
+        "replied": [
+          107005460325
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.1185,
+      "service_ms": 4.99565,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.059725
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 28,
+      "mode": "B",
+      "request_ms": 109000,
+      "done_ms": 109016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 109002017725,
+        "operation_stop": 109018971150,
+        "posted": [
+          109006037650,
+          109007037625,
+          109008037600,
+          109009037575
+        ],
+        "dispatched": [
+          109019091375,
+          109019153625,
+          109019215875,
+          109019278125
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053725,
+        12.116,
+        11.178275,
+        10.24055
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 28,
+      "mode": "B",
+      "request_ms": 111000,
+      "done_ms": 111003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 111000142000,
+        "operation_stop": 111005060500,
+        "posted": [
+          111002133300
+        ],
+        "dispatched": [
+          111005113500
+        ],
+        "replied": [
+          111005350750
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9185,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 29,
+      "mode": "E",
+      "request_ms": 113000,
+      "done_ms": 113017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 113001934650,
+        "operation_stop": 113019723800,
+        "posted": [
+          113006936550,
+          113007936525,
+          113008951000,
+          113009936475
+        ],
+        "dispatched": [
+          113007139800,
+          113008676950,
+          113009846750,
+          113010108225
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78915,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.17175
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 29,
+      "mode": "E",
+      "request_ms": 115000,
+      "done_ms": 115003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 115000059000,
+        "operation_stop": 115005055925,
+        "posted": [
+          115002054725
+        ],
+        "dispatched": [
+          115002173475
+        ],
+        "replied": [
+          115005294175
+        ]
+      },
+      "sensor_round_trip_ms": 3.23945,
+      "bus_dispatch_ms": 0.11875,
+      "service_ms": 4.996925,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.296675
+    },
+    {
+      "kind": "J",
+      "n": 30,
+      "mode": "B",
+      "request_ms": 117000,
+      "done_ms": 117016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 117001851050,
+        "operation_stop": 117018804475,
+        "posted": [
+          117005870975,
+          117006870950,
+          117007870925,
+          117008870925
+        ],
+        "dispatched": [
+          117018924200,
+          117018986450,
+          117019048700,
+          117019110950
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.177775,
+        10.240025
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 30,
+      "mode": "B",
+      "request_ms": 119000,
+      "done_ms": 119003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 118999975425,
+        "operation_stop": 119004893825,
+        "posted": [
+          119001966650
+        ],
+        "dispatched": [
+          119004946825
+        ],
+        "replied": [
+          119005184075
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 31,
+      "mode": "E",
+      "request_ms": 121000,
+      "done_ms": 121017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 121001768475,
+        "operation_stop": 121019557125,
+        "posted": [
+          121006770375,
+          121007770350,
+          121008785325,
+          121009770300
+        ],
+        "dispatched": [
+          121006973625,
+          121008510775,
+          121009681075,
+          121009942800
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.1725
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 31,
+      "mode": "E",
+      "request_ms": 123000,
+      "done_ms": 123003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 122999892850,
+        "operation_stop": 123004890000,
+        "posted": [
+          123001888550
+        ],
+        "dispatched": [
+          123002006550
+        ],
+        "replied": [
+          123005128250
+        ]
+      },
+      "sensor_round_trip_ms": 3.2397,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.99715,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.295925
+    },
+    {
+      "kind": "J",
+      "n": 32,
+      "mode": "B",
+      "request_ms": 125000,
+      "done_ms": 125016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 125001684900,
+        "operation_stop": 125018638300,
+        "posted": [
+          125005704800,
+          125006704800,
+          125007704775,
+          125008704750
+        ],
+        "dispatched": [
+          125018758550,
+          125018820800,
+          125018883050,
+          125018945300
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.05375,
+        12.116,
+        11.178275,
+        10.24055
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 32,
+      "mode": "B",
+      "request_ms": 127000,
+      "done_ms": 127003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 126999809775,
+        "operation_stop": 127004727675,
+        "posted": [
+          127001800475
+        ],
+        "dispatched": [
+          127004780675
+        ],
+        "replied": [
+          127005017925
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9179,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 33,
+      "mode": "E",
+      "request_ms": 129000,
+      "done_ms": 129017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 129001600300,
+        "operation_stop": 129019388950,
+        "posted": [
+          129006602200,
+          129007602175,
+          129008616925,
+          129009602150
+        ],
+        "dispatched": [
+          129006805450,
+          129008343350,
+          129009512675,
+          129009772400
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.17025
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 33,
+      "mode": "E",
+      "request_ms": 131000,
+      "done_ms": 131003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 130999724675,
+        "operation_stop": 131004721075,
+        "posted": [
+          131001720400
+        ],
+        "dispatched": [
+          131001838400
+        ],
+        "replied": [
+          131004959325
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060725
+      ],
+      "stop_to_next_ADC_ms": 3.2972
+    },
+    {
+      "kind": "J",
+      "n": 34,
+      "mode": "B",
+      "request_ms": 133000,
+      "done_ms": 133016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 133001516725,
+        "operation_stop": 133018470150,
+        "posted": [
+          133005536650,
+          133006536625,
+          133007536600,
+          133008536575
+        ],
+        "dispatched": [
+          133018588875,
+          133018651125,
+          133018713875,
+          133018776125
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.052225,
+        12.1145,
+        11.177275,
+        10.23955
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 34,
+      "mode": "B",
+      "request_ms": 135000,
+      "done_ms": 135003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 134999641850,
+        "operation_stop": 135004559500,
+        "posted": [
+          135001632300
+        ],
+        "dispatched": [
+          135004613000
+        ],
+        "replied": [
+          135004850250
+        ]
+      },
+      "sensor_round_trip_ms": 3.21795,
+      "bus_dispatch_ms": 2.9807,
+      "service_ms": 4.91765,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 35,
+      "mode": "E",
+      "request_ms": 137000,
+      "done_ms": 137017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 137001434150,
+        "operation_stop": 137019222800,
+        "posted": [
+          137006436050,
+          137007436025,
+          137008450000,
+          137009435975
+        ],
+        "dispatched": [
+          137006640050,
+          137008176450,
+          137009345000,
+          137009605225
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.16925
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 35,
+      "mode": "E",
+      "request_ms": 139000,
+      "done_ms": 139003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 138999558525,
+        "operation_stop": 139004554925,
+        "posted": [
+          139001554225
+        ],
+        "dispatched": [
+          139001672225
+        ],
+        "replied": [
+          139004793175
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.296675
+    },
+    {
+      "kind": "J",
+      "n": 36,
+      "mode": "B",
+      "request_ms": 141000,
+      "done_ms": 141016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 141001350550,
+        "operation_stop": 141018303975,
+        "posted": [
+          141005370475,
+          141006370450,
+          141007370425,
+          141008370425
+        ],
+        "dispatched": [
+          141018423700,
+          141018485950,
+          141018548200,
+          141018610450
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.177775,
+        10.240025
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 36,
+      "mode": "B",
+      "request_ms": 143000,
+      "done_ms": 143003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 142999474925,
+        "operation_stop": 143004393325,
+        "posted": [
+          143001466150
+        ],
+        "dispatched": [
+          143004446325
+        ],
+        "replied": [
+          143004683525
+        ]
+      },
+      "sensor_round_trip_ms": 3.217375,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 37,
+      "mode": "E",
+      "request_ms": 145000,
+      "done_ms": 145017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 145001267475,
+        "operation_stop": 145019056625,
+        "posted": [
+          145006269375,
+          145007269350,
+          145008283325,
+          145009269300
+        ],
+        "dispatched": [
+          145006472625,
+          145008009775,
+          145009179075,
+          145009440050
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78915,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.17075
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 37,
+      "mode": "E",
+      "request_ms": 147000,
+      "done_ms": 147003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 146999392350,
+        "operation_stop": 147004388250,
+        "posted": [
+          147001387550
+        ],
+        "dispatched": [
+          147001505550
+        ],
+        "replied": [
+          147004626500
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9959,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.297175
+    },
+    {
+      "kind": "J",
+      "n": 38,
+      "mode": "B",
+      "request_ms": 149000,
+      "done_ms": 149016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 149001183900,
+        "operation_stop": 149018137300,
+        "posted": [
+          149005203800,
+          149006203800,
+          149007203775,
+          149008203750
+        ],
+        "dispatched": [
+          149018256550,
+          149018318800,
+          149018381050,
+          149018443300
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.05275,
+        12.115,
+        11.177275,
+        10.23955
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 38,
+      "mode": "B",
+      "request_ms": 151000,
+      "done_ms": 151003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 150999308275,
+        "operation_stop": 151004226675,
+        "posted": [
+          151001299475
+        ],
+        "dispatched": [
+          151004279675
+        ],
+        "replied": [
+          151004516925
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 39,
+      "mode": "E",
+      "request_ms": 153000,
+      "done_ms": 153017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 153001101300,
+        "operation_stop": 153018889950,
+        "posted": [
+          153006103200,
+          153007103175,
+          153008117675,
+          153009103150
+        ],
+        "dispatched": [
+          153006306450,
+          153007843600,
+          153009013425,
+          153009274650
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.1715
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 39,
+      "mode": "E",
+      "request_ms": 155000,
+      "done_ms": 155003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 154999226425,
+        "operation_stop": 155004222075,
+        "posted": [
+          155001221400
+        ],
+        "dispatched": [
+          155001339900
+        ],
+        "replied": [
+          155004460325
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.1185,
+      "service_ms": 4.99565,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.059725
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 40,
+      "mode": "B",
+      "request_ms": 157000,
+      "done_ms": 157016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 157001017725,
+        "operation_stop": 157017971150,
+        "posted": [
+          157005037650,
+          157006037625,
+          157007037600,
+          157008037575
+        ],
+        "dispatched": [
+          157018090875,
+          157018153125,
+          157018215375,
+          157018277625
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.177775,
+        10.24005
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 40,
+      "mode": "B",
+      "request_ms": 159000,
+      "done_ms": 159003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 158999142100,
+        "operation_stop": 159004060500,
+        "posted": [
+          159001133300
+        ],
+        "dispatched": [
+          159004113500
+        ],
+        "replied": [
+          159004350750
+        ]
+      },
+      "sensor_round_trip_ms": 3.21745,
+      "bus_dispatch_ms": 2.9802,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 41,
+      "mode": "E",
+      "request_ms": 161000,
+      "done_ms": 161017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 161000934150,
+        "operation_stop": 161018722800,
+        "posted": [
+          161005936050,
+          161006936025,
+          161007951250,
+          161008935975
+        ],
+        "dispatched": [
+          161006139300,
+          161007677200,
+          161008847000,
+          161009107225
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.17125
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 41,
+      "mode": "E",
+      "request_ms": 163000,
+      "done_ms": 163003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 162999058525,
+        "operation_stop": 163004055425,
+        "posted": [
+          163001054225
+        ],
+        "dispatched": [
+          163001172975
+        ],
+        "replied": [
+          163004293675
+        ]
+      },
+      "sensor_round_trip_ms": 3.23945,
+      "bus_dispatch_ms": 0.11875,
+      "service_ms": 4.9969,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.296675
+    },
+    {
+      "kind": "J",
+      "n": 42,
+      "mode": "B",
+      "request_ms": 165000,
+      "done_ms": 165016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 165000850550,
+        "operation_stop": 165017803975,
+        "posted": [
+          165004870475,
+          165005870450,
+          165006870425,
+          165007870400
+        ],
+        "dispatched": [
+          165017923200,
+          165017985450,
+          165018048200,
+          165018110450
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.052725,
+        12.115,
+        11.177775,
+        10.24005
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 42,
+      "mode": "B",
+      "request_ms": 167000,
+      "done_ms": 167003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 166998974925,
+        "operation_stop": 167003893325,
+        "posted": [
+          167000966150
+        ],
+        "dispatched": [
+          167003946325
+        ],
+        "replied": [
+          167004183575
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 43,
+      "mode": "E",
+      "request_ms": 169000,
+      "done_ms": 169017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 169000767975,
+        "operation_stop": 169018556625,
+        "posted": [
+          169005769875,
+          169006769850,
+          169007784325,
+          169008769800
+        ],
+        "dispatched": [
+          169005973875,
+          169007510275,
+          169008679325,
+          169008940050
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.17025
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 43,
+      "mode": "E",
+      "request_ms": 171000,
+      "done_ms": 171003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 170998892350,
+        "operation_stop": 171003889500,
+        "posted": [
+          171000888050
+        ],
+        "dispatched": [
+          171001006050
+        ],
+        "replied": [
+          171004127750
+        ]
+      },
+      "sensor_round_trip_ms": 3.2397,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.99715,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.295925
+    },
+    {
+      "kind": "J",
+      "n": 44,
+      "mode": "B",
+      "request_ms": 173000,
+      "done_ms": 173016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 173000684400,
+        "operation_stop": 173017637800,
+        "posted": [
+          173004704300,
+          173005704275,
+          173006704275,
+          173007704250
+        ],
+        "dispatched": [
+          173017758025,
+          173017820275,
+          173017882525,
+          173017944775
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.053725,
+        12.116,
+        11.17825,
+        10.240525
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 44,
+      "mode": "B",
+      "request_ms": 175000,
+      "done_ms": 175003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 174998809275,
+        "operation_stop": 175003727150,
+        "posted": [
+          175000799975
+        ],
+        "dispatched": [
+          175003780150
+        ],
+        "replied": [
+          175004017400
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.917875,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 45,
+      "mode": "E",
+      "request_ms": 177000,
+      "done_ms": 177017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 177000601300,
+        "operation_stop": 177018390275,
+        "posted": [
+          177005603200,
+          177006603175,
+          177007617650,
+          177008603150
+        ],
+        "dispatched": [
+          177005806450,
+          177007343600,
+          177008513400,
+          177008774900
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.788975,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.17175
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 45,
+      "mode": "E",
+      "request_ms": 179000,
+      "done_ms": 179003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 178998725675,
+        "operation_stop": 179003722075,
+        "posted": [
+          179000721400
+        ],
+        "dispatched": [
+          179000839400
+        ],
+        "replied": [
+          179003960325
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060725
+      ],
+      "stop_to_next_ADC_ms": 3.2972
+    },
+    {
+      "kind": "J",
+      "n": 46,
+      "mode": "B",
+      "request_ms": 181000,
+      "done_ms": 181016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 181000517725,
+        "operation_stop": 181017471150,
+        "posted": [
+          181004537650,
+          181005537625,
+          181006537600,
+          181007537575
+        ],
+        "dispatched": [
+          181017590875,
+          181017653125,
+          181017715375,
+          181017777625
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.177775,
+        10.24005
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 46,
+      "mode": "B",
+      "request_ms": 183000,
+      "done_ms": 183003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 182998642850,
+        "operation_stop": 183003560500,
+        "posted": [
+          183000633300
+        ],
+        "dispatched": [
+          183003614000
+        ],
+        "replied": [
+          183003851250
+        ]
+      },
+      "sensor_round_trip_ms": 3.21795,
+      "bus_dispatch_ms": 2.9807,
+      "service_ms": 4.91765,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 47,
+      "mode": "E",
+      "request_ms": 185000,
+      "done_ms": 185017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 185000435150,
+        "operation_stop": 185018223775,
+        "posted": [
+          185005437025,
+          185006437025,
+          185007452000,
+          185008436975
+        ],
+        "dispatched": [
+          185005640275,
+          185007177450,
+          185008347750,
+          185008609475
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.788625,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.1725
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 47,
+      "mode": "E",
+      "request_ms": 187000,
+      "done_ms": 187003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 186998559525,
+        "operation_stop": 187003555900,
+        "posted": [
+          187000555225
+        ],
+        "dispatched": [
+          187000673225
+        ],
+        "replied": [
+          187003794150
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.996375,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 48,
+      "mode": "B",
+      "request_ms": 189000,
+      "done_ms": 189016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 189000351550,
+        "operation_stop": 189017304975,
+        "posted": [
+          189004371475,
+          189005371450,
+          189006371425,
+          189007371400
+        ],
+        "dispatched": [
+          189017425200,
+          189017487450,
+          189017549700,
+          189017611950
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053725,
+        12.116,
+        11.178275,
+        10.24055
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 48,
+      "mode": "B",
+      "request_ms": 191000,
+      "done_ms": 191003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 190998475925,
+        "operation_stop": 191003394325,
+        "posted": [
+          191000467150
+        ],
+        "dispatched": [
+          191003447325
+        ],
+        "replied": [
+          191003684575
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 49,
+      "mode": "E",
+      "request_ms": 193000,
+      "done_ms": 193017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 193000267475,
+        "operation_stop": 193018056125,
+        "posted": [
+          193005269375,
+          193006269350,
+          193007284575,
+          193008269300
+        ],
+        "dispatched": [
+          193005472625,
+          193007010525,
+          193008180325,
+          193008440525
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.171225
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 49,
+      "mode": "E",
+      "request_ms": 195000,
+      "done_ms": 195003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 194998392350,
+        "operation_stop": 195003388250,
+        "posted": [
+          195000387550
+        ],
+        "dispatched": [
+          195000505550
+        ],
+        "replied": [
+          195003626500
+        ]
+      },
+      "sensor_round_trip_ms": 3.23895,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9959,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.297175
+    },
+    {
+      "kind": "J",
+      "n": 50,
+      "mode": "B",
+      "request_ms": 197000,
+      "done_ms": 197016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 197000183900,
+        "operation_stop": 197017137300,
+        "posted": [
+          197004203800,
+          197005203775,
+          197006203775,
+          197007203750
+        ],
+        "dispatched": [
+          197017256525,
+          197017318775,
+          197017381525,
+          197017443775
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.052725,
+        12.115,
+        11.17775,
+        10.240025
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 50,
+      "mode": "B",
+      "request_ms": 199000,
+      "done_ms": 199003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 198998308275,
+        "operation_stop": 199003226650,
+        "posted": [
+          199000299475
+        ],
+        "dispatched": [
+          199003279650
+        ],
+        "replied": [
+          199003516900
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.918375,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 51,
+      "mode": "E",
+      "request_ms": 201000,
+      "done_ms": 201017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 201000101300,
+        "operation_stop": 201017889950,
+        "posted": [
+          201005103200,
+          201006103175,
+          201007117650,
+          201008103150
+        ],
+        "dispatched": [
+          201005307200,
+          201006843600,
+          201008012650,
+          201008273400
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.17025
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 51,
+      "mode": "E",
+      "request_ms": 203000,
+      "done_ms": 203003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 202998226425,
+        "operation_stop": 203003222075,
+        "posted": [
+          203000221400
+        ],
+        "dispatched": [
+          203000339900
+        ],
+        "replied": [
+          203003460325
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.1185,
+      "service_ms": 4.99565,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.059725
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 52,
+      "mode": "B",
+      "request_ms": 205000,
+      "done_ms": 205016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 205000017500,
+        "operation_stop": 205016971150,
+        "posted": [
+          205004037650,
+          205005037625,
+          205006037600,
+          205007037575
+        ],
+        "dispatched": [
+          205017091375,
+          205017153625,
+          205017215875,
+          205017278125
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.95365,
+      "alarm_latency_ms": [
+        13.053725,
+        12.116,
+        11.178275,
+        10.24055
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 52,
+      "mode": "B",
+      "request_ms": 207000,
+      "done_ms": 207003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 206998142100,
+        "operation_stop": 207003060500,
+        "posted": [
+          207000133250
+        ],
+        "dispatched": [
+          207003113500
+        ],
+        "replied": [
+          207003350750
+        ]
+      },
+      "sensor_round_trip_ms": 3.2175,
+      "bus_dispatch_ms": 2.98025,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 53,
+      "mode": "E",
+      "request_ms": 209000,
+      "done_ms": 209017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 208999934650,
+        "operation_stop": 209017723775,
+        "posted": [
+          209004936525,
+          209005936525,
+          209006951000,
+          209007936475
+        ],
+        "dispatched": [
+          209005139775,
+          209006676950,
+          209007846750,
+          209008108225
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.789125,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.17175
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 53,
+      "mode": "E",
+      "request_ms": 211000,
+      "done_ms": 211003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 210998059025,
+        "operation_stop": 211003055900,
+        "posted": [
+          211000054500
+        ],
+        "dispatched": [
+          211000173250
+        ],
+        "replied": [
+          211003294150
+        ]
+      },
+      "sensor_round_trip_ms": 3.23965,
+      "bus_dispatch_ms": 0.11875,
+      "service_ms": 4.996875,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0607
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 54,
+      "mode": "B",
+      "request_ms": 213000,
+      "done_ms": 213016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 212999851050,
+        "operation_stop": 213016804475,
+        "posted": [
+          213003870975,
+          213004870950,
+          213005870925,
+          213006870900
+        ],
+        "dispatched": [
+          213016924200,
+          213016986450,
+          213017048700,
+          213017110950
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.177775,
+        10.24005
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 54,
+      "mode": "B",
+      "request_ms": 215000,
+      "done_ms": 215003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 214997975425,
+        "operation_stop": 215002893825,
+        "posted": [
+          214999966650
+        ],
+        "dispatched": [
+          215002946825
+        ],
+        "replied": [
+          215003184075
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 55,
+      "mode": "E",
+      "request_ms": 217000,
+      "done_ms": 217017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 216999768475,
+        "operation_stop": 217017557125,
+        "posted": [
+          217004770375,
+          217005770350,
+          217006785325,
+          217007770300
+        ],
+        "dispatched": [
+          217004973625,
+          217006510775,
+          217007681075,
+          217007942800
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.740425,
+        0.89575,
+        0.1725
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 55,
+      "mode": "E",
+      "request_ms": 219000,
+      "done_ms": 219003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 218997892850,
+        "operation_stop": 219002890000,
+        "posted": [
+          218999888550
+        ],
+        "dispatched": [
+          219000006500
+        ],
+        "replied": [
+          219003128250
+        ]
+      },
+      "sensor_round_trip_ms": 3.2397,
+      "bus_dispatch_ms": 0.11795,
+      "service_ms": 4.99715,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.295925
+    },
+    {
+      "kind": "J",
+      "n": 56,
+      "mode": "B",
+      "request_ms": 221000,
+      "done_ms": 221016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 220999684900,
+        "operation_stop": 221016638300,
+        "posted": [
+          221003704800,
+          221004704775,
+          221005704775,
+          221006704750
+        ],
+        "dispatched": [
+          221016758525,
+          221016820775,
+          221016883025,
+          221016945275
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.9534,
+      "alarm_latency_ms": [
+        13.053725,
+        12.116,
+        11.17825,
+        10.240525
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 56,
+      "mode": "B",
+      "request_ms": 223000,
+      "done_ms": 223003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 222997809775,
+        "operation_stop": 223002727650,
+        "posted": [
+          222999800475
+        ],
+        "dispatched": [
+          223002780650
+        ],
+        "replied": [
+          223003017900
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.917875,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    },
+    {
+      "kind": "J",
+      "n": 57,
+      "mode": "E",
+      "request_ms": 225000,
+      "done_ms": 225017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 224999601300,
+        "operation_stop": 225017389950,
+        "posted": [
+          225004603200,
+          225005603175,
+          225006618900,
+          225007603150
+        ],
+        "dispatched": [
+          225004806450,
+          225006344350,
+          225007514650,
+          225007775400
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.78865,
+      "alarm_latency_ms": [
+        0.20325,
+        0.741175,
+        0.89575,
+        0.17225
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 57,
+      "mode": "E",
+      "request_ms": 227000,
+      "done_ms": 227003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 226997725675,
+        "operation_stop": 227002722075,
+        "posted": [
+          226999721400
+        ],
+        "dispatched": [
+          226999839400
+        ],
+        "replied": [
+          227002960325
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.9964,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060725
+      ],
+      "stop_to_next_ADC_ms": 3.2972
+    },
+    {
+      "kind": "J",
+      "n": 58,
+      "mode": "B",
+      "request_ms": 229000,
+      "done_ms": 229016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 228999517725,
+        "operation_stop": 229016471150,
+        "posted": [
+          229003537650,
+          229004537625,
+          229005537600,
+          229006537575
+        ],
+        "dispatched": [
+          229016590875,
+          229016653125,
+          229016715875,
+          229016778125
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.053225,
+        12.1155,
+        11.178275,
+        10.24055
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 58,
+      "mode": "B",
+      "request_ms": 231000,
+      "done_ms": 231003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 230997642850,
+        "operation_stop": 231002560500,
+        "posted": [
+          230999633300
+        ],
+        "dispatched": [
+          231002614000
+        ],
+        "replied": [
+          231002851250
+        ]
+      },
+      "sensor_round_trip_ms": 3.21795,
+      "bus_dispatch_ms": 2.9807,
+      "service_ms": 4.91765,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0602
+      ],
+      "stop_to_next_ADC_ms": 3.374175
+    },
+    {
+      "kind": "J",
+      "n": 59,
+      "mode": "E",
+      "request_ms": 233000,
+      "done_ms": 233017,
+      "queue_peak": 2,
+      "VCD_ns": {
+        "operation_start": 232999435150,
+        "operation_stop": 233017223775,
+        "posted": [
+          233004437025,
+          233005437025,
+          233006452000,
+          233007436975
+        ],
+        "dispatched": [
+          233004641025,
+          233006177450,
+          233007347000,
+          233007608225
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 17.788625,
+      "alarm_latency_ms": [
+        0.204,
+        0.740425,
+        0.895,
+        0.17125
+      ],
+      "alarms_before_DONE": 4
+    },
+    {
+      "kind": "B",
+      "n": 59,
+      "mode": "E",
+      "request_ms": 235000,
+      "done_ms": 235003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 234997559525,
+        "operation_stop": 235002555900,
+        "posted": [
+          234999555225
+        ],
+        "dispatched": [
+          234999673225
+        ],
+        "replied": [
+          235002794150
+        ]
+      },
+      "sensor_round_trip_ms": 3.238925,
+      "bus_dispatch_ms": 0.118,
+      "service_ms": 4.996375,
+      "Bus_dispatch_before_ready": true,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.0597
+      ],
+      "stop_to_next_ADC_ms": 3.2967
+    },
+    {
+      "kind": "J",
+      "n": 60,
+      "mode": "B",
+      "request_ms": 237000,
+      "done_ms": 237016,
+      "queue_peak": 4,
+      "VCD_ns": {
+        "operation_start": 236999351550,
+        "operation_stop": 237016304975,
+        "posted": [
+          237003371475,
+          237004371450,
+          237005371425,
+          237006371400
+        ],
+        "dispatched": [
+          237016425700,
+          237016487950,
+          237016550200,
+          237016612450
+        ],
+        "replied": []
+      },
+      "log_to_done_ms": 16.953425,
+      "alarm_latency_ms": [
+        13.054225,
+        12.1165,
+        11.178775,
+        10.24105
+      ],
+      "alarms_before_DONE": 0
+    },
+    {
+      "kind": "B",
+      "n": 60,
+      "mode": "B",
+      "request_ms": 239000,
+      "done_ms": 239003,
+      "queue_peak": 0,
+      "VCD_ns": {
+        "operation_start": 238997475925,
+        "operation_stop": 239002394325,
+        "posted": [
+          238999467150
+        ],
+        "dispatched": [
+          239002447325
+        ],
+        "replied": [
+          239002684575
+        ]
+      },
+      "sensor_round_trip_ms": 3.217425,
+      "bus_dispatch_ms": 2.980175,
+      "service_ms": 4.9184,
+      "Bus_dispatch_before_ready": false,
+      "ADC_during_service": 0,
+      "ADC_periods_ms": [
+        50.060225
+      ],
+      "stop_to_next_ADC_ms": 3.3742
+    }
+  ],
+  "UART_rows": 120,
+  "wire_UART_rows": 120,
+  "BOOT": 1,
+  "FATAL": [],
+  "ADC_starts": 4792,
+  "ADC_periods_over_75ms": 0,
+  "Cue_periodic_releases": 23964,
+  "physical_PIR_rises": 60,
+  "last_UART_MCUms": 239003,
+  "VCD_end_ms": 239646.018175,
+  "scope": "Journal uses actual Flash and CRC with an equal 8 ms observation hold. Bus and Sensor model I2C service; ADC/PIR are actual simulated input channels.",
+  "sha256": {
+    "capture.vcd": "d7e4abb7d042f1dfcd1eca43d9ec7949c3d071e2e3ee8d810a15afb6d1ad57e2",
+    "uart.raw": "fe889b1cd6254627eac6ac6d4b2d843f420338df345fe4ede3341f920d4c397a",
+    "firmware.elf": "bc171440a5d57af3cd781f1145050cb0f75d10d35ecc16026c9362ec8d601600",
+    "firmware-erased.hex": "2c261e6c036177be37a3947cde3490dcccbd4b8905ec0a68a1dc464d2dbf59be",
+    "diagram.json": "254fffbacc12a476dcb76eed4f058098d77aa28cb27609a60713a46afc3092bf"
+  }
+}

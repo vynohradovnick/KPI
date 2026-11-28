@@ -1,0 +1,43 @@
+{
+  "scenario": "S2",
+  "firmware": "rtos",
+  "ELF_SHA256": "3663e9034c13d082b65e59bd97c9aebb34c72b15ea3b8dd7eb0a97dbb1dc3514",
+  "HEX_SHA256": "39d1bb4dae63c2f416c7d2caeb6fbccd4099f830bdcdd80a6aa17d6e63f1b645",
+  "files": {
+    "uart.raw": {
+      "file": "metrics/lab5/S2/rtos/uart.raw.gz",
+      "uncompressed_sha256": "aff48479e55f15d896edfa4fdda6f9727535bfd2f38cba3232104d23bf75a158",
+      "bytes": 121756
+    },
+    "capture.vcd": {
+      "file": "captures/lab5/S2/rtos/capture.vcd.gz",
+      "uncompressed_sha256": "e7e8da67b4b6d9e77a0f896d5c8f9cbffb98a27f238264f88c62cbb2a58f616e",
+      "bytes": 49880172
+    },
+    "diagram.json": {
+      "file": "metrics/lab5/S2/rtos/diagram.json",
+      "uncompressed_sha256": "da2653f58a4b70d507a005c50e31ff4d7bfb860d8f69d6ab74f9b5173148dcfb",
+      "bytes": 2911
+    },
+    "commands.jsonl": {
+      "file": "metrics/lab5/S2/rtos/commands.jsonl",
+      "uncompressed_sha256": "4be6ae005a093c4e5ec23b43451e8cadb4d119bb3b16d9236ebf9d135bbdc0a5",
+      "bytes": 6551
+    },
+    "S2.result.json": {
+      "file": "metrics/lab5/S2/rtos/S2.result.json",
+      "uncompressed_sha256": "bfa9b804dfd57a2cf06ad71486ae2af030ec7cba8600c02dae5cbb052a236d86",
+      "bytes": 66208
+    },
+    "clock-validation.json": {
+      "file": "metrics/lab5/S2/rtos/clock-validation.json",
+      "uncompressed_sha256": "b583bf1f197cb9ec6f7e008990230eb649dee7af55efc71a7b7083ba3d9ef945",
+      "bytes": 1071
+    },
+    "hour-validation.json": {
+      "file": "metrics/lab5/S2/rtos/hour-validation.json",
+      "uncompressed_sha256": "e5d7abb98bc0de115fac02fa716a990f896e460d906d09869b4d26c17d45e1a2",
+      "bytes": 846
+    }
+  }
+}

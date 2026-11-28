@@ -1,0 +1,8 @@
+{
+  "elf_sha256": "794c17af5950f033624665ef74ff42ffd62176723985ec2d50bc7db3d7363c1b",
+  "files": {
+    "capture.vcd.gz": "488395603670fa5ea55a603613d34a378b831b9017141337b9cad3f32fee30c9",
+    "uart.raw.gz": "ff83870ca3849bcf4d03d062dac4daa8c6420b2ecead18ae8e34113aa0ed749c",
+    "journal-cancellation.json": "f5b92044bcd0c06144a5714c8251c29e6a489d2a9ce0e2456c11543476173054"
+  }
+}

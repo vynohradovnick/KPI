@@ -1,0 +1,144 @@
+{
+  "state": "failed",
+  "detail": "no complete MCU status for 60 host seconds; MCU duration unproved required memory or task measurements missing final journal header missing",
+  "mcu_start_ms": 5005,
+  "mcu_end_ms": 40006,
+  "mcu_elapsed_ms": 35001,
+  "target_mcu_ms": 600000,
+  "status_count": 16,
+  "boot_lines_observed": 1,
+  "input_mode": "host UART",
+  "status_gaps": 0,
+  "storage_errors": 0,
+  "event_count": 6,
+  "rx_drops": 19,
+  "journal_records": 0,
+  "journal_records_matched": 0,
+  "journal_last": null,
+  "initial_last": 0,
+  "journal_validation": false,
+  "events_acknowledged_at_log_header": null,
+  "successful_events_after_log_snapshot": null,
+  "memory_snapshots": [
+    {
+      "free": 0,
+      "min_ever_free": 0,
+      "total": 0,
+      "static": 1,
+      "msp_used": 444
+    }
+  ],
+  "task_snapshots": [],
+  "task_details": [],
+  "queue_snapshots": [],
+  "os_snapshots": [
+    {
+      "name": "console",
+      "runtime_ms": 0,
+      "total_ms": 7,
+      "free_min_words": 178,
+      "prio": 2
+    },
+    {
+      "name": "journal",
+      "runtime_ms": 0,
+      "total_ms": 7,
+      "free_min_words": 109,
+      "prio": 1
+    },
+    {
+      "name": "IDLE",
+      "runtime_ms": 0,
+      "total_ms": 7,
+      "free_min_words": 77,
+      "prio": 0
+    },
+    {
+      "name": "cue",
+      "runtime_ms": 3,
+      "total_ms": 7,
+      "free_min_words": 101,
+      "prio": 5
+    },
+    {
+      "name": "light",
+      "runtime_ms": 0,
+      "total_ms": 7,
+      "free_min_words": 101,
+      "prio": 4
+    },
+    {
+      "name": "imu",
+      "runtime_ms": 0,
+      "total_ms": 7,
+      "free_min_words": 101,
+      "prio": 3
+    }
+  ],
+  "variant": "qp",
+  "qp_queues": [
+    {
+      "ao": "cue",
+      "used": 0,
+      "capacity": 12,
+      "peak": 1,
+      "live_peak": 2
+    },
+    {
+      "ao": "light",
+      "used": 0,
+      "capacity": 4,
+      "peak": 1,
+      "live_peak": 1
+    },
+    {
+      "ao": "imu",
+      "used": 0,
+      "capacity": 6,
+      "peak": 2,
+      "live_peak": 2
+    },
+    {
+      "ao": "console",
+      "used": 1,
+      "capacity": 12,
+      "peak": 2,
+      "live_peak": 2
+    },
+    {
+      "ao": "journal",
+      "used": 0,
+      "capacity": 6,
+      "peak": 2,
+      "live_peak": 2
+    }
+  ],
+  "qp_pools": [
+    {
+      "small_min": 5,
+      "payload_min": 7,
+      "line_min": 2,
+      "sample_MCUms": 5027
+    }
+  ],
+  "qp_console": [
+    {
+      "tx_drop": 0,
+      "defer_min": 5
+    }
+  ],
+  "qp_irq": [
+    {
+      "pir": 0,
+      "adc": 0,
+      "lost": 0,
+      "rx_drop": 0,
+      "frame_drop": 0
+    }
+  ],
+  "log_complete": false,
+  "elf_sha256": "cbd698284d359ef4310d784f262dd4c7a4bd57e9e82b1f4fbc705950c5ec63cf",
+  "control_pauses": [],
+  "raw_sha256": "24d13699fa34c24e3e0f2a300c2c9a46c34d902dcfb4e3d26f456965964b94c2",
+  "host_elapsed_s": 227.0863539580023
+}

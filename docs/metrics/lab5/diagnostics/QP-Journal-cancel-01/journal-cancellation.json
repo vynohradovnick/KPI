@@ -1,0 +1,1509 @@
+{
+  "verified": true,
+  "issues": [],
+  "comparison": {
+    "split": {
+      "count": 30,
+      "timeout_to_dispatch_ms": {
+        "n": 30,
+        "min": 0.20225,
+        "mean": 0.20733333333333331,
+        "median": 0.20725,
+        "max": 0.208,
+        "p95": 0.20799999999999996
+      },
+      "timeout_to_stop_ms": {
+        "n": 30,
+        "min": 4.443675,
+        "mean": 4.4532275,
+        "median": 4.45365,
+        "max": 4.454175,
+        "p95": 4.45409625
+      },
+      "CRC_commits": 0,
+      "CRC_half_launches": 0,
+      "prior_committed_record_checks": 29
+    },
+    "monolithic": {
+      "count": 30,
+      "timeout_to_dispatch_ms": {
+        "n": 30,
+        "min": 12.7255,
+        "mean": 13.059045833333332,
+        "median": 13.070975,
+        "max": 13.07125,
+        "p95": 13.07125
+      },
+      "timeout_to_stop_ms": {
+        "n": 30,
+        "min": 12.65325,
+        "mean": 12.654665833333333,
+        "median": 12.655125,
+        "max": 12.6595,
+        "p95": 12.65525
+      },
+      "CRC_commits": 30,
+      "CRC_half_launches": 30,
+      "prior_committed_record_checks": 29
+    }
+  },
+  "operations": [
+    {
+      "n": 1,
+      "mode": "S",
+      "UART_ms": {
+        "start": 1006,
+        "timeout": 1012,
+        "dispatch": 1012,
+        "stop": 1016
+      },
+      "VCD_ns": {
+        "start": 1012441050,
+        "timeout": 1016694700,
+        "dispatch": 1016896950,
+        "stop": 1021138375,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20225,
+      "timeout_to_stop_ms": 4.443675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": false,
+      "prior_intact": true,
+      "last_sequence": 0
+    },
+    {
+      "n": 2,
+      "mode": "M",
+      "UART_ms": {
+        "start": 5006,
+        "timeout": 5011,
+        "dispatch": 5023,
+        "stop": 5023
+      },
+      "VCD_ns": {
+        "start": 5012374225,
+        "timeout": 5015611400,
+        "dispatch": 5028336900,
+        "stop": 5028270900,
+        "CRC_half": 5019684050
+      },
+      "timeout_to_dispatch_ms": 12.7255,
+      "timeout_to_stop_ms": 12.6595,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": false,
+      "prior_intact": true,
+      "last_sequence": 1
+    },
+    {
+      "n": 3,
+      "mode": "S",
+      "UART_ms": {
+        "start": 9006,
+        "timeout": 9012,
+        "dispatch": 9012,
+        "stop": 9016
+      },
+      "VCD_ns": {
+        "start": 9012285650,
+        "timeout": 9016528050,
+        "dispatch": 9016735300,
+        "stop": 9020981950,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.4539,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 1
+    },
+    {
+      "n": 4,
+      "mode": "M",
+      "UART_ms": {
+        "start": 13006,
+        "timeout": 13011,
+        "dispatch": 13024,
+        "stop": 13023
+      },
+      "VCD_ns": {
+        "start": 13012202800,
+        "timeout": 13015444725,
+        "dispatch": 13028513950,
+        "stop": 13028097975,
+        "CRC_half": 13019513650
+      },
+      "timeout_to_dispatch_ms": 13.069225,
+      "timeout_to_stop_ms": 12.65325,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 2
+    },
+    {
+      "n": 5,
+      "mode": "S",
+      "UART_ms": {
+        "start": 17006,
+        "timeout": 17012,
+        "dispatch": 17012,
+        "stop": 17016
+      },
+      "VCD_ns": {
+        "start": 17012119725,
+        "timeout": 17016361375,
+        "dispatch": 17016569375,
+        "stop": 17020815025,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.45365,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 2
+    },
+    {
+      "n": 6,
+      "mode": "M",
+      "UART_ms": {
+        "start": 21006,
+        "timeout": 21011,
+        "dispatch": 21024,
+        "stop": 21023
+      },
+      "VCD_ns": {
+        "start": 21012035650,
+        "timeout": 21015278050,
+        "dispatch": 21028349300,
+        "stop": 21027933300,
+        "CRC_half": 21019346475
+      },
+      "timeout_to_dispatch_ms": 13.07125,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 3
+    },
+    {
+      "n": 7,
+      "mode": "S",
+      "UART_ms": {
+        "start": 25006,
+        "timeout": 25012,
+        "dispatch": 25012,
+        "stop": 25016
+      },
+      "VCD_ns": {
+        "start": 25011953050,
+        "timeout": 25016194700,
+        "dispatch": 25016401950,
+        "stop": 25020647875,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 3
+    },
+    {
+      "n": 8,
+      "mode": "M",
+      "UART_ms": {
+        "start": 29006,
+        "timeout": 29011,
+        "dispatch": 29024,
+        "stop": 29023
+      },
+      "VCD_ns": {
+        "start": 29011868975,
+        "timeout": 29015111400,
+        "dispatch": 29028182625,
+        "stop": 29027766650,
+        "CRC_half": 29019179800
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 4
+    },
+    {
+      "n": 9,
+      "mode": "S",
+      "UART_ms": {
+        "start": 33006,
+        "timeout": 33012,
+        "dispatch": 33012,
+        "stop": 33016
+      },
+      "VCD_ns": {
+        "start": 33011786400,
+        "timeout": 33016028050,
+        "dispatch": 33016235300,
+        "stop": 33020481700,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.45365,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 4
+    },
+    {
+      "n": 10,
+      "mode": "M",
+      "UART_ms": {
+        "start": 37006,
+        "timeout": 37011,
+        "dispatch": 37024,
+        "stop": 37023
+      },
+      "VCD_ns": {
+        "start": 37011703050,
+        "timeout": 37014944725,
+        "dispatch": 37028014700,
+        "stop": 37027598225,
+        "CRC_half": 37019013900
+      },
+      "timeout_to_dispatch_ms": 13.069975,
+      "timeout_to_stop_ms": 12.6535,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 5
+    },
+    {
+      "n": 11,
+      "mode": "S",
+      "UART_ms": {
+        "start": 41006,
+        "timeout": 41012,
+        "dispatch": 41012,
+        "stop": 41016
+      },
+      "VCD_ns": {
+        "start": 41011618975,
+        "timeout": 41015861375,
+        "dispatch": 41016069375,
+        "stop": 41020314550,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 5
+    },
+    {
+      "n": 12,
+      "mode": "M",
+      "UART_ms": {
+        "start": 45006,
+        "timeout": 45011,
+        "dispatch": 45024,
+        "stop": 45023
+      },
+      "VCD_ns": {
+        "start": 45011535650,
+        "timeout": 45014778050,
+        "dispatch": 45027849275,
+        "stop": 45027433300,
+        "CRC_half": 45018846475
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 6
+    },
+    {
+      "n": 13,
+      "mode": "S",
+      "UART_ms": {
+        "start": 49006,
+        "timeout": 49012,
+        "dispatch": 49012,
+        "stop": 49016
+      },
+      "VCD_ns": {
+        "start": 49011453050,
+        "timeout": 49015694700,
+        "dispatch": 49015901950,
+        "stop": 49020148875,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.454175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 6
+    },
+    {
+      "n": 14,
+      "mode": "M",
+      "UART_ms": {
+        "start": 53006,
+        "timeout": 53011,
+        "dispatch": 53024,
+        "stop": 53023
+      },
+      "VCD_ns": {
+        "start": 53011368975,
+        "timeout": 53014611400,
+        "dispatch": 53027682375,
+        "stop": 53027266400,
+        "CRC_half": 53018679800
+      },
+      "timeout_to_dispatch_ms": 13.070975,
+      "timeout_to_stop_ms": 12.655,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 7
+    },
+    {
+      "n": 15,
+      "mode": "S",
+      "UART_ms": {
+        "start": 57006,
+        "timeout": 57012,
+        "dispatch": 57012,
+        "stop": 57016
+      },
+      "VCD_ns": {
+        "start": 57011285650,
+        "timeout": 57015528025,
+        "dispatch": 57015735775,
+        "stop": 57019981200,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20775,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 7
+    },
+    {
+      "n": 16,
+      "mode": "M",
+      "UART_ms": {
+        "start": 61006,
+        "timeout": 61011,
+        "dispatch": 61024,
+        "stop": 61023
+      },
+      "VCD_ns": {
+        "start": 61011202300,
+        "timeout": 61014444725,
+        "dispatch": 61027513950,
+        "stop": 61027097975,
+        "CRC_half": 61018513900
+      },
+      "timeout_to_dispatch_ms": 13.069225,
+      "timeout_to_stop_ms": 12.65325,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 8
+    },
+    {
+      "n": 17,
+      "mode": "S",
+      "UART_ms": {
+        "start": 65006,
+        "timeout": 65012,
+        "dispatch": 65012,
+        "stop": 65016
+      },
+      "VCD_ns": {
+        "start": 65011120225,
+        "timeout": 65015361375,
+        "dispatch": 65015568625,
+        "stop": 65019815025,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.45365,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 8
+    },
+    {
+      "n": 18,
+      "mode": "M",
+      "UART_ms": {
+        "start": 69006,
+        "timeout": 69011,
+        "dispatch": 69024,
+        "stop": 69023
+      },
+      "VCD_ns": {
+        "start": 69011035650,
+        "timeout": 69014278050,
+        "dispatch": 69027349025,
+        "stop": 69026933050,
+        "CRC_half": 69018346225
+      },
+      "timeout_to_dispatch_ms": 13.070975,
+      "timeout_to_stop_ms": 12.655,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 9
+    },
+    {
+      "n": 19,
+      "mode": "S",
+      "UART_ms": {
+        "start": 73006,
+        "timeout": 73012,
+        "dispatch": 73012,
+        "stop": 73016
+      },
+      "VCD_ns": {
+        "start": 73010952300,
+        "timeout": 73015194700,
+        "dispatch": 73015401950,
+        "stop": 73019648625,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453925,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 9
+    },
+    {
+      "n": 20,
+      "mode": "M",
+      "UART_ms": {
+        "start": 77006,
+        "timeout": 77011,
+        "dispatch": 77024,
+        "stop": 77023
+      },
+      "VCD_ns": {
+        "start": 77010869475,
+        "timeout": 77014111400,
+        "dispatch": 77027180625,
+        "stop": 77026764650,
+        "CRC_half": 77018180300
+      },
+      "timeout_to_dispatch_ms": 13.069225,
+      "timeout_to_stop_ms": 12.65325,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 10
+    },
+    {
+      "n": 21,
+      "mode": "S",
+      "UART_ms": {
+        "start": 81006,
+        "timeout": 81012,
+        "dispatch": 81012,
+        "stop": 81016
+      },
+      "VCD_ns": {
+        "start": 81010786400,
+        "timeout": 81015028025,
+        "dispatch": 81015236025,
+        "stop": 81019481700,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.453675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 10
+    },
+    {
+      "n": 22,
+      "mode": "M",
+      "UART_ms": {
+        "start": 85006,
+        "timeout": 85011,
+        "dispatch": 85024,
+        "stop": 85023
+      },
+      "VCD_ns": {
+        "start": 85010702300,
+        "timeout": 85013944725,
+        "dispatch": 85027015950,
+        "stop": 85026599975,
+        "CRC_half": 85018013150
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 11
+    },
+    {
+      "n": 23,
+      "mode": "S",
+      "UART_ms": {
+        "start": 89006,
+        "timeout": 89012,
+        "dispatch": 89012,
+        "stop": 89016
+      },
+      "VCD_ns": {
+        "start": 89010619725,
+        "timeout": 89014861375,
+        "dispatch": 89015068625,
+        "stop": 89019314550,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 11
+    },
+    {
+      "n": 24,
+      "mode": "M",
+      "UART_ms": {
+        "start": 93006,
+        "timeout": 93011,
+        "dispatch": 93024,
+        "stop": 93023
+      },
+      "VCD_ns": {
+        "start": 93010535650,
+        "timeout": 93013778050,
+        "dispatch": 93026849300,
+        "stop": 93026433300,
+        "CRC_half": 93017846475
+      },
+      "timeout_to_dispatch_ms": 13.07125,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 12
+    },
+    {
+      "n": 25,
+      "mode": "S",
+      "UART_ms": {
+        "start": 97006,
+        "timeout": 97012,
+        "dispatch": 97012,
+        "stop": 97016
+      },
+      "VCD_ns": {
+        "start": 97010453050,
+        "timeout": 97014694700,
+        "dispatch": 97014901950,
+        "stop": 97019148375,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 12
+    },
+    {
+      "n": 26,
+      "mode": "M",
+      "UART_ms": {
+        "start": 101006,
+        "timeout": 101011,
+        "dispatch": 101024,
+        "stop": 101023
+      },
+      "VCD_ns": {
+        "start": 101010369725,
+        "timeout": 101013611400,
+        "dispatch": 101026681375,
+        "stop": 101026264900,
+        "CRC_half": 101017680550
+      },
+      "timeout_to_dispatch_ms": 13.069975,
+      "timeout_to_stop_ms": 12.6535,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 13
+    },
+    {
+      "n": 27,
+      "mode": "S",
+      "UART_ms": {
+        "start": 105006,
+        "timeout": 105012,
+        "dispatch": 105012,
+        "stop": 105016
+      },
+      "VCD_ns": {
+        "start": 105010285650,
+        "timeout": 105014528050,
+        "dispatch": 105014736050,
+        "stop": 105018981200,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.45315,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 13
+    },
+    {
+      "n": 28,
+      "mode": "M",
+      "UART_ms": {
+        "start": 109006,
+        "timeout": 109011,
+        "dispatch": 109024,
+        "stop": 109023
+      },
+      "VCD_ns": {
+        "start": 109010202300,
+        "timeout": 109013444725,
+        "dispatch": 109026515950,
+        "stop": 109026099975,
+        "CRC_half": 109017513150
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 14
+    },
+    {
+      "n": 29,
+      "mode": "S",
+      "UART_ms": {
+        "start": 113006,
+        "timeout": 113012,
+        "dispatch": 113012,
+        "stop": 113016
+      },
+      "VCD_ns": {
+        "start": 113010119725,
+        "timeout": 113014361375,
+        "dispatch": 113014568625,
+        "stop": 113018815550,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.454175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 14
+    },
+    {
+      "n": 30,
+      "mode": "M",
+      "UART_ms": {
+        "start": 117006,
+        "timeout": 117011,
+        "dispatch": 117024,
+        "stop": 117023
+      },
+      "VCD_ns": {
+        "start": 117010035650,
+        "timeout": 117013278050,
+        "dispatch": 117026349300,
+        "stop": 117025933300,
+        "CRC_half": 117017346475
+      },
+      "timeout_to_dispatch_ms": 13.07125,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 15
+    },
+    {
+      "n": 31,
+      "mode": "S",
+      "UART_ms": {
+        "start": 121006,
+        "timeout": 121012,
+        "dispatch": 121012,
+        "stop": 121016
+      },
+      "VCD_ns": {
+        "start": 121009952300,
+        "timeout": 121014194700,
+        "dispatch": 121014402450,
+        "stop": 121018647875,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20775,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 15
+    },
+    {
+      "n": 32,
+      "mode": "M",
+      "UART_ms": {
+        "start": 125006,
+        "timeout": 125011,
+        "dispatch": 125024,
+        "stop": 125023
+      },
+      "VCD_ns": {
+        "start": 125009868975,
+        "timeout": 125013111400,
+        "dispatch": 125026180875,
+        "stop": 125025764900,
+        "CRC_half": 125017180550
+      },
+      "timeout_to_dispatch_ms": 13.069475,
+      "timeout_to_stop_ms": 12.6535,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 16
+    },
+    {
+      "n": 33,
+      "mode": "S",
+      "UART_ms": {
+        "start": 129006,
+        "timeout": 129012,
+        "dispatch": 129012,
+        "stop": 129016
+      },
+      "VCD_ns": {
+        "start": 129009786900,
+        "timeout": 129014028050,
+        "dispatch": 129014235300,
+        "stop": 129018481700,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.45365,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 16
+    },
+    {
+      "n": 34,
+      "mode": "M",
+      "UART_ms": {
+        "start": 133006,
+        "timeout": 133011,
+        "dispatch": 133024,
+        "stop": 133023
+      },
+      "VCD_ns": {
+        "start": 133009702300,
+        "timeout": 133012944725,
+        "dispatch": 133026015950,
+        "stop": 133025599975,
+        "CRC_half": 133017013150
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 17
+    },
+    {
+      "n": 35,
+      "mode": "S",
+      "UART_ms": {
+        "start": 137006,
+        "timeout": 137012,
+        "dispatch": 137012,
+        "stop": 137016
+      },
+      "VCD_ns": {
+        "start": 137009618975,
+        "timeout": 137013861375,
+        "dispatch": 137014068625,
+        "stop": 137018315300,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453925,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 17
+    },
+    {
+      "n": 36,
+      "mode": "M",
+      "UART_ms": {
+        "start": 141006,
+        "timeout": 141011,
+        "dispatch": 141024,
+        "stop": 141023
+      },
+      "VCD_ns": {
+        "start": 141009536150,
+        "timeout": 141012778050,
+        "dispatch": 141025847300,
+        "stop": 141025431300,
+        "CRC_half": 141016846975
+      },
+      "timeout_to_dispatch_ms": 13.06925,
+      "timeout_to_stop_ms": 12.65325,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 18
+    },
+    {
+      "n": 37,
+      "mode": "S",
+      "UART_ms": {
+        "start": 145006,
+        "timeout": 145012,
+        "dispatch": 145012,
+        "stop": 145016
+      },
+      "VCD_ns": {
+        "start": 145009453050,
+        "timeout": 145013694700,
+        "dispatch": 145013902700,
+        "stop": 145018148375,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.453675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 18
+    },
+    {
+      "n": 38,
+      "mode": "M",
+      "UART_ms": {
+        "start": 149006,
+        "timeout": 149011,
+        "dispatch": 149024,
+        "stop": 149023
+      },
+      "VCD_ns": {
+        "start": 149009368975,
+        "timeout": 149012611400,
+        "dispatch": 149025682625,
+        "stop": 149025266650,
+        "CRC_half": 149016679800
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 19
+    },
+    {
+      "n": 39,
+      "mode": "S",
+      "UART_ms": {
+        "start": 153006,
+        "timeout": 153012,
+        "dispatch": 153012,
+        "stop": 153016
+      },
+      "VCD_ns": {
+        "start": 153009286400,
+        "timeout": 153013528050,
+        "dispatch": 153013735300,
+        "stop": 153017981200,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.45315,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 19
+    },
+    {
+      "n": 40,
+      "mode": "M",
+      "UART_ms": {
+        "start": 157006,
+        "timeout": 157011,
+        "dispatch": 157024,
+        "stop": 157023
+      },
+      "VCD_ns": {
+        "start": 157009202300,
+        "timeout": 157012444725,
+        "dispatch": 157025515950,
+        "stop": 157025099975,
+        "CRC_half": 157016513150
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 20
+    },
+    {
+      "n": 41,
+      "mode": "S",
+      "UART_ms": {
+        "start": 161006,
+        "timeout": 161012,
+        "dispatch": 161012,
+        "stop": 161016
+      },
+      "VCD_ns": {
+        "start": 161009119725,
+        "timeout": 161013361375,
+        "dispatch": 161013568625,
+        "stop": 161017815050,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 20
+    },
+    {
+      "n": 42,
+      "mode": "M",
+      "UART_ms": {
+        "start": 165006,
+        "timeout": 165011,
+        "dispatch": 165024,
+        "stop": 165023
+      },
+      "VCD_ns": {
+        "start": 165009036400,
+        "timeout": 165012278050,
+        "dispatch": 165025348025,
+        "stop": 165024931525,
+        "CRC_half": 165016347225
+      },
+      "timeout_to_dispatch_ms": 13.069975,
+      "timeout_to_stop_ms": 12.653475,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 21
+    },
+    {
+      "n": 43,
+      "mode": "S",
+      "UART_ms": {
+        "start": 169006,
+        "timeout": 169012,
+        "dispatch": 169012,
+        "stop": 169016
+      },
+      "VCD_ns": {
+        "start": 169008952300,
+        "timeout": 169013194700,
+        "dispatch": 169013402700,
+        "stop": 169017647875,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 21
+    },
+    {
+      "n": 44,
+      "mode": "M",
+      "UART_ms": {
+        "start": 173006,
+        "timeout": 173011,
+        "dispatch": 173024,
+        "stop": 173023
+      },
+      "VCD_ns": {
+        "start": 173008868975,
+        "timeout": 173012111400,
+        "dispatch": 173025182375,
+        "stop": 173024766400,
+        "CRC_half": 173016179800
+      },
+      "timeout_to_dispatch_ms": 13.070975,
+      "timeout_to_stop_ms": 12.655,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 22
+    },
+    {
+      "n": 45,
+      "mode": "S",
+      "UART_ms": {
+        "start": 177006,
+        "timeout": 177012,
+        "dispatch": 177012,
+        "stop": 177016
+      },
+      "VCD_ns": {
+        "start": 177008786400,
+        "timeout": 177013028025,
+        "dispatch": 177013235275,
+        "stop": 177017482025,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.454,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 22
+    },
+    {
+      "n": 46,
+      "mode": "M",
+      "UART_ms": {
+        "start": 181006,
+        "timeout": 181011,
+        "dispatch": 181024,
+        "stop": 181023
+      },
+      "VCD_ns": {
+        "start": 181008702300,
+        "timeout": 181011944725,
+        "dispatch": 181025015700,
+        "stop": 181024599725,
+        "CRC_half": 181016012900
+      },
+      "timeout_to_dispatch_ms": 13.070975,
+      "timeout_to_stop_ms": 12.655,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 23
+    },
+    {
+      "n": 47,
+      "mode": "S",
+      "UART_ms": {
+        "start": 185006,
+        "timeout": 185012,
+        "dispatch": 185012,
+        "stop": 185016
+      },
+      "VCD_ns": {
+        "start": 185008618975,
+        "timeout": 185012861375,
+        "dispatch": 185013069125,
+        "stop": 185017314525,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20775,
+      "timeout_to_stop_ms": 4.45315,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 23
+    },
+    {
+      "n": 48,
+      "mode": "M",
+      "UART_ms": {
+        "start": 189006,
+        "timeout": 189011,
+        "dispatch": 189024,
+        "stop": 189023
+      },
+      "VCD_ns": {
+        "start": 189008535650,
+        "timeout": 189011778050,
+        "dispatch": 189024847275,
+        "stop": 189024431300,
+        "CRC_half": 189015846975
+      },
+      "timeout_to_dispatch_ms": 13.069225,
+      "timeout_to_stop_ms": 12.65325,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 24
+    },
+    {
+      "n": 49,
+      "mode": "S",
+      "UART_ms": {
+        "start": 193006,
+        "timeout": 193012,
+        "dispatch": 193012,
+        "stop": 193016
+      },
+      "VCD_ns": {
+        "start": 193008453550,
+        "timeout": 193012694700,
+        "dispatch": 193012901950,
+        "stop": 193017148375,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 24
+    },
+    {
+      "n": 50,
+      "mode": "M",
+      "UART_ms": {
+        "start": 197006,
+        "timeout": 197011,
+        "dispatch": 197024,
+        "stop": 197023
+      },
+      "VCD_ns": {
+        "start": 197008368975,
+        "timeout": 197011611400,
+        "dispatch": 197024682625,
+        "stop": 197024266650,
+        "CRC_half": 197015679800
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 25
+    },
+    {
+      "n": 51,
+      "mode": "S",
+      "UART_ms": {
+        "start": 201006,
+        "timeout": 201012,
+        "dispatch": 201012,
+        "stop": 201016
+      },
+      "VCD_ns": {
+        "start": 201008285650,
+        "timeout": 201012528025,
+        "dispatch": 201012735275,
+        "stop": 201016981950,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453925,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 25
+    },
+    {
+      "n": 52,
+      "mode": "M",
+      "UART_ms": {
+        "start": 205006,
+        "timeout": 205011,
+        "dispatch": 205024,
+        "stop": 205023
+      },
+      "VCD_ns": {
+        "start": 205008202800,
+        "timeout": 205011444725,
+        "dispatch": 205024513950,
+        "stop": 205024097975,
+        "CRC_half": 205015513650
+      },
+      "timeout_to_dispatch_ms": 13.069225,
+      "timeout_to_stop_ms": 12.65325,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 26
+    },
+    {
+      "n": 53,
+      "mode": "S",
+      "UART_ms": {
+        "start": 209006,
+        "timeout": 209012,
+        "dispatch": 209012,
+        "stop": 209016
+      },
+      "VCD_ns": {
+        "start": 209008119725,
+        "timeout": 209012361375,
+        "dispatch": 209012569375,
+        "stop": 209016815025,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.45365,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 26
+    },
+    {
+      "n": 54,
+      "mode": "M",
+      "UART_ms": {
+        "start": 213006,
+        "timeout": 213011,
+        "dispatch": 213024,
+        "stop": 213023
+      },
+      "VCD_ns": {
+        "start": 213008035650,
+        "timeout": 213011278050,
+        "dispatch": 213024349275,
+        "stop": 213023933300,
+        "CRC_half": 213015346475
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 27
+    },
+    {
+      "n": 55,
+      "mode": "S",
+      "UART_ms": {
+        "start": 217006,
+        "timeout": 217012,
+        "dispatch": 217012,
+        "stop": 217016
+      },
+      "VCD_ns": {
+        "start": 217007953050,
+        "timeout": 217012194700,
+        "dispatch": 217012401950,
+        "stop": 217016647875,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453175,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 27
+    },
+    {
+      "n": 56,
+      "mode": "M",
+      "UART_ms": {
+        "start": 221006,
+        "timeout": 221011,
+        "dispatch": 221024,
+        "stop": 221023
+      },
+      "VCD_ns": {
+        "start": 221007868975,
+        "timeout": 221011111400,
+        "dispatch": 221024182625,
+        "stop": 221023766650,
+        "CRC_half": 221015179800
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 28
+    },
+    {
+      "n": 57,
+      "mode": "S",
+      "UART_ms": {
+        "start": 225006,
+        "timeout": 225012,
+        "dispatch": 225012,
+        "stop": 225016
+      },
+      "VCD_ns": {
+        "start": 225007786400,
+        "timeout": 225012028025,
+        "dispatch": 225012235275,
+        "stop": 225016481700,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.20725,
+      "timeout_to_stop_ms": 4.453675,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 28
+    },
+    {
+      "n": 58,
+      "mode": "M",
+      "UART_ms": {
+        "start": 229006,
+        "timeout": 229011,
+        "dispatch": 229024,
+        "stop": 229023
+      },
+      "VCD_ns": {
+        "start": 229007703050,
+        "timeout": 229010944725,
+        "dispatch": 229024014700,
+        "stop": 229023598225,
+        "CRC_half": 229015013900
+      },
+      "timeout_to_dispatch_ms": 13.069975,
+      "timeout_to_stop_ms": 12.6535,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 29
+    },
+    {
+      "n": 59,
+      "mode": "S",
+      "UART_ms": {
+        "start": 233006,
+        "timeout": 233012,
+        "dispatch": 233012,
+        "stop": 233016
+      },
+      "VCD_ns": {
+        "start": 233007618975,
+        "timeout": 233011861375,
+        "dispatch": 233012069375,
+        "stop": 233016314525,
+        "CRC_half": null
+      },
+      "timeout_to_dispatch_ms": 0.208,
+      "timeout_to_stop_ms": 4.45315,
+      "committed": false,
+      "CRC_half_launched": false,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 29
+    },
+    {
+      "n": 60,
+      "mode": "M",
+      "UART_ms": {
+        "start": 237006,
+        "timeout": 237011,
+        "dispatch": 237024,
+        "stop": 237023
+      },
+      "VCD_ns": {
+        "start": 237007535650,
+        "timeout": 237010778050,
+        "dispatch": 237023849275,
+        "stop": 237023433300,
+        "CRC_half": 237014846475
+      },
+      "timeout_to_dispatch_ms": 13.071225,
+      "timeout_to_stop_ms": 12.65525,
+      "committed": true,
+      "CRC_half_launched": true,
+      "prior_committed_record_checked": true,
+      "prior_intact": true,
+      "last_sequence": 30
+    }
+  ],
+  "BOOT_UART_and_VCD": 1,
+  "UART_rows": 60,
+  "VCD_decoded_UART_rows": 60,
+  "FATAL": [],
+  "ADC_starts": 4751,
+  "Cue_periodic_releases": 23759,
+  "physical_PIR_rises": 59,
+  "elapsed_last_UART_MCUms": 237023,
+  "VCD_end_ms": 237595.986125,
+  "condition": "Same run and 8 ms observation hold after each hardware doubleword. Timing describes the injected workload.",
+  "sha256": {
+    "capture.vcd": "488395603670fa5ea55a603613d34a378b831b9017141337b9cad3f32fee30c9",
+    "uart.raw": "ff83870ca3849bcf4d03d062dac4daa8c6420b2ecead18ae8e34113aa0ed749c",
+    "firmware.elf": "794c17af5950f033624665ef74ff42ffd62176723985ec2d50bc7db3d7363c1b",
+    "firmware-erased.hex": "ab6c9bc503aa7ffcb4d6eff68f9e10346cdca7740b95ca4a28f87d30504a504a",
+    "diagram.json": "82509bb7ef3e998c3ed1b787eac0633b3f4f2af006e8464d8239b2df61ca9e84"
+  }
+}

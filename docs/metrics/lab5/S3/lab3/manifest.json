@@ -1,0 +1,53 @@
+{
+  "scenario": "S3",
+  "firmware": "lab3",
+  "ELF_SHA256": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+  "HEX_SHA256": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+  "files": {
+    "uart.raw": {
+      "file": "metrics/lab5/S3/lab3/uart.raw.gz",
+      "uncompressed_sha256": "51e491a0076ac42aac8bf1b93c0a5e30bc2414ba41f04e85b64ba763a61de25a",
+      "bytes": 2080058
+    },
+    "capture.vcd": {
+      "file": "captures/lab5/S3/lab3/capture.vcd.gz",
+      "uncompressed_sha256": "013b6dc2377b4a5c147c920e3c8f4202548aa12eee492b549b301c9105b55a8c",
+      "bytes": 7296503
+    },
+    "diagram.json": {
+      "file": "metrics/lab5/S3/lab3/diagram.json",
+      "uncompressed_sha256": "ca1578384ce0dc0174898b7c10ec26e116d42fc06c4ecbea8f55fe571867947f",
+      "bytes": 2413
+    },
+    "scenario.json": {
+      "file": "metrics/lab5/S3/lab3/scenario.json",
+      "uncompressed_sha256": "d6f1e07b88a63dcfe92600959bfa618fba5a900481916df4f3582ea8a46880f2",
+      "bytes": 2185
+    },
+    "commands.jsonl": {
+      "file": "metrics/lab5/S3/lab3/commands.jsonl",
+      "uncompressed_sha256": "4b977708c4dd60cd6f6b0d02e68f8c2c58ea6077deb95f3c4c7f5e1b229228a0",
+      "bytes": 3364015
+    },
+    "stage-fixture.chip.wasm": {
+      "file": "metrics/lab5/S3/lab3/stage-fixture.chip.wasm",
+      "uncompressed_sha256": "74c409fb868d863fb476bb12166f66436a549117f0e22e4b3a522f921c122ebd",
+      "bytes": 23171
+    },
+    "stage-fixture.chip.json": {
+      "file": "metrics/lab5/S3/lab3/stage-fixture.chip.json",
+      "uncompressed_sha256": "819b94a3e87743269e84b47462004d19c1152c8f3e1d20e19374f6490f00c7f5",
+      "bytes": 331
+    },
+    "stage-fixture.chip.c": {
+      "file": "metrics/lab5/S3/lab3/stage-fixture.chip.c",
+      "uncompressed_sha256": "3ff41f509a0f92edfcbfd6aa66dda5aedef119c0cdaa3f11d9e00eef2a658f4e",
+      "bytes": 4289
+    },
+    "collector.result.json": {
+      "file": "metrics/lab5/S3/lab3/collector.result.json",
+      "uncompressed_sha256": "65deda2b3334717380eb77915e1320f8543426eab51d3172b1dcbde1a2bac3d5",
+      "bytes": 6740
+    }
+  }
+}

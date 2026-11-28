@@ -1,0 +1,48 @@
+{
+  "scenario": "S1",
+  "firmware": "qp",
+  "ELF_SHA256": "cbd698284d359ef4310d784f262dd4c7a4bd57e9e82b1f4fbc705950c5ec63cf",
+  "HEX_SHA256": "516ab62058e95936b39faa9a00b331b3dbc47974b49208e95a2a663cb24e8ef1",
+  "files": {
+    "uart.raw": {
+      "file": "metrics/lab5/S1/qp/uart.raw.gz",
+      "uncompressed_sha256": "de8403974c5e8b6cee20cb2f955ecf15ab1813b59601b81187315987232ea5a1",
+      "bytes": 6371
+    },
+    "capture.vcd": {
+      "file": "captures/lab5/S1/qp/capture.vcd.gz",
+      "uncompressed_sha256": "c67379b9a5014661ea45028dcddc37fec74382f58d6930d75ab3d621969fb9eb",
+      "bytes": 1942336
+    },
+    "diagram.json": {
+      "file": "metrics/lab5/S1/qp/diagram.json",
+      "uncompressed_sha256": "e60b1541b7ba4e1e0871f3ffddbae241e04737149ae922450c9804f3a10f964e",
+      "bytes": 2623
+    },
+    "commands.jsonl": {
+      "file": "metrics/lab5/S1/qp/commands.jsonl",
+      "uncompressed_sha256": "a17066d13ec0576f1e701fc4d540be32fe1ed164f37f253f174c65a6329bf139",
+      "bytes": 791
+    },
+    "stage-fixture.chip.wasm": {
+      "file": "metrics/lab5/S1/qp/stage-fixture.chip.wasm",
+      "uncompressed_sha256": "74c409fb868d863fb476bb12166f66436a549117f0e22e4b3a522f921c122ebd",
+      "bytes": 23171
+    },
+    "stage-fixture.chip.json": {
+      "file": "metrics/lab5/S1/qp/stage-fixture.chip.json",
+      "uncompressed_sha256": "819b94a3e87743269e84b47462004d19c1152c8f3e1d20e19374f6490f00c7f5",
+      "bytes": 331
+    },
+    "stage-fixture.chip.c": {
+      "file": "metrics/lab5/S1/qp/stage-fixture.chip.c",
+      "uncompressed_sha256": "3ff41f509a0f92edfcbfd6aa66dda5aedef119c0cdaa3f11d9e00eef2a658f4e",
+      "bytes": 4289
+    },
+    "collector.result.json": {
+      "file": "metrics/lab5/S1/qp/collector.result.json",
+      "uncompressed_sha256": "ec1a3fa0764b2d3152658f47de41c2a30081a19a2d6d54b16c1795385bd0ec37",
+      "bytes": 6610
+    }
+  }
+}

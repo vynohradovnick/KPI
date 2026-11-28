@@ -1,0 +1,45 @@
+{
+  "VCD_window_ns": [
+    16019900000,
+    16021400000
+  ],
+  "switches": [
+    {
+      "timestamp_ns": 16020076000,
+      "from": "IDLE",
+      "to": "Imu"
+    },
+    {
+      "timestamp_ns": 16020384000,
+      "from": "Imu",
+      "to": "Cue"
+    },
+    {
+      "timestamp_ns": 16020648750,
+      "from": "Cue",
+      "to": "Imu"
+    },
+    {
+      "timestamp_ns": 16020944875,
+      "from": "Imu",
+      "to": "Journal"
+    },
+    {
+      "timestamp_ns": 16021247125,
+      "from": "Journal",
+      "to": "IDLE"
+    }
+  ],
+  "evidence_scope": "Observed scheduler-selected tasks during a recorded PA6 append lifetime, at the opening phase of S3. Later load stages were not applied.",
+  "Imu_Cue_Imu_ns": [
+    16020384000,
+    16020648750
+  ],
+  "Cue_interval_us": 264.75,
+  "RTC_inference": "Observed Imu\u2192Cue\u2192Imu is consistent with preemption after the higher-priority Cue is posted. Trace records selected tasks, not the exact event instruction. PA6 spans the asynchronous append, including waits.",
+  "source_artifacts": {
+    "capture.vcd": "df1cce83decdfc8f5000e92c7e6a571f275d59031c31625e4378884fd8f9ac8c",
+    "capture-os.vcd": "6d053cbd24bcd189a9a16f8bcce98057c9011449cdc947b953e7259038d34589",
+    "firmware.elf": "912f3315437b336980aaa124a045a64f637228c0e890134b308db54eda333d27"
+  }
+}

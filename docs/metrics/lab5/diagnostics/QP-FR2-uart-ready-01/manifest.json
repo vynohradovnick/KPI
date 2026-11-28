@@ -1,0 +1,8 @@
+{
+  "elf_sha256": "912f3315437b336980aaa124a045a64f637228c0e890134b308db54eda333d27",
+  "files": {
+    "capture.vcd.gz": "ece705a2622f4e42c48a5ad4185f45bac4d27d3a0b98bb4b52aa4ee224e98a2e",
+    "uart.raw.gz": "88eb16db68affc9059358b67c91dc329fe32296a87162afed4d023e127e5ad0f",
+    "fault-analysis.json": "1383e649e382466e55306ac029cbdbe608675bd3aa94abf879f1cc34137a5d2e"
+  }
+}

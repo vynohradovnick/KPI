@@ -1,0 +1,23 @@
+{
+  "state": "verified",
+  "collector": "verified",
+  "native": "verified",
+  "first3min": {
+    "mcu_elapsed_ms": 184992,
+    "statuses": 38,
+    "gaps": 0,
+    "storage_errors": 0,
+    "state": "verified"
+  },
+  "elapsed_MCU_ms": 3614992,
+  "day": "2026-11-26",
+  "log_records": 180,
+  "source_hashes": {
+    "firmware.elf": "2486d51e611b4ba0d586260f84057c2cea9f74af731fea48299cf7379b0a552f",
+    "firmware-erased.hex": "72abdb912d0e1fe52dca0dc9407797703ab1fef940f95878c97c3529cfc6f716",
+    "uart.raw": "1ceb452acf9e76b9ff6c685548bb6d8b47285a79559ac7ecfb46af0673a569c5",
+    "commands.jsonl": "4a995df1c1d6d0b4f9dad8e9c7ae358f75c5323a738333ae79f808796c5b2580",
+    "capture.vcd": "bc72ff430573dd7fb70d65b9c1dbd17d8b4fd1d30646454a64daecd30ce0b57b",
+    "S2.result.json": "3dbc6de5c0e54d16046185e575fb2b7b80805a44fc0b793dea14602fa9416749"
+  }
+}

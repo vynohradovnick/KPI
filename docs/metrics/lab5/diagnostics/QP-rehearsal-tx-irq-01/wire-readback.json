@@ -1,0 +1,31 @@
+{
+  "ELF": "cbd698284d359ef4310d784f262dd4c7a4bd57e9e82b1f4fbc705950c5ec63cf",
+  "native_capture_ms": 251537.5772,
+  "log_input_LF_ms": 245029.65914,
+  "first_header_ms": 245040.269065,
+  "last_log_line_ms": 245107.06049,
+  "matching_record_count": 13,
+  "native_RFC_lines_equal": true,
+  "MCU_ms": 245000,
+  "statuses": 50,
+  "BOOT": 1,
+  "gaps": 0,
+  "storage_errors": 0,
+  "rx_losses": 0,
+  "validated": true,
+  "sample_counts": {
+    "PA1": 5030,
+    "PA7": 25153
+  },
+  "evidence_hashes": {
+    "uart.raw": "b1e5e5739bbf71fc38ededb5a20f3d6e54e8d3bcad8fb022d21555dfd0631590",
+    "capture.vcd": "f49226cb90a88569dc167c9cfdb246c624a323a08bef5db4e5624726debb6a81",
+    "collector-source.py": "a7ee79582ab95b3a8c3edc734f95d4cff5bf73a94e6cd0c2ad65668e78c2f671",
+    "commands.jsonl": "58900a0ebeccbb568b4b910a7998a71a107f19f0ca5973ecbb6753cac65bc871",
+    "firmware.elf": "cbd698284d359ef4310d784f262dd4c7a4bd57e9e82b1f4fbc705950c5ec63cf",
+    "firmware-erased.hex": "516ab62058e95936b39faa9a00b331b3dbc47974b49208e95a2a663cb24e8ef1",
+    "diagram.json": "43003549e10b87e5e3f17c21e66ee4a0581a8c9ade8008414e6176e90273f93e",
+    "collector.result.json": "376db3e98a21d7bc56334cef7e2d946c761a08763fd47ded96ded9fb43df3f45",
+    "cleanup.json": "cc503e76bb95bcf725675ea195aec09aa25a5c939daed01149493ec48ef46366"
+  }
+}

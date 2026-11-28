@@ -1,0 +1,217 @@
+{
+  "run": "runs/QP1-inversion-04",
+  "sha256": {
+    "diagram.json": "0b1860552d2a14f5b556b0381b8c142346d0827b69b2c5b036a4af70183576b0",
+    "firmware-seeded.hex": "66811d4a6104c570c8d64f68902419b62eff493cee5a13709a52fe436f989db7",
+    "firmware.elf": "cd661e4d79047b33e950747394e4b7f75524d24ba2069c202a938e27a1522a36",
+    "wokwi.toml": "338d72313bd4d29692c9b229757529085a6463cb8152a38e46fe67ac621020a2",
+    "uart.raw": "7b8990ad114598bca4ea1a519ad26eb9c2d56986fa27036709acbe493ff5ee60",
+    "capture.vcd": "fc4265225b7e89dbe19250787095799437ec319cdcfeca1af0280df115a7524a"
+  },
+  "capture_end_ns": 12124884550,
+  "native_boots": 1,
+  "uart_rows_identical": true,
+  "rfc_rows": 0,
+  "native_rows": 0,
+  "native_fatal": [
+    [
+      5570940815,
+      "FATAL QP module=qf_port id=630"
+    ]
+  ],
+  "native_fatal_queue_snapshot": "QUEUES cue=19 light=12 console=1 imu=0",
+  "collector_failure": null,
+  "configured_iterations": {
+    "Logger_iterations": 960000,
+    "middle_iterations": 1440000
+  },
+  "release_spacing_ms_in_complete_rounds": null,
+  "target_rounds_per_mode": 30,
+  "inversion_collection_complete": false,
+  "scope": "Flash priority-inversion diagnostic. Closed D6/D7 pulses measure task selection, including interrupt time while selected. A pin held high at the fatal stop does not establish continued execution. Full S3 has separate inputs.",
+  "modes": {
+    "A": {
+      "complete_rounds": 0,
+      "dispatch_delay_ms": null,
+      "dispatch_to_reply_ms": null,
+      "release_to_reply_ms": null,
+      "reply_interval_absolute_jitter_ms": null,
+      "issued": 10,
+      "replies": 10,
+      "completed_after_next_period": 0,
+      "sensor_queue_peak": null,
+      "cue_selected_ms_in_window": null,
+      "logger_selected_ms_in_window": null
+    },
+    "M": {
+      "complete_rounds": 0,
+      "dispatch_delay_ms": null,
+      "dispatch_to_reply_ms": null,
+      "release_to_reply_ms": null,
+      "reply_interval_absolute_jitter_ms": null,
+      "issued": 9,
+      "replies": 0,
+      "completed_after_next_period": 0,
+      "sensor_queue_peak": null,
+      "cue_selected_ms_in_window": null,
+      "logger_selected_ms_in_window": null
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "mode": "A",
+      "native_rows": 0,
+      "complete": false,
+      "release_count": 10,
+      "dispatch_count": 10,
+      "reply_count": 10,
+      "release_attempts_ns": [
+        1006478425,
+        1026478025,
+        1046477600,
+        1066477175,
+        1086476775,
+        1106476350,
+        1126475925,
+        1146475525,
+        1166475100,
+        1186474675
+      ],
+      "releases_ns": [
+        1006478425,
+        1026478025,
+        1046477600,
+        1066477175,
+        1086476775,
+        1106476350,
+        1126475925,
+        1146475525,
+        1166475100,
+        1186474675
+      ],
+      "dispatches_ns": [
+        1006719175,
+        1026667275,
+        1046666850,
+        1066666925,
+        1086666025,
+        1106665600,
+        1126665175,
+        1146664775,
+        1166664350,
+        1186663425
+      ],
+      "replies_ns": [
+        1007393175,
+        1027341275,
+        1047340850,
+        1067340925,
+        1087340775,
+        1107340100,
+        1127339175,
+        1147339525,
+        1167338350,
+        1187337425
+      ],
+      "first_release_ns": 1006478425,
+      "last_release_ns": 1186474675,
+      "last_dispatch_ns": 1186663425,
+      "release_periods_ms": [
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575
+      ],
+      "reply_periods_ms": [
+        19.9481,
+        19.999575,
+        20.000075,
+        19.99985,
+        19.999325,
+        19.999075,
+        20.00035,
+        19.998825,
+        19.999075
+      ],
+      "adc_starts_in_window": 80,
+      "window_ns": [
+        1001478425,
+        5001478425
+      ],
+      "flash_spans_ns": [
+        [
+          1004740225,
+          3666189525
+        ]
+      ],
+      "cue_selected_ms_in_window": 1616.145,
+      "logger_selected_ms_in_window": 1030.175125,
+      "records": []
+    },
+    {
+      "round": 2,
+      "mode": "M",
+      "native_rows": 0,
+      "complete": false,
+      "release_count": 9,
+      "dispatch_count": 1,
+      "reply_count": 0,
+      "release_attempts_ns": [
+        5006394850,
+        5026394425,
+        5046394025,
+        5066393600,
+        5086393175,
+        5106392775,
+        5126392350,
+        5146391925,
+        5166391525,
+        5186391100
+      ],
+      "releases_ns": [
+        5006394850,
+        5026394425,
+        5046394025,
+        5066393600,
+        5086393175,
+        5106392775,
+        5126392350,
+        5146391925,
+        5166391525
+      ],
+      "dispatches_ns": [
+        5006640600
+      ],
+      "replies_ns": [],
+      "first_release_ns": 5006394850,
+      "last_release_ns": 5166391525,
+      "last_dispatch_ns": 5006640600,
+      "release_periods_ms": [
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996,
+        19.999575,
+        19.999575,
+        19.9996
+      ],
+      "reply_periods_ms": [],
+      "adc_starts_in_window": 0,
+      "window_ns": [
+        5001394850,
+        9001394850
+      ],
+      "flash_spans_ns": [],
+      "cue_selected_ms_in_window": 0.2,
+      "logger_selected_ms_in_window": 2.08745,
+      "records": []
+    }
+  ]
+}
