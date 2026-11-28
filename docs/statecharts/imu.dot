@@ -1,0 +1,23 @@
+digraph imu {
+  graph [fontname="DejaVu Sans", nodesep=.35, ranksep=.5];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style=rounded];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  initial [shape=point, label=""];
+subgraph cluster_active {
+    label="Imu_active";
+    wait [label="Imu_wait"];
+    transfer [label="Imu_transfer\nВхід · таймер 5 мс\nВихід · скасувати BUS_TIMEOUT_SIG"];
+    retry [label="Imu_retry\nВхід · abort, stale, таймер 500 мс\nВихід · скасувати IMU_RETRY_SIG"];
+    all [label="Усі підстани Imu_active", style=dashed];
+}
+initial -> wait [label="IMU_TICK_SIG кожні 20 мс\nQ_INIT_SIG у Imu_active"];
+wait -> transfer [label="IMU_TICK_SIG [WHO або FRAME запущено]"];
+wait -> retry [label="IMU_TICK_SIG [старт відхилено]"];
+transfer -> transfer [label="BUS_DONE_SIG [WHO або WAKE]\n/ почати наступний запит"];
+transfer -> wait [label="BUS_DONE_SIG [цілий FRAME] / PRODUCT_IMU_SIG"];
+transfer -> retry [label="BUS_TIMEOUT_SIG [строк минув]\nBUS_DONE_SIG [помилка, WHO, довжина або відхилено старт]"];
+retry -> transfer [label="IMU_RETRY_SIG [строк минув, WHO запущено]"];
+retry -> retry [label="IMU_RETRY_SIG [строк минув, старт відхилено]"];
+all -> retry [label="IMU_FAULT_SIG / адреса 0x68 або 0x69"];
+note [label="BUS_DONE_SIG старого покоління і ранні таймери ігноруються.\nIMU_TICK_SIG під час TRANSFER або RETRY не запускає операцію.\nPRODUCT_METRICS_SIG обробляє Imu_active.", shape=note];
+}

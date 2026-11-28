@@ -1,0 +1,16 @@
+digraph console {
+  graph [fontname="DejaVu Sans", nodesep=.35, ranksep=.5];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style=rounded];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  initial [shape=point, label=""];
+subgraph cluster_ready {
+    label="Console_ready";
+    idle [label="Console_idle"];
+    drain [label="Console_draining\nВхід · запросити сповіщення про готовність TX\nВихід · позначити передавання неактивним"];
+}
+initial -> idle [label="CONSOLE_REPORT_SIG кожні 5 с\nQ_INIT_SIG у Console_ready"];
+idle -> drain [label="Console_activate / відповідь, BOOT або журнал"];
+drain -> idle [label="CONSOLE_TX_SIG [TX порожній]"];
+drain -> drain [label="CONSOLE_TX_SIG [є байти] / передати порцію та запросити наступну готовність", style=dashed];
+note [label="Console_ready · CONSOLE_LINE_SIG, CONSOLE_BOOT_SIG, CONSOLE_REPORT_SIG,\nPRODUCT_REPLY_SIG, JOURNAL_RESULT_SIG, PRODUCT_METRIC_SIG.\nCONSOLE_LINE_SIG відкладається при TX > 256 Б.\nРезультат INFO поза активним log дає діагностику.\nCONSOLE_TX_SIG у IDLE ігнорується.", shape=note];
+}

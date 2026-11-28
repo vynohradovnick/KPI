@@ -1,0 +1,25 @@
+digraph interaction {
+  graph [fontname="DejaVu Sans", nodesep=.35, ranksep=.5];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style=rounded];
+  edge [fontname="DejaVu Sans", fontsize=9];
+rankdir=LR;
+BSP -> Cue [label="PIR_EDGE_SIG"];
+BSP -> Light [label="ADC_DONE_SIG"];
+BSP -> Imu [label="BUS_DONE_SIG"];
+BSP -> Console [label="CONSOLE_LINE_SIG / CONSOLE_BOOT_SIG\nCONSOLE_TX_SIG · готовність TX"];
+Light -> Cue [label="LIGHT_SAMPLE_SIG"];
+Imu -> Cue [label="PRODUCT_IMU_SIG"];
+Console -> Cue [label="PRODUCT_STATUS_SIG / PRODUCT_MOVE_SIG"];
+Cue -> Console [label="PRODUCT_REPLY_SIG"];
+Console -> Imu [label="IMU_FAULT_SIG"];
+Console -> Journal [label="JOURNAL_REQUEST_SIG · INFO / READ"];
+Cue -> Journal [label="JOURNAL_REQUEST_SIG · APPEND"];
+Journal -> Console [label="JOURNAL_RESULT_SIG · cookie, ok"];
+Journal -> Cue [label="JOURNAL_RESULT_SIG · ok"];
+Light -> ADC [label="start / abort"];
+Imu -> MPU6050 [label="WHO / WAKE / FRAME"];
+Console -> BSP [label="TX до кільцевого буфера, до 16 байтів за подію"];
+BSP -> UART [label="TXE: запис байта в TDR"];
+Journal -> Flash [label="scan / read / erase / program"];
+note [shape=note,label="Console → Cue, Light, Imu: PRODUCT_METRICS_SIG.\nCue, Light, Imu → Console: PRODUCT_METRIC_SIG."];
+}

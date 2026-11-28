@@ -1,0 +1,25 @@
+digraph cue {
+  graph [fontname="DejaVu Sans", rankdir=TB, nodesep=.35, ranksep=.5];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded"];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  initial [shape=point, label=""];
+  subgraph cluster_active { label="Cue_active";
+    subgraph cluster_operational { label="Cue_operational";
+      op_start [shape=point, label=""];
+      wait [label="Cue_wait\nВхід · режим WAIT, LED вимкнено"];
+      show [label="Cue_show\nВхід · LED, таймер 15 с, STAGE_SHOW\nВихід · скасувати таймер, LED вимкнено"];
+      op_start -> wait [label="Q_INIT_SIG"];
+    }
+  move [label="Cue_move\nВхід · LED і підказка вимкнені, STAGE_MOVE"];
+  settling [label="Cue_settling\nВхід · LED і підказка вимкнені, скинути серію"];
+  activemove [label="Усі підстани Cue_active\nОбробка PRODUCT_MOVE_SIG", style="dashed"];
+  }
+  initial -> op_start [label="CUE_TICK_SIG кожні 10 мс\nініціалізація через Cue_active"];
+  wait -> show [label="PIR_CONFIRMED_SIG"];
+  show -> show [label="PIR_CONFIRMED_SIG / відновити 15 с", style=dashed];
+  show -> wait [label="SHOW_END_SIG [строк минув] / STAGE_WAIT"];
+  activemove -> move [label="PRODUCT_MOVE_SIG [on] / відповідь"];
+  move -> settling [label="PRODUCT_MOVE_SIG [off] / відповідь"];
+  settling -> wait [label="PRODUCT_IMU_SIG [три стабільні] / STAGE_WAIT"];
+  note [shape=note, style="", label="Cue_active · PIR_EDGE_SIG, CUE_TICK_SIG, LIGHT_SAMPLE_SIG,\nPRODUCT_IMU_SIG, PRODUCT_STATUS_SIG, PRODUCT_METRICS_SIG,\nJOURNAL_RESULT_SIG обробляються без переходу, якщо дія не змінює режим.\nРанній SHOW_END_SIG, PIR_CONFIRMED_SIG поза WAIT/SHOW\nі відхилений move off не змінюють стан."];
+}

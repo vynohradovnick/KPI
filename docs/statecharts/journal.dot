@@ -1,0 +1,16 @@
+digraph journal {
+  graph [fontname="DejaVu Sans", nodesep=.35, ranksep=.5];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style=rounded];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  initial [shape=point, label=""];
+subgraph cluster_active {
+    label="Journal_active";
+    idle [label="Journal_idle\nВхід · повернути відкладений запит"];
+    busy [label="Journal_busy\nВхід · таймер 1 мс\nВихід · скасувати JOURNAL_STEP_SIG"];
+}
+initial -> busy [label="Ініціалізувати сховище / почати сканування"];
+idle -> busy [label="JOURNAL_REQUEST_SIG [APPEND або READ прийнято]"];
+busy -> idle [label="JOURNAL_STEP_SIG [результат або кінець сканування]"];
+busy -> busy [label="JOURNAL_STEP_SIG [ще крок] / переозброїти", style=dashed];
+note [label="JOURNAL_INFO у IDLE відповідає без переходу. Відхилений APPEND або READ дає помилку.\nЗапит у BUSY відкладається. Переповнення дає JOURNAL_RESULT_SIG з помилкою.\nJOURNAL_STEP_SIG у IDLE ігнорується.", shape=note];
+}

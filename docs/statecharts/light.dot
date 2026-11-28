@@ -1,0 +1,12 @@
+digraph light {
+  graph [fontname="DejaVu Sans", nodesep=.35, ranksep=.5];
+  node [fontname="DejaVu Sans", fontsize=10, shape=box, style=rounded];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  initial [shape=point, label=""];
+initial -> wait [label="ADC_TICK_SIG кожні 50 мс"];
+wait [label="Light_wait"];
+convert [label="Light_converting\nВхід · таймер 2 мс\nВихід · скасувати ADC_TIMEOUT_SIG"];
+wait -> convert [label="ADC_TICK_SIG [старт прийнято]"];
+convert -> wait [label="ADC_DONE_SIG [свіжий] / LIGHT_SAMPLE_SIG\nADC_TIMEOUT_SIG [строк минув] / abort"];
+note [label="Старий ADC_DONE_SIG і ранній таймер ігноруються.\nADC_TICK_SIG під час перетворення не запускає нове.\nВідхилений старт реєструється у WAIT. PRODUCT_METRICS_SIG діє в обох станах.", shape=note];
+}
