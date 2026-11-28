@@ -30,7 +30,13 @@ OPT = -Os
 #######################################
 # Build path
 RTOS ?= 1
-BUILD_DIR = $(if $(filter 1,$(RTOS)),build-rtos,build-lab3)
+QP ?= 0
+QP_IMU ?= 0
+QP_PRODUCT ?= 0
+BUILD_DIR = $(if $(filter 1,$(QP)),build-qp$(if $(filter 1,$(QP_IMU)),-imu),$(if $(filter 1,$(RTOS)),build-rtos,build-lab3))
+ifeq ($(QP_PRODUCT),1)
+BUILD_DIR = build-qp-product
+endif
 
 ######################################
 # source
@@ -69,6 +75,24 @@ Core/Src/system_stm32c0xx.c
 ifeq ($(RTOS),1)
 C_SOURCES := $(filter-out Core/Src/stage_probe.c,$(C_SOURCES))
 C_SOURCES += Core/Src/stage_rtos.c Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c
+endif
+
+ifeq ($(QP),1)
+C_SOURCES := $(filter-out Core/Src/main.c Core/Src/stm32c0xx_it.c Core/Src/stage_rtos.c Core/Src/stage_probe.c Core/Src/stage_bus.c Core/Src/stage_journal.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c,$(C_SOURCES))
+C_SOURCES += App/bsp_board.c App/bsp.c App/stage_qp.c
+ifeq ($(QP_PRODUCT),1)
+ifneq ($(QP_IMU),1)
+$(error QP_PRODUCT requires QP_IMU=1)
+endif
+C_SOURCES := $(filter-out App/stage_qp.c,$(C_SOURCES))
+C_SOURCES += App/stage_product.c App/journal_qp.c App/journal_store.c App/flash_step.c App/product_metrics.c App/qp_stats.c
+endif
+QPC = Middlewares/qpc
+QP_SOURCES = qep_hsm.c qep_msm.c qf_act.c qf_defer.c qf_dyn.c qf_mem.c qf_ps.c qf_qact.c qf_qeq.c qf_qmact.c qf_time.c
+C_SOURCES += $(addprefix $(QPC)/src/qf/,$(QP_SOURCES)) $(QPC)/ports/freertos/qf_port.c
+ifeq ($(QP_IMU),1)
+C_SOURCES += App/imu_qp.c App/bus_irq.c App/i2c_step.c
+endif
 endif
 
 # ASM sources
@@ -137,6 +161,16 @@ ifeq ($(RTOS),1)
 C_DEFS += -DSTAGE_RTOS
 AS_DEFS += -DSTAGE_RTOS
 C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+endif
+ifeq ($(QP),1)
+C_DEFS += -DSTAGE_QP
+ifeq ($(QP_PRODUCT),1)
+C_DEFS += -DSTAGE_QP_PRODUCT
+endif
+ifeq ($(QP_IMU),1)
+C_DEFS += -DSTAGE_QP_IMU
+endif
+C_INCLUDES := -IApp $(C_INCLUDES) -IMiddlewares/qpc/include -IMiddlewares/qpc/ports/freertos
 endif
 CFLAGS += -flto
 LTO_FLAGS = -flto
